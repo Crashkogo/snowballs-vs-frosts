@@ -255,6 +255,7 @@ export class Game {
 
   // ===================================== меню =====================================
   goMenu() {
+    this.audio.resume();
     this.state = STATE.MENU;
     this.world = null;
     this.transitioning = false;
@@ -299,6 +300,7 @@ export class Game {
 
   // ================================== обучение ==================================
   startTutorial() {
+    this.audio.resume();
     this.world = new World({ levelIndex: 0, stats: computePlayerStats(emptyUpgrades()), mode: 'tutorial' });
     this.renderer.setTheme(0);
     this.renderer.party = false;
@@ -362,6 +364,7 @@ export class Game {
 
   // ================================== уровни ==================================
   startLevel(n) {
+    this.audio.resume();
     n = Math.max(1, Math.min(TOTAL_LEVELS, n));
     this.currentLevel = n;
     this.save.level = n;
@@ -403,6 +406,8 @@ export class Game {
 
   /** Босс побеждён: очки выдаются и сохраняются сразу — перезагрузка их не удвоит. */
   onBossDown(w) {
+    if (w.progressCommitted) return;
+    w.progressCommitted = true;
     const L = w.levelNumber;
     this.commitStats(w, true);
     this.levelTime = 0;
@@ -430,7 +435,7 @@ export class Game {
       Promise.resolve(platform.showInterstitial())
         .catch(() => false)
         .then(() => {
-          if (this.running && this.transitioning) this.openUpgrades();
+          if (this.running && this.transitioning && this.world === w) this.openUpgrades();
         });
     } else {
       this.startVictory();
@@ -460,6 +465,7 @@ export class Game {
 
   // ================================== улучшения ==================================
   openUpgrades() {
+    this.audio.resume();
     this.state = STATE.UPGRADES;
     this.transitioning = false;
     this.world = null;
@@ -481,6 +487,7 @@ export class Game {
   }
 
   upAdd(id) {
+    if (this.state !== STATE.UPGRADES || !Object.hasOwn(this.draft, id)) return;
     const m = this.upModel();
     if (m.left <= 0 || m.confirmed[id] + this.draft[id] >= PLAYER.maxUpgrades) return;
     this.draft[id]++;
@@ -489,6 +496,7 @@ export class Game {
   }
 
   upSub(id) {
+    if (this.state !== STATE.UPGRADES || !Object.hasOwn(this.draft, id)) return;
     if (this.draft[id] <= 0) return;
     this.draft[id]--;
     this.audio.play('click');
@@ -496,6 +504,7 @@ export class Game {
   }
 
   upConfirm() {
+    if (this.state !== STATE.UPGRADES || this.save.points <= 0) return;
     const m = this.upModel();
     if (m.left > 0) return;
     for (const id of Object.keys(this.draft)) this.save.upgrades[id] = Math.min(PLAYER.maxUpgrades, this.save.upgrades[id] + this.draft[id]);
@@ -535,6 +544,8 @@ export class Game {
     this.prevState = this.state;
     this.state = STATE.PAUSED;
     this.input.reset();
+    this.input.enabled = false;
+    this.audio.suspend();
     this.ui.show('pause');
     platform.gameplayStop();
   }
@@ -545,6 +556,8 @@ export class Game {
     this.ui.hide('settings');
     this.state = this.prevState;
     this.input.reset();
+    this.input.enabled = true;
+    this.audio.resume();
     this.lastTs = 0; // следующий кадр — dt = 0
     platform.gameplayStart();
   }
@@ -561,7 +574,7 @@ export class Game {
       this.audio.suspend();
     } else {
       this.lastTs = 0;
-      this.audio.resume();
+      if (this.state !== STATE.PAUSED) this.audio.resume();
     }
   }
 
@@ -644,6 +657,8 @@ export class Game {
         if (this.state === STATE.PAUSED) {
           ui.hide('pause');
           if (this.prevState === STATE.TUTORIAL) this.startTutorial();
+          else if (this.save.screen === 'upgrades') this.openUpgrades();
+          else if (this.save.completed) this.startVictory();
           else this.startLevel(this.currentLevel);
         }
         break;

@@ -30,11 +30,19 @@ export function sanitizeSave(raw) {
   const d = defaultSave();
   d.level = num(raw.level, 1, TOTAL_LEVELS, 1);
   d.upgrades = sanitizeUpgrades(raw.upgrades);
-  d.points = num(raw.points, 0, PLAYER.pointsPerLevel, 0);
-  // нельзя иметь больше 18 очков в сумме
-  if (totalUpgrades(d.upgrades) + d.points > MAX_POINTS_TOTAL) d.points = Math.max(0, MAX_POINTS_TOTAL - totalUpgrades(d.upgrades));
-  d.screen = raw.screen === 'upgrades' && d.points > 0 ? 'upgrades' : 'level';
-  d.completed = raw.completed === true;
+  // level — следующий уровень, в том числе на экране улучшений.
+  // При нехватке ячеек возвращаем заработанные очки на выбор игроку.
+  const earned = (d.level - 1) * PLAYER.pointsPerLevel;
+  let excess = totalUpgrades(d.upgrades) - earned;
+  // Повреждённые лишние ячейки снимаем в обратном порядке кругового автораспределения.
+  while (excess > 0) {
+    for (const id of ['power', 'health', 'speed']) {
+      if (excess > 0 && d.upgrades[id] > 0) { d.upgrades[id]--; excess--; }
+    }
+  }
+  d.points = Math.min(MAX_POINTS_TOTAL, earned) - totalUpgrades(d.upgrades);
+  d.screen = d.points > 0 ? 'upgrades' : 'level';
+  d.completed = raw.completed === true && d.level === TOTAL_LEVELS && d.points === 0;
   d.started = raw.started === true || d.level > 1 || d.screen === 'upgrades';
   d.tutorialSeen = raw.tutorialSeen === true;
   d.bossTipSeen = raw.bossTipSeen === true;

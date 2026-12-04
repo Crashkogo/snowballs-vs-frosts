@@ -44,11 +44,12 @@ export class AudioSystem {
     this.timer = 0;
     this.last = {};
     this.running = false;
+    this.paused = false;
   }
 
   unlock() {
     if (this.unlocked) {
-      if (this.ctx && this.ctx.state === 'suspended') this.ctx.resume();
+      if (!this.paused && this.ctx && this.ctx.state === 'suspended') this.ctx.resume().catch(() => {});
       return;
     }
     try {
@@ -97,9 +98,11 @@ export class AudioSystem {
   }
 
   suspend() {
+    this.paused = true;
     if (this.ctx && this.ctx.state === 'running') this.ctx.suspend();
   }
   resume() {
+    this.paused = false;
     if (this.ctx && this.ctx.state === 'suspended' && document.visibilityState === 'visible') this.ctx.resume();
   }
 

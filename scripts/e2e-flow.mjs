@@ -1,20 +1,35 @@
 // Сквозной тест в браузере. Нужен Playwright: npm i -D playwright && npx playwright install chromium
 // Запуск: npm run build && node scripts/e2e-flow.mjs
 import { chromium } from 'playwright';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { auditBrowser } from './e2e-audit.mjs';
+import { fileURLToPath } from 'node:url';
+import { createServer } from 'node:http';
+import { readFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
-const DIST = pathToFileURL(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../dist/index.html')).href;
-const url = DIST + '?debug=1';
+const dist = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../dist/index.html');
+const artifacts = path.resolve('test-artifacts');
+await mkdir(artifacts, { recursive: true });
+const html = await readFile(dist);
+const server = createServer((req, res) => {
+  res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' }); res.end(html);
+});
+await new Promise((resolve, reject) => { server.once('error', reject); server.listen(0, '127.0.0.1', resolve); });
+const url = 'http://127.0.0.1:' + server.address().port + '/?debug=1';
+let browser;
+let passed = 0, failed = 0;
+try {
 const driveSrc = `(g)=>{ const w=g.world; if(!w||!w.player) return; let best=null,bd=1e9; for(const e of w.enemies){ if(e.defeated||e.entering) continue; const d=Math.hypot(e.x-w.player.x,e.y-w.player.y); if(d<bd){bd=d;best=e;} } const k=g.input.dirs; k.left=k.right=k.up=k.down=0; if(best && bd>200){ const dx=best.x-w.player.x, dy=best.y-w.player.y; k.right=dx>30?1:0; k.left=dx<-30?1:0; k.down=dy>30?1:0; k.up=dy<-30?1:0; } }`; // «игрок» подходит к врагам, как это делает человек
-const browser = await chromium.launch();
+browser = await chromium.launch();
 const errors = []; const log = (...a)=>console.log(...a);
 const ctx = await browser.newContext({ viewport:{width:1000,height:700} });
 const page = await ctx.newPage();
 page.on('console', m => { if (m.type()==='error' || m.type()==='warning') errors.push('console.'+m.type()+': '+m.text()); });
 page.on('pageerror', e => errors.push('pageerror: '+e.message));
-const ok = (name, cond, extra='') => log((cond?'PASS':'FAIL')+' — '+name+(extra?' '+extra:''));
+const ok = (name, cond, extra='') => { cond ? passed++ : failed++; log((cond?'PASS':'FAIL')+' — '+name+(extra?' '+extra:'')); };
+const shot = name => page.screenshot({path:path.join(artifacts,name+'.png')});
 await page.goto(url); await page.evaluate(()=>localStorage.clear()); await page.reload(); await page.waitForTimeout(400);
 ok('menu shown, no continue', await page.evaluate(()=>getComputedStyle(document.querySelector('#btn-continue')).display==='none'));
+await shot('menu');
 await page.click('[data-action=play]'); await page.waitForTimeout(300);
 ok('tutorial state', await page.evaluate(()=>window.__game.state)==='TUTORIAL');
 // pause by Escape + visibility
@@ -93,7 +108,7 @@ for (let L=1; L<=10; L++) {
 await page.waitForTimeout(300);
 ok('victory screen visible', await page.evaluate(()=>document.querySelector('#victory').classList.contains('show')));
 log('victory stats text:', await page.evaluate(()=>document.querySelector('#victory-stats').innerText.replace(/\n/g,' | ')));
-await page.screenshot({path:'/tmp/f_victory.png'});
+await shot('victory');
 const saved = await page.evaluate(()=>localStorage.getItem('snezhki-vs-morozy.save'));
 log('save:', saved);
 await page.reload(); await page.waitForTimeout(400);
@@ -119,6 +134,12 @@ await page.setViewportSize({width:420,height:800}); await page.waitForTimeout(30
 await page.setViewportSize({width:900,height:420}); await page.waitForTimeout(300);
 const after = await page.evaluate(()=>({lvl:window.__game.world && window.__game.world.levelNumber, t:window.__game.world && window.__game.world.time, st:window.__game.state}));
 ok('resize does not reset game', after.lvl===before.lvl && after.t>=before.t, JSON.stringify([before,after]));
-await page.screenshot({path:'/tmp/f_landscape_phone.png'});
+await shot('landscape');
+await auditBrowser(browser, url, artifacts, ok, errors);
 log('ERRORS:\n'+errors.join('\n'));
-await browser.close();
+ok('no unexpected browser errors', errors.length===0, errors.join('\n'));
+console.log(`Browser assertions: ${passed} passed, ${failed} failed`);
+if (failed) process.exitCode = 1;
+} catch (error) { console.error(error); process.exitCode = 1; } finally {
+  try { await browser?.close(); } finally { await new Promise(resolve => server.close(resolve)); }
+}

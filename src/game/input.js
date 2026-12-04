@@ -16,6 +16,7 @@ export class Input {
     this.canvas = canvas;
     this.cb = cb;
     this.dirs = { up: 0, down: 0, left: 0, right: 0 };
+    this.keys = new Set();
     this.joy = { active: false, id: -1, bx: 0, by: 0, kx: 0, ky: 0, radius: 56, vx: 0, vy: 0 };
     this.enabled = true; // false — клавиши не перехватываются (меню)
     this.lastKind = 'unknown';
@@ -40,6 +41,8 @@ export class Input {
   onKeyDown(e) {
     const dir = KEY_MAP[e.code];
     if (dir) {
+      if (!this.enabled) return;
+      this.keys.add(e.code);
       this.dirs[dir] = 1;
       this.lastKind = 'keyboard';
       this.cb.onAnyInput('keyboard');
@@ -54,7 +57,10 @@ export class Input {
 
   onKeyUp(e) {
     const dir = KEY_MAP[e.code];
-    if (dir) this.dirs[dir] = 0;
+    if (dir) {
+      this.keys.delete(e.code);
+      this.dirs[dir] = Number([...this.keys].some((code) => KEY_MAP[code] === dir));
+    }
   }
 
   rel(e) {
@@ -132,11 +138,13 @@ export class Input {
 
   /** Немедленно прекращает любое движение (потеря фокуса, пауза, смена экрана). */
   reset() {
+    this.keys.clear();
     this.dirs.up = this.dirs.down = this.dirs.left = this.dirs.right = 0;
     this.releaseJoy();
   }
 
   get vector() {
+    if (!this.enabled) return { x: 0, y: 0 };
     const j = this.joy;
     if (j.active && (j.vx !== 0 || j.vy !== 0)) return { x: j.vx, y: j.vy };
     let x = this.dirs.right - this.dirs.left;

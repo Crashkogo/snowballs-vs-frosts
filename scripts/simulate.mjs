@@ -21,6 +21,8 @@ import { spawn } from 'node:child_process';
 import os from 'node:os';
 import path from 'node:path';
 import fs from 'node:fs';
+import { randomBytes } from 'node:crypto';
+import { mulberry32 } from '../src/game/util.js';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -44,6 +46,14 @@ const BOTS = {
 };
 
 async function runTask(task) {
+  const identity = JSON.stringify([task.boss || false, task.bot, task.upg, task.hp, task.start, task.level]);
+  let hash = task.seed >>> 0;
+  for (const c of identity) hash = Math.imul(hash ^ c.charCodeAt(0), 16777619) >>> 0;
+  let botRandom;
+  const resetRandom = (run) => {
+    Math.random = mulberry32((hash + Math.imul(run + 1, 0x9e3779b9)) >>> 0);
+    botRandom = mulberry32((hash ^ Math.imul(run + 1, 0x85ebca6b)) >>> 0);
+  };
   const { World } = await load('game/sim/world.js');
   const { computePlayerStats, autoUpgradesForLevel, emptyUpgrades } = await load('game/upgrades.js');
   const { ARENA, PLAYER } = await load('game/config.js');
@@ -72,7 +82,7 @@ async function runTask(task) {
     return function (w) {
       timer -= 1 / 60;
       if (timer > 0) return dir;
-      timer = skill.react * (0.7 + 0.6 * Math.random());
+      timer = skill.react * (0.7 + 0.6 * botRandom());
       const p = w.player;
       let tgt = null;
       let td = Infinity;
@@ -94,7 +104,7 @@ async function runTask(task) {
       let best = dir;
       let bestCost = Infinity;
       for (const c of cands) {
-        let cost = Math.random() * skill.noise;
+        let cost = botRandom() * skill.noise;
         let ex = p.x;
         let ey = p.y;
         for (const t of steps) {
@@ -227,6 +237,7 @@ async function runTask(task) {
   if (task.boss) {
     const R = { n: task.runs, wins: 0, durWin: 0, durAll: 0, dmg: 0, dmgBy: {}, uses: {}, heals: 0, active: 0, passive: 0, armorT: 0, timeouts: 0, hpLeft: 0 };
     for (let r = 0; r < task.runs; r++) {
+      resetRandom(r);
       const o = runBoss(task.level - 1);
       const s = o.w.stats;
       const dur = (s.bossEnd !== null ? s.bossEnd : o.w.time) - (s.bossStart !== null ? s.bossStart : o.w.time);
@@ -246,7 +257,10 @@ async function runTask(task) {
 
   const R = { wins: 0, n: task.runs, tWin: 0, tAll: 0, dmgAll: 0, heals: 0, candies: 0, spawned: 0, diedNoAttack: 0, kills: 0, fSum: 0, fN: 0, fRange: 0, waveLoss: 0, bossLoss: 0, timeout: 0, maxCandies: 0, bossT: 0, bossN: 0, bossDmg: 0, bossReached: 0 };
   for (let r = 0; r < task.runs; r++) {
+    resetRandom(r);
     const o = runLevel(task.level - 1);
+    R.dmgBy ||= {};
+    for (const [k,v] of Object.entries(o.s.dmgBy)) R.dmgBy[k] = (R.dmgBy[k] || 0) + v;
     if (o.won) { R.wins++; R.tWin += o.t; }
     else if (o.where === 'wave') R.waveLoss++;
     else if (o.where === 'boss') R.bossLoss++;
@@ -283,6 +297,14 @@ const upgs = String(args.upg || 'balanced').split(',');
 const hps = String(args.hp || '1').split(',').map(Number);
 const starts = String(args.start || 'center').split(',');
 const jobs = Number(args.jobs || os.cpus().length);
+const seed = args.seed === undefined ? randomBytes(4).readUInt32LE() : Number(args.seed);
+if (!Number.isInteger(seed) || seed < 0 || seed > 0xffffffff ||
+    !Number.isInteger(runs) || runs < 1 || !Number.isInteger(jobs) || jobs < 1 ||
+    levels.some((n) => !Number.isInteger(n) || n < 1 || n > 10) ||
+    bots.some((b) => !BOTS[b]) || upgs.some((u) => !['balanced','speed','health','power','none'].includes(u)) ||
+    hps.some((hp) => !Number.isFinite(hp) || hp <= 0 || hp > 1) ||
+    starts.some((s) => !['center','corner','random'].includes(s))) throw new Error('Некорректные параметры симуляции');
+console.log(`seed=${seed}`);
 
 const tasks = [];
 if (bossMode) {
@@ -291,20 +313,23 @@ if (bossMode) {
   for (const bot of bots) for (const upg of upgs) for (const level of levels) tasks.push({ bot, upg, level, runs });
 }
 const results = [];
+for (const task of tasks) task.seed = seed;
 let next = 0;
 let active = 0;
-await new Promise((resolve) => {
+await new Promise((resolve, reject) => {
   const pump = () => {
     while (active < jobs && next < tasks.length) {
       const task = tasks[next++];
       active++;
       const ch = spawn(process.execPath, [fileURLToPath(import.meta.url), '--child=' + JSON.stringify(task)], { env: process.env });
       let buf = '';
+      ch.on('error', reject);
       ch.stdout.on('data', (d) => (buf += d));
       ch.stderr.on('data', (d) => process.stderr.write(d));
-      ch.on('close', () => {
+      ch.on('close', (code) => {
         active--;
         const line = buf.split('\n').find((l) => l.startsWith('@@'));
+        if (code !== 0 || !line) { reject(new Error(`Worker failed: ${code}`)); return; }
         if (line) results.push(JSON.parse(line.slice(2)));
         if (next >= tasks.length && active === 0) resolve();
         else pump();
@@ -314,6 +339,7 @@ await new Promise((resolve) => {
   pump();
 });
 
+results.sort((a, b) => tasks.findIndex((t) => JSON.stringify(t) === JSON.stringify(a.task)) - tasks.findIndex((t) => JSON.stringify(t) === JSON.stringify(b.task)));
 if (args.out) fs.writeFileSync(String(args.out), JSON.stringify(results, null, 1));
 const pct = (a, b) => (b ? Math.round((100 * a) / b) + '%' : '-');
 

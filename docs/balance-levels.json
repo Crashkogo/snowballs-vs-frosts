@@ -1,0 +1,7286 @@
+[
+ {
+  "task": {
+   "bot": "still",
+   "upg": "balanced",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 169.31666666666345,
+   "dmgAll": 719,
+   "heals": 0,
+   "candies": 324,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 39,
+   "fSum": 137.61666666666875,
+   "fN": 40,
+   "fRange": 35.216666666667,
+   "waveLoss": 1,
+   "bossLoss": 4,
+   "timeout": 0,
+   "maxCandies": 25,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 299,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 420,
+    "throw": 221,
+    "ring": 78
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "balanced",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 81.80000000000157,
+   "dmgAll": 605.1760000000002,
+   "heals": 0,
+   "candies": 100,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 16,
+   "fSum": 116.43333333333432,
+   "fN": 35,
+   "fRange": 33.53333333333353,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 5,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 605.1760000000002
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "balanced",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 95.21666666666766,
+   "dmgAll": 610.304,
+   "heals": 0,
+   "candies": 113,
+   "spawned": 52,
+   "diedNoAttack": 0,
+   "kills": 29,
+   "fSum": 154.7500000000018,
+   "fN": 46,
+   "fRange": 42.7500000000003,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 5,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 610.304
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "balanced",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 90.11666666666795,
+   "dmgAll": 679.616,
+   "heals": 0,
+   "candies": 132,
+   "spawned": 55,
+   "diedNoAttack": 0,
+   "kills": 26,
+   "fSum": 152.58333333333525,
+   "fN": 48,
+   "fRange": 45.55000000000051,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 6,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 679.616
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "balanced",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 90.73333333333458,
+   "dmgAll": 767.1360000000001,
+   "heals": 0,
+   "candies": 162,
+   "spawned": 55,
+   "diedNoAttack": 0,
+   "kills": 21,
+   "fSum": 162.00000000000142,
+   "fN": 53,
+   "fRange": 48.40000000000045,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 7,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 767.1360000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "balanced",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 91.73333333333453,
+   "dmgAll": 750.4799999999999,
+   "heals": 0,
+   "candies": 172,
+   "spawned": 66,
+   "diedNoAttack": 0,
+   "kills": 27,
+   "fSum": 190.48333333333596,
+   "fN": 59,
+   "fRange": 57.11666666666747,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 750.4799999999999
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "balanced",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 87.23333333333478,
+   "dmgAll": 824.3680000000002,
+   "heals": 0,
+   "candies": 156,
+   "spawned": 75,
+   "diedNoAttack": 3,
+   "kills": 30,
+   "fSum": 201.90000000000418,
+   "fN": 65,
+   "fRange": 60.866666666668095,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 824.3680000000002
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "balanced",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 96.50000000000092,
+   "dmgAll": 906.224,
+   "heals": 0,
+   "candies": 179,
+   "spawned": 87,
+   "diedNoAttack": 3,
+   "kills": 37,
+   "fSum": 231.43333333333757,
+   "fN": 76,
+   "fRange": 71.03333333333475,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 906.224
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "balanced",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 97.40000000000087,
+   "dmgAll": 911.872,
+   "heals": 0,
+   "candies": 189,
+   "spawned": 91,
+   "diedNoAttack": 3,
+   "kills": 38,
+   "fSum": 239.36666666667116,
+   "fN": 80,
+   "fRange": 76.26666666666829,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 911.872
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "balanced",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 94.18333333333439,
+   "dmgAll": 981.6880000000001,
+   "heals": 0,
+   "candies": 206,
+   "spawned": 90,
+   "diedNoAttack": 4,
+   "kills": 31,
+   "fSum": 231.65000000000427,
+   "fN": 79,
+   "fRange": 73.933333333335,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 981.6880000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "speed",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 120.74999999999956,
+   "dmgAll": 610,
+   "heals": 0,
+   "candies": 156,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 33,
+   "fSum": 130.0833333333353,
+   "fN": 39,
+   "fRange": 37.25000000000049,
+   "waveLoss": 3,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 23,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 130,
+   "bossReached": 2,
+   "dmgBy": {
+    "candy": 480,
+    "throw": 104,
+    "ring": 26
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "speed",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 82.96666666666826,
+   "dmgAll": 516.1200000000001,
+   "heals": 0,
+   "candies": 101,
+   "spawned": 37,
+   "diedNoAttack": 0,
+   "kills": 13,
+   "fSum": 110.68333333333439,
+   "fN": 34,
+   "fRange": 29.850000000000335,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 6,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 516.1200000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "speed",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 83.55000000000139,
+   "dmgAll": 536.5759999999999,
+   "heals": 0,
+   "candies": 105,
+   "spawned": 39,
+   "diedNoAttack": 0,
+   "kills": 15,
+   "fSum": 103.78333333333403,
+   "fN": 32,
+   "fRange": 29.200000000000163,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 7,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 536.5759999999999
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "speed",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 71.71666666666813,
+   "dmgAll": 522.144,
+   "heals": 0,
+   "candies": 104,
+   "spawned": 37,
+   "diedNoAttack": 0,
+   "kills": 7,
+   "fSum": 100.66666666666677,
+   "fN": 33,
+   "fRange": 30.816666666666755,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 522.144
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "speed",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 82.26666666666826,
+   "dmgAll": 691.6800000000001,
+   "heals": 0,
+   "candies": 142,
+   "spawned": 47,
+   "diedNoAttack": 0,
+   "kills": 12,
+   "fSum": 142.1500000000015,
+   "fN": 44,
+   "fRange": 41.51666666666726,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 7,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 691.6800000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "speed",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 96.2666666666676,
+   "dmgAll": 820.4399999999999,
+   "heals": 0,
+   "candies": 191,
+   "spawned": 54,
+   "diedNoAttack": 0,
+   "kills": 15,
+   "fSum": 163.30000000000163,
+   "fN": 50,
+   "fRange": 46.70000000000063,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 820.4399999999999
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "speed",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 100.26666666666738,
+   "dmgAll": 973.3760000000002,
+   "heals": 0,
+   "candies": 207,
+   "spawned": 58,
+   "diedNoAttack": 0,
+   "kills": 13,
+   "fSum": 172.1666666666687,
+   "fN": 55,
+   "fRange": 52.45000000000076,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 973.3760000000002
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "speed",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 97.81666666666752,
+   "dmgAll": 975.6000000000003,
+   "heals": 0,
+   "candies": 194,
+   "spawned": 72,
+   "diedNoAttack": 0,
+   "kills": 22,
+   "fSum": 210.7166666666693,
+   "fN": 67,
+   "fRange": 62.55000000000092,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 975.6000000000003
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "speed",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 99.11666666666744,
+   "dmgAll": 977.6320000000001,
+   "heals": 0,
+   "candies": 185,
+   "spawned": 87,
+   "diedNoAttack": 6,
+   "kills": 33,
+   "fSum": 225.81666666667093,
+   "fN": 75,
+   "fRange": 68.18333333333493,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 977.6320000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "speed",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 93.20000000000111,
+   "dmgAll": 1000.524,
+   "heals": 0,
+   "candies": 204,
+   "spawned": 96,
+   "diedNoAttack": 4,
+   "kills": 38,
+   "fSum": 262.43333333333817,
+   "fN": 90,
+   "fRange": 83.33333333333505,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1000.524
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "health",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 153.61666666666437,
+   "dmgAll": 677,
+   "heals": 0,
+   "candies": 292,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 36,
+   "fSum": 137.91666666666896,
+   "fN": 40,
+   "fRange": 36.766666666667135,
+   "waveLoss": 2,
+   "bossLoss": 3,
+   "timeout": 0,
+   "maxCandies": 25,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 247,
+   "bossReached": 3,
+   "dmgBy": {
+    "candy": 430,
+    "throw": 156,
+    "ring": 91
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "health",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 99.8666666666674,
+   "dmgAll": 678.0400000000002,
+   "heals": 0,
+   "candies": 129,
+   "spawned": 46,
+   "diedNoAttack": 0,
+   "kills": 21,
+   "fSum": 130.33333333333402,
+   "fN": 39,
+   "fRange": 35.983333333333285,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 6,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 678.0400000000002
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "health",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 110.33333333333347,
+   "dmgAll": 833.5360000000002,
+   "heals": 0,
+   "candies": 151,
+   "spawned": 46,
+   "diedNoAttack": 0,
+   "kills": 21,
+   "fSum": 136.26666666666733,
+   "fN": 42,
+   "fRange": 38.86666666666662,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 6,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 833.5360000000002
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "health",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 119.53333333333295,
+   "dmgAll": 980.056,
+   "heals": 0,
+   "candies": 201,
+   "spawned": 53,
+   "diedNoAttack": 0,
+   "kills": 24,
+   "fSum": 160.6166666666662,
+   "fN": 50,
+   "fRange": 47.699999999999584,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 980.056
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "health",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 105.41666666666708,
+   "dmgAll": 970.4479999999998,
+   "heals": 0,
+   "candies": 190,
+   "spawned": 64,
+   "diedNoAttack": 0,
+   "kills": 30,
+   "fSum": 189.78333333333464,
+   "fN": 58,
+   "fRange": 54.733333333333704,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 7,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 970.4479999999998
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "health",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 106.66666666666701,
+   "dmgAll": 985.8,
+   "heals": 0,
+   "candies": 197,
+   "spawned": 82,
+   "diedNoAttack": 4,
+   "kills": 45,
+   "fSum": 222.58333333333655,
+   "fN": 73,
+   "fRange": 68.95000000000097,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 985.8
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "health",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 102.85000000000056,
+   "dmgAll": 979.8080000000002,
+   "heals": 0,
+   "candies": 199,
+   "spawned": 86,
+   "diedNoAttack": 6,
+   "kills": 43,
+   "fSum": 225.5666666666708,
+   "fN": 74,
+   "fRange": 68.9000000000011,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 979.8080000000002
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "health",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 105.03333333333377,
+   "dmgAll": 990.7760000000001,
+   "heals": 0,
+   "candies": 207,
+   "spawned": 92,
+   "diedNoAttack": 5,
+   "kills": 42,
+   "fSum": 238.6166666666705,
+   "fN": 79,
+   "fRange": 72.41666666666808,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 990.7760000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "health",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 96.63333333333425,
+   "dmgAll": 986.4,
+   "heals": 0,
+   "candies": 183,
+   "spawned": 90,
+   "diedNoAttack": 6,
+   "kills": 35,
+   "fSum": 226.25000000000446,
+   "fN": 76,
+   "fRange": 71.85000000000151,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 986.4
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "health",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 94.90000000000101,
+   "dmgAll": 988.336,
+   "heals": 0,
+   "candies": 209,
+   "spawned": 93,
+   "diedNoAttack": 5,
+   "kills": 34,
+   "fSum": 252.08333333333792,
+   "fN": 84,
+   "fRange": 79.1000000000017,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 988.336
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "power",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 149.71666666666457,
+   "dmgAll": 667,
+   "heals": 0,
+   "candies": 268,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 36,
+   "fSum": 136.883333333336,
+   "fN": 40,
+   "fRange": 38.15000000000042,
+   "waveLoss": 2,
+   "bossLoss": 3,
+   "timeout": 0,
+   "maxCandies": 24,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 247,
+   "bossReached": 3,
+   "dmgBy": {
+    "candy": 420,
+    "ring": 65,
+    "throw": 182
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "power",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 88.28333333333458,
+   "dmgAll": 522.1920000000001,
+   "heals": 0,
+   "candies": 105,
+   "spawned": 50,
+   "diedNoAttack": 0,
+   "kills": 25,
+   "fSum": 144.1000000000017,
+   "fN": 44,
+   "fRange": 40.65000000000033,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 5,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 522.1920000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "power",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 81.10000000000132,
+   "dmgAll": 530.4319999999999,
+   "heals": 0,
+   "candies": 83,
+   "spawned": 58,
+   "diedNoAttack": 6,
+   "kills": 36,
+   "fSum": 140.90000000000217,
+   "fN": 44,
+   "fRange": 40.85000000000052,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 5,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 530.4319999999999
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "power",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 79.03333333333494,
+   "dmgAll": 524.216,
+   "heals": 0,
+   "candies": 95,
+   "spawned": 64,
+   "diedNoAttack": 6,
+   "kills": 34,
+   "fSum": 161.70000000000312,
+   "fN": 50,
+   "fRange": 47.41666666666763,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 6,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 524.216
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "power",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 76.76666666666819,
+   "dmgAll": 532.384,
+   "heals": 0,
+   "candies": 105,
+   "spawned": 64,
+   "diedNoAttack": 7,
+   "kills": 30,
+   "fSum": 150.56666666666928,
+   "fN": 49,
+   "fRange": 46.666666666667666,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 7,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 532.384
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "power",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 73.65000000000155,
+   "dmgAll": 544.84,
+   "heals": 0,
+   "candies": 96,
+   "spawned": 70,
+   "diedNoAttack": 7,
+   "kills": 32,
+   "fSum": 171.13333333333696,
+   "fN": 54,
+   "fRange": 51.18333333333476,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 544.84
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "power",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 70.5000000000014,
+   "dmgAll": 532.7840000000001,
+   "heals": 0,
+   "candies": 103,
+   "spawned": 71,
+   "diedNoAttack": 4,
+   "kills": 27,
+   "fSum": 170.00000000000304,
+   "fN": 57,
+   "fRange": 54.916666666667965,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 532.7840000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "power",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 81.68333333333503,
+   "dmgAll": 661.2400000000001,
+   "heals": 0,
+   "candies": 133,
+   "spawned": 81,
+   "diedNoAttack": 6,
+   "kills": 32,
+   "fSum": 209.5166666666715,
+   "fN": 68,
+   "fRange": 63.31666666666845,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 661.2400000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "power",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 88.35000000000139,
+   "dmgAll": 837.3439999999999,
+   "heals": 0,
+   "candies": 165,
+   "spawned": 86,
+   "diedNoAttack": 5,
+   "kills": 32,
+   "fSum": 221.0166666666716,
+   "fN": 75,
+   "fRange": 69.48333333333517,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 837.3439999999999
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "still",
+   "upg": "power",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 90.36666666666794,
+   "dmgAll": 957.3120000000001,
+   "heals": 0,
+   "candies": 196,
+   "spawned": 95,
+   "diedNoAttack": 4,
+   "kills": 36,
+   "fSum": 243.71666666667124,
+   "fN": 82,
+   "fRange": 77.65000000000168,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 957.3120000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "balanced",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 4,
+   "n": 5,
+   "tWin": 312.21666666665413,
+   "tAll": 374.86666666665184,
+   "dmgAll": 602,
+   "heals": 3,
+   "candies": 1230,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 196.50000000000344,
+   "fN": 40,
+   "fRange": 38.93333333333398,
+   "waveLoss": 0,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 26,
+   "bossT": 218.11666666665434,
+   "bossN": 4,
+   "bossDmg": 507,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 90,
+    "ring": 390,
+    "throw": 117,
+    "contact": 5
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "balanced",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 381.0166666666515,
+   "dmgAll": 880.8120000000001,
+   "heals": 0,
+   "candies": 886,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 257.3999999999963,
+   "fN": 60,
+   "fRange": 57.849999999999355,
+   "waveLoss": 0,
+   "bossLoss": 5,
+   "timeout": 0,
+   "maxCandies": 49,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 550.9,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 303.6,
+    "contact": 31.212000000000003,
+    "throw": 196,
+    "wall": 280,
+    "ring": 70
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "balanced",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 342.3833333333203,
+   "dmgAll": 916.896,
+   "heals": 2,
+   "candies": 534,
+   "spawned": 75,
+   "diedNoAttack": 0,
+   "kills": 75,
+   "fSum": 326.24999999999426,
+   "fN": 75,
+   "fRange": 68.64999999999901,
+   "waveLoss": 0,
+   "bossLoss": 5,
+   "timeout": 0,
+   "maxCandies": 20,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 580,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 255.99999999999994,
+    "contact": 80.896,
+    "throw": 520,
+    "ring": 60
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "balanced",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 314.69999999998856,
+   "dmgAll": 920.648,
+   "heals": 0,
+   "candies": 595,
+   "spawned": 89,
+   "diedNoAttack": 0,
+   "kills": 83,
+   "fSum": 354.11666666666076,
+   "fN": 89,
+   "fRange": 86.3666666666653,
+   "waveLoss": 1,
+   "bossLoss": 4,
+   "timeout": 0,
+   "maxCandies": 22,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 384,
+   "bossReached": 4,
+   "dmgBy": {
+    "contact": 105.67200000000001,
+    "candy": 430.976,
+    "throw": 336,
+    "ring": 48
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "balanced",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 360.0666666666527,
+   "dmgAll": 1148.336,
+   "heals": 2,
+   "candies": 856,
+   "spawned": 107,
+   "diedNoAttack": 0,
+   "kills": 100,
+   "fSum": 384.2833333333243,
+   "fN": 105,
+   "fRange": 99.89999999999755,
+   "waveLoss": 1,
+   "bossLoss": 4,
+   "timeout": 0,
+   "maxCandies": 27,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 486,
+   "bossReached": 4,
+   "dmgBy": {
+    "contact": 111.088,
+    "candy": 551.2479999999999,
+    "throw": 378,
+    "spiral": 54,
+    "ring": 27,
+    "wall": 27
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "balanced",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 379.2999999999849,
+   "dmgAll": 1062.4900000000002,
+   "heals": 3,
+   "candies": 805,
+   "spawned": 125,
+   "diedNoAttack": 0,
+   "kills": 110,
+   "fSum": 431.0166666666586,
+   "fN": 121,
+   "fRange": 117.69999999999764,
+   "waveLoss": 2,
+   "bossLoss": 3,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 334.8,
+   "bossReached": 3,
+   "dmgBy": {
+    "candy": 588.3000000000001,
+    "contact": 139.39000000000001,
+    "throw": 297,
+    "avalanche": 37.8
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "balanced",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 339.58333333332047,
+   "dmgAll": 1156.6219999999998,
+   "heals": 5,
+   "candies": 772,
+   "spawned": 130,
+   "diedNoAttack": 2,
+   "kills": 104,
+   "fSum": 446.61666666666144,
+   "fN": 127,
+   "fRange": 123.54999999999795,
+   "waveLoss": 3,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 16,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 271.15,
+   "bossReached": 2,
+   "dmgBy": {
+    "candy": 717.168,
+    "contact": 178.45399999999998,
+    "throw": 174,
+    "spiral": 87
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "balanced",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 341.04999999998705,
+   "dmgAll": 1102.31,
+   "heals": 2,
+   "candies": 805,
+   "spawned": 149,
+   "diedNoAttack": 4,
+   "kills": 109,
+   "fSum": 470.14999999999384,
+   "fN": 137,
+   "fRange": 129.76666666666466,
+   "waveLoss": 4,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 35,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 124.00000000000003,
+   "bossReached": 1,
+   "dmgBy": {
+    "candy": 817.3360000000001,
+    "contact": 160.97400000000002,
+    "throw": 93,
+    "wall": 31
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "balanced",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 297.66666666665617,
+   "dmgAll": 998.456,
+   "heals": 2,
+   "candies": 686,
+   "spawned": 151,
+   "diedNoAttack": 1,
+   "kills": 98,
+   "fSum": 475.7166666666584,
+   "fN": 146,
+   "fRange": 138.54999999999728,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 7,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "contact": 230.16000000000003,
+    "candy": 768.296
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "balanced",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 345.31666666665353,
+   "dmgAll": 1086.3940000000002,
+   "heals": 2,
+   "candies": 930,
+   "spawned": 171,
+   "diedNoAttack": 5,
+   "kills": 115,
+   "fSum": 517.9333333333257,
+   "fN": 160,
+   "fRange": 155.1666666666638,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 838.7560000000001,
+    "contact": 247.63799999999998
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "speed",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 249.08333333332305,
+   "tAll": 391.5166666666509,
+   "dmgAll": 631,
+   "heals": 2,
+   "candies": 1297,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 191.05000000000217,
+   "fN": 40,
+   "fRange": 37.65000000000055,
+   "waveLoss": 0,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 27,
+   "bossT": 175.01666666665676,
+   "bossN": 3,
+   "bossDmg": 481,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 130,
+    "contact": 20,
+    "ring": 403,
+    "throw": 78
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "speed",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 397.8333333333172,
+   "dmgAll": 749.748,
+   "heals": 1,
+   "candies": 949,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 252.13333333332935,
+   "fN": 60,
+   "fRange": 57.44999999999892,
+   "waveLoss": 0,
+   "bossLoss": 5,
+   "timeout": 0,
+   "maxCandies": 51,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 518,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 96.14,
+    "candy": 135.608,
+    "ring": 42,
+    "throw": 238,
+    "wall": 238
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "speed",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 395.81666666665063,
+   "dmgAll": 795.8720000000001,
+   "heals": 0,
+   "candies": 639,
+   "spawned": 75,
+   "diedNoAttack": 0,
+   "kills": 75,
+   "fSum": 289.0499999999924,
+   "fN": 75,
+   "fRange": 74.48333333333133,
+   "waveLoss": 0,
+   "bossLoss": 5,
+   "timeout": 0,
+   "maxCandies": 20,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 460,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 67.584,
+    "candy": 268.288,
+    "throw": 360,
+    "ring": 100
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "speed",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 363.58333333331916,
+   "dmgAll": 639.2080000000001,
+   "heals": 0,
+   "candies": 694,
+   "spawned": 88,
+   "diedNoAttack": 0,
+   "kills": 73,
+   "fSum": 301.0333333333254,
+   "fN": 86,
+   "fRange": 79.04999999999798,
+   "waveLoss": 3,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 23,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 144,
+   "bossReached": 2,
+   "dmgBy": {
+    "candy": 412.32800000000003,
+    "contact": 82.88000000000001,
+    "throw": 120,
+    "ring": 24
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "speed",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 400.6166666666503,
+   "dmgAll": 844.8,
+   "heals": 0,
+   "candies": 865,
+   "spawned": 106,
+   "diedNoAttack": 0,
+   "kills": 86,
+   "fSum": 364.1166666666564,
+   "fN": 104,
+   "fRange": 93.58333333333069,
+   "waveLoss": 3,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 26,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 216,
+   "bossReached": 2,
+   "dmgBy": {
+    "candy": 488.368,
+    "contact": 140.43200000000002,
+    "throw": 108,
+    "ring": 108
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "speed",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 427.61666666665474,
+   "dmgAll": 947.3900000000001,
+   "heals": 1,
+   "candies": 931,
+   "spawned": 118,
+   "diedNoAttack": 0,
+   "kills": 87,
+   "fSum": 390.7499999999884,
+   "fN": 115,
+   "fRange": 108.09999999999681,
+   "waveLoss": 4,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 129.60000000000002,
+   "bossReached": 1,
+   "dmgBy": {
+    "candy": 660.3800000000001,
+    "contact": 157.41,
+    "throw": 54,
+    "avalanche": 75.6
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "speed",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 614.3500000000307,
+   "dmgAll": 1337.5900000000001,
+   "heals": 1,
+   "candies": 1448,
+   "spawned": 133,
+   "diedNoAttack": 0,
+   "kills": 115,
+   "fSum": 430.76666666665466,
+   "fN": 132,
+   "fRange": 125.2833333333297,
+   "waveLoss": 2,
+   "bossLoss": 3,
+   "timeout": 0,
+   "maxCandies": 16,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 445.15,
+   "bossReached": 3,
+   "dmgBy": {
+    "candy": 633.552,
+    "contact": 269.038,
+    "throw": 319,
+    "spiral": 116
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "speed",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 467.7166666666465,
+   "dmgAll": 1266.4180000000001,
+   "heals": 2,
+   "candies": 1133,
+   "spawned": 152,
+   "diedNoAttack": 0,
+   "kills": 123,
+   "fSum": 487.48333333332215,
+   "fN": 151,
+   "fRange": 148.44999999999595,
+   "waveLoss": 3,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 36,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 248.00000000000003,
+   "bossReached": 2,
+   "dmgBy": {
+    "candy": 790.236,
+    "contact": 228.18200000000002,
+    "throw": 186,
+    "wall": 62
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "speed",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 333.7166666666542,
+   "dmgAll": 1018.184,
+   "heals": 1,
+   "candies": 760,
+   "spawned": 150,
+   "diedNoAttack": 3,
+   "kills": 96,
+   "fSum": 442.04999999999507,
+   "fN": 139,
+   "fRange": 132.11666666666466,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 7,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 762.816,
+    "contact": 255.368
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "speed",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 283.2333333333237,
+   "dmgAll": 1064.234,
+   "heals": 2,
+   "candies": 743,
+   "spawned": 155,
+   "diedNoAttack": 3,
+   "kills": 95,
+   "fSum": 491.06666666665893,
+   "fN": 151,
+   "fRange": 147.24999999999756,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 827.6760000000002,
+    "contact": 236.55800000000005
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "health",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 248.78333333332307,
+   "tAll": 399.71666666665044,
+   "dmgAll": 645,
+   "heals": 5,
+   "candies": 1344,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 190.61666666666963,
+   "fN": 40,
+   "fRange": 35.16666666666719,
+   "waveLoss": 0,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 26,
+   "bossT": 173.13333333332355,
+   "bossN": 3,
+   "bossDmg": 520,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 120,
+    "throw": 169,
+    "ring": 351,
+    "contact": 5
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "health",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 471.8166666666463,
+   "dmgAll": 1032.104,
+   "heals": 1,
+   "candies": 1317,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 276.899999999996,
+   "fN": 60,
+   "fRange": 58.43333333333257,
+   "waveLoss": 0,
+   "bossLoss": 5,
+   "timeout": 0,
+   "maxCandies": 52,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 686,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 297.528,
+    "contact": 48.57600000000001,
+    "throw": 238,
+    "wall": 350,
+    "ring": 98
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "health",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 412.6166666666496,
+   "dmgAll": 1207.424,
+   "heals": 0,
+   "candies": 648,
+   "spawned": 75,
+   "diedNoAttack": 0,
+   "kills": 75,
+   "fSum": 325.5333333333267,
+   "fN": 75,
+   "fRange": 73.13333333333165,
+   "waveLoss": 0,
+   "bossLoss": 5,
+   "timeout": 0,
+   "maxCandies": 20,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 720,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 446.46399999999994,
+    "contact": 40.96,
+    "throw": 660,
+    "ring": 60
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "health",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 546.50000000001,
+   "dmgAll": 1485.0880000000002,
+   "heals": 2,
+   "candies": 1210,
+   "spawned": 90,
+   "diedNoAttack": 0,
+   "kills": 87,
+   "fSum": 372.19999999999084,
+   "fN": 90,
+   "fRange": 82.91666666666482,
+   "waveLoss": 1,
+   "bossLoss": 4,
+   "timeout": 0,
+   "maxCandies": 22,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 648,
+   "bossReached": 4,
+   "dmgBy": {
+    "contact": 122.24800000000002,
+    "candy": 714.8400000000001,
+    "throw": 576,
+    "ring": 72
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "health",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 329.3166666666544,
+   "dmgAll": 1352.888,
+   "heals": 5,
+   "candies": 778,
+   "spawned": 109,
+   "diedNoAttack": 0,
+   "kills": 92,
+   "fSum": 436.399999999992,
+   "fN": 107,
+   "fRange": 99.73333333333142,
+   "waveLoss": 3,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 31,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 351,
+   "bossReached": 2,
+   "dmgBy": {
+    "candy": 941.1039999999999,
+    "contact": 60.784,
+    "throw": 297,
+    "ring": 27,
+    "spiral": 27
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "health",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 247.96666666665902,
+   "dmgAll": 1158.66,
+   "heals": 3,
+   "candies": 518,
+   "spawned": 114,
+   "diedNoAttack": 6,
+   "kills": 86,
+   "fSum": 434.44999999999806,
+   "fN": 105,
+   "fRange": 98.23333333333257,
+   "waveLoss": 4,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 118.79999999999998,
+   "bossReached": 1,
+   "dmgBy": {
+    "candy": 925.3800000000001,
+    "contact": 114.48000000000002,
+    "throw": 81,
+    "avalanche": 37.8
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "health",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 234.71666666665973,
+   "dmgAll": 1087.0080000000003,
+   "heals": 4,
+   "candies": 536,
+   "spawned": 134,
+   "diedNoAttack": 5,
+   "kills": 93,
+   "fSum": 500.61666666666184,
+   "fN": 125,
+   "fRange": 117.84999999999857,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 995.8880000000003,
+    "contact": 91.12
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "health",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 285.33333333332354,
+   "dmgAll": 1018.9599999999999,
+   "heals": 1,
+   "candies": 656,
+   "spawned": 146,
+   "diedNoAttack": 4,
+   "kills": 98,
+   "fSum": 563.3833333333262,
+   "fN": 140,
+   "fRange": 131.11666666666474,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 7,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 785.9000000000001,
+    "contact": 233.06000000000006
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "health",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 354.26666666665517,
+   "dmgAll": 1242.98,
+   "heals": 4,
+   "candies": 842,
+   "spawned": 156,
+   "diedNoAttack": 4,
+   "kills": 112,
+   "fSum": 494.5999999999935,
+   "fN": 145,
+   "fRange": 139.11666666666403,
+   "waveLoss": 4,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 39,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 210,
+   "bossReached": 1,
+   "dmgBy": {
+    "candy": 790.2160000000001,
+    "contact": 242.764,
+    "throw": 150,
+    "wall": 30,
+    "shock": 30
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "health",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 305.6833333333224,
+   "dmgAll": 1080.3000000000002,
+   "heals": 3,
+   "candies": 814,
+   "spawned": 160,
+   "diedNoAttack": 4,
+   "kills": 101,
+   "fSum": 487.24999999999295,
+   "fN": 152,
+   "fRange": 145.96666666666414,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 873.1040000000003,
+    "contact": 207.19600000000003
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "power",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 4,
+   "n": 5,
+   "tWin": 330.1999999999864,
+   "tAll": 425.2333333333156,
+   "dmgAll": 683,
+   "heals": 5,
+   "candies": 1450,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 187.60000000000204,
+   "fN": 40,
+   "fRange": 39.48333333333389,
+   "waveLoss": 0,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 27,
+   "bossT": 230.8666666666536,
+   "bossN": 4,
+   "bossDmg": 533,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 140,
+    "ring": 390,
+    "throw": 143,
+    "contact": 10
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "power",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 1,
+   "n": 5,
+   "tWin": 73.34999999999712,
+   "tAll": 324.71666666665465,
+   "dmgAll": 748.244,
+   "heals": 0,
+   "candies": 792,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 262.3499999999989,
+   "fN": 60,
+   "fRange": 58.949999999999974,
+   "waveLoss": 0,
+   "bossLoss": 4,
+   "timeout": 0,
+   "maxCandies": 50,
+   "bossT": 37.36666666666455,
+   "bossN": 1,
+   "bossDmg": 457.8,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 250.97599999999997,
+    "contact": 49.268,
+    "throw": 238,
+    "wall": 182,
+    "ring": 28
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "power",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 2,
+   "n": 5,
+   "tWin": 113.7499999999961,
+   "tAll": 285.0333333333236,
+   "dmgAll": 748.912,
+   "heals": 4,
+   "candies": 436,
+   "spawned": 75,
+   "diedNoAttack": 3,
+   "kills": 75,
+   "fSum": 334.9499999999988,
+   "fN": 72,
+   "fRange": 68.38333333333293,
+   "waveLoss": 0,
+   "bossLoss": 3,
+   "timeout": 0,
+   "maxCandies": 21,
+   "bossT": 46.349999999997365,
+   "bossN": 2,
+   "bossDmg": 454,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 264.192,
+    "contact": 30.720000000000002,
+    "throw": 340,
+    "snowfall": 26,
+    "ring": 60,
+    "avalanche": 28
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "power",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 211.59999999999184,
+   "tAll": 302.3999999999893,
+   "dmgAll": 724.8480000000002,
+   "heals": 5,
+   "candies": 560,
+   "spawned": 90,
+   "diedNoAttack": 7,
+   "kills": 86,
+   "fSum": 366.83333333333263,
+   "fN": 83,
+   "fRange": 76.46666666666634,
+   "waveLoss": 1,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 21,
+   "bossT": 89.24999999999494,
+   "bossN": 3,
+   "bossDmg": 240,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 459.9840000000001,
+    "throw": 216,
+    "contact": 24.864,
+    "ring": 24
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "power",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 135.96666666666536,
+   "dmgAll": 525.048,
+   "heals": 0,
+   "candies": 222,
+   "spawned": 89,
+   "diedNoAttack": 4,
+   "kills": 55,
+   "fSum": 296.3666666666676,
+   "fN": 76,
+   "fRange": 70.1166666666669,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 7,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 477.888,
+    "contact": 47.160000000000004
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "power",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 186.03333333332918,
+   "dmgAll": 546.4300000000001,
+   "heals": 2,
+   "candies": 370,
+   "spawned": 112,
+   "diedNoAttack": 4,
+   "kills": 74,
+   "fSum": 370.2999999999974,
+   "fN": 100,
+   "fRange": 95.86666666666598,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 417.64,
+    "contact": 128.79000000000002
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "power",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 161.16666666666393,
+   "dmgAll": 529.568,
+   "heals": 0,
+   "candies": 327,
+   "spawned": 104,
+   "diedNoAttack": 4,
+   "kills": 59,
+   "fSum": 340.91666666666606,
+   "fN": 95,
+   "fRange": 89.79999999999984,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 7,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 460.96000000000004,
+    "contact": 68.608
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "power",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 206.99999999999466,
+   "dmgAll": 719.7760000000001,
+   "heals": 2,
+   "candies": 452,
+   "spawned": 127,
+   "diedNoAttack": 4,
+   "kills": 78,
+   "fSum": 384.58333333333076,
+   "fN": 117,
+   "fRange": 110.94999999999897,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 587.528,
+    "contact": 132.24800000000002
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "power",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 275.4999999999908,
+   "dmgAll": 895.432,
+   "heals": 2,
+   "candies": 619,
+   "spawned": 146,
+   "diedNoAttack": 3,
+   "kills": 91,
+   "fSum": 473.43333333332885,
+   "fN": 138,
+   "fRange": 136.09999999999815,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 8,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 734.3199999999999,
+    "contact": 161.11200000000002
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "circle",
+   "upg": "power",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 379.66666666665157,
+   "dmgAll": 1214.2020000000002,
+   "heals": 4,
+   "candies": 1044,
+   "spawned": 170,
+   "diedNoAttack": 3,
+   "kills": 123,
+   "fSum": 529.466666666658,
+   "fN": 164,
+   "fRange": 163.84999999999664,
+   "waveLoss": 4,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 38,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 99,
+   "bossReached": 1,
+   "dmgBy": {
+    "candy": 908.5600000000002,
+    "contact": 206.64200000000002,
+    "throw": 99
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "balanced",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 246.19999999999243,
+   "tAll": 246.19999999999243,
+   "dmgAll": 266,
+   "heals": 3,
+   "candies": 582,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 169.41666666667004,
+   "fN": 40,
+   "fRange": 38.63333333333384,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 25,
+   "bossT": 130.11666666665928,
+   "bossN": 5,
+   "bossDmg": 156,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 110,
+    "throw": 117,
+    "ring": 39
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "balanced",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 374.5499999999852,
+   "tAll": 374.5499999999852,
+   "dmgAll": 435,
+   "heals": 8,
+   "candies": 812,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 230.9166666666627,
+   "fN": 60,
+   "fRange": 62.683333333332484,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 52,
+   "bossT": 158.649999999991,
+   "bossN": 5,
+   "bossDmg": 182,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 253,
+    "throw": 126,
+    "wall": 42,
+    "ring": 14
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "balanced",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 4,
+   "n": 5,
+   "tWin": 299.6666666666548,
+   "tAll": 362.7166666666525,
+   "dmgAll": 948.512,
+   "heals": 12,
+   "candies": 581,
+   "spawned": 75,
+   "diedNoAttack": 0,
+   "kills": 75,
+   "fSum": 265.16666666666276,
+   "fN": 75,
+   "fRange": 80.04999999999862,
+   "waveLoss": 0,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 20,
+   "bossT": 125.3999999999929,
+   "bossN": 4,
+   "bossDmg": 500,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 448.51199999999994,
+    "throw": 460,
+    "ring": 40
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "balanced",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 1,
+   "n": 5,
+   "tWin": 86.23333333332972,
+   "tAll": 307.099999999989,
+   "dmgAll": 1057.7440000000001,
+   "heals": 8,
+   "candies": 584,
+   "spawned": 88,
+   "diedNoAttack": 0,
+   "kills": 77,
+   "fSum": 337.1166666666612,
+   "fN": 85,
+   "fRange": 88.46666666666493,
+   "waveLoss": 2,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 24,
+   "bossT": 33.683333333331426,
+   "bossN": 1,
+   "bossDmg": 432,
+   "bossReached": 3,
+   "dmgBy": {
+    "candy": 625.744,
+    "throw": 408,
+    "ring": 24
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "balanced",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 358.36666666665275,
+   "dmgAll": 1417.9759999999999,
+   "heals": 13,
+   "candies": 909,
+   "spawned": 104,
+   "diedNoAttack": 0,
+   "kills": 97,
+   "fSum": 393.533333333325,
+   "fN": 103,
+   "fRange": 102.04999999999848,
+   "waveLoss": 1,
+   "bossLoss": 4,
+   "timeout": 0,
+   "maxCandies": 39,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 567,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 850.9759999999999,
+    "throw": 405,
+    "ring": 108,
+    "spiral": 27,
+    "wall": 27
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "balanced",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 236.89999999999296,
+   "dmgAll": 1002.76,
+   "heals": 8,
+   "candies": 545,
+   "spawned": 118,
+   "diedNoAttack": 0,
+   "kills": 83,
+   "fSum": 432.1166666666584,
+   "fN": 113,
+   "fRange": 120.64999999999789,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1002.76
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "balanced",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 1,
+   "n": 5,
+   "tWin": 120.99999999999442,
+   "tAll": 373.2833333333186,
+   "dmgAll": 1458.5360000000005,
+   "heals": 17,
+   "candies": 842,
+   "spawned": 139,
+   "diedNoAttack": 6,
+   "kills": 113,
+   "fSum": 504.633333333326,
+   "fN": 129,
+   "fRange": 145.13333333333125,
+   "waveLoss": 3,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 17,
+   "bossT": 46.349999999997365,
+   "bossN": 1,
+   "bossDmg": 319,
+   "bossReached": 2,
+   "dmgBy": {
+    "candy": 1132.0320000000004,
+    "throw": 290,
+    "contact": 7.5040000000000004,
+    "spiral": 29
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "balanced",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 365.5166666666523,
+   "dmgAll": 1464.908,
+   "heals": 13,
+   "candies": 875,
+   "spawned": 155,
+   "diedNoAttack": 4,
+   "kills": 126,
+   "fSum": 527.7166666666569,
+   "fN": 150,
+   "fRange": 162.94999999999675,
+   "waveLoss": 4,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 21,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 124,
+   "bossReached": 1,
+   "dmgBy": {
+    "candy": 1333.32,
+    "contact": 7.588000000000001,
+    "throw": 93,
+    "wall": 31
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "balanced",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 311.6166666666554,
+   "dmgAll": 1300.4040000000002,
+   "heals": 12,
+   "candies": 730,
+   "spawned": 166,
+   "diedNoAttack": 3,
+   "kills": 117,
+   "fSum": 523.2333333333229,
+   "fN": 161,
+   "fRange": 165.96666666666354,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1285.6080000000002,
+    "contact": 14.796000000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "balanced",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 380.98333333331817,
+   "dmgAll": 1727.9260000000004,
+   "heals": 19,
+   "candies": 1040,
+   "spawned": 193,
+   "diedNoAttack": 2,
+   "kills": 140,
+   "fSum": 688.1333333333187,
+   "fN": 187,
+   "fRange": 189.06666666666223,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 11,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1718.5080000000005,
+    "contact": 9.418000000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "speed",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 251.59999999999212,
+   "tAll": 251.59999999999212,
+   "dmgAll": 314,
+   "heals": 5,
+   "candies": 607,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 154.31666666666908,
+   "fN": 40,
+   "fRange": 40.38333333333401,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 25,
+   "bossT": 134.99999999999235,
+   "bossN": 5,
+   "bossDmg": 234,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 80,
+    "throw": 143,
+    "ring": 91
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "speed",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 4,
+   "n": 5,
+   "tWin": 289.6666666666554,
+   "tAll": 321.73333333332147,
+   "dmgAll": 622.5600000000002,
+   "heals": 6,
+   "candies": 656,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 56,
+   "fSum": 266.2499999999972,
+   "fN": 60,
+   "fRange": 61.34999999999937,
+   "waveLoss": 1,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 38,
+   "bossT": 115.06666666666015,
+   "bossN": 4,
+   "bossDmg": 238,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 384.56000000000006,
+    "throw": 210,
+    "ring": 28
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "speed",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 271.3333333333218,
+   "tAll": 351.0999999999865,
+   "dmgAll": 755.6159999999999,
+   "heals": 8,
+   "candies": 535,
+   "spawned": 74,
+   "diedNoAttack": 0,
+   "kills": 65,
+   "fSum": 274.1666666666619,
+   "fN": 72,
+   "fRange": 73.79999999999842,
+   "waveLoss": 2,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 21,
+   "bossT": 107.14999999999392,
+   "bossN": 3,
+   "bossDmg": 260,
+   "bossReached": 3,
+   "dmgBy": {
+    "candy": 495.61599999999993,
+    "throw": 260
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "speed",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 283.01666666665704,
+   "dmgAll": 766.12,
+   "heals": 9,
+   "candies": 533,
+   "spawned": 84,
+   "diedNoAttack": 0,
+   "kills": 66,
+   "fSum": 309.9499999999921,
+   "fN": 83,
+   "fRange": 83.78333333333126,
+   "waveLoss": 4,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 18,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 72,
+   "bossReached": 1,
+   "dmgBy": {
+    "candy": 679.616,
+    "contact": 14.504000000000001,
+    "throw": 72
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "speed",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 230.1833333333267,
+   "dmgAll": 775.5199999999999,
+   "heals": 3,
+   "candies": 486,
+   "spawned": 84,
+   "diedNoAttack": 0,
+   "kills": 51,
+   "fSum": 316.03333333332836,
+   "fN": 81,
+   "fRange": 83.14999999999895,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 775.5199999999999
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "speed",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 310.9499999999888,
+   "dmgAll": 1114.0600000000002,
+   "heals": 9,
+   "candies": 737,
+   "spawned": 112,
+   "diedNoAttack": 0,
+   "kills": 74,
+   "fSum": 434.0499999999903,
+   "fN": 106,
+   "fRange": 132.249999999998,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1114.0600000000002
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "speed",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 284.31666666665694,
+   "dmgAll": 1211.3600000000004,
+   "heals": 6,
+   "candies": 708,
+   "spawned": 109,
+   "diedNoAttack": 0,
+   "kills": 64,
+   "fSum": 364.51666666665864,
+   "fN": 102,
+   "fRange": 107.19999999999817,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 11,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1211.3600000000004
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "speed",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 359.649999999986,
+   "dmgAll": 1361.504,
+   "heals": 10,
+   "candies": 866,
+   "spawned": 150,
+   "diedNoAttack": 0,
+   "kills": 104,
+   "fSum": 529.2833333333217,
+   "fN": 146,
+   "fRange": 159.81666666666345,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1361.504
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "speed",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 281.83333333332376,
+   "dmgAll": 1241.768,
+   "heals": 7,
+   "candies": 641,
+   "spawned": 151,
+   "diedNoAttack": 4,
+   "kills": 97,
+   "fSum": 510.1999999999918,
+   "fN": 140,
+   "fRange": 150.19999999999746,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1226.424,
+    "contact": 15.344000000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "speed",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 330.433333333321,
+   "dmgAll": 1468.1000000000004,
+   "heals": 13,
+   "candies": 883,
+   "spawned": 181,
+   "diedNoAttack": 3,
+   "kills": 121,
+   "fSum": 628.2333333333208,
+   "fN": 174,
+   "fRange": 177.9499999999965,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 12,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1468.1000000000004
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "health",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 257.43333333332515,
+   "tAll": 257.43333333332515,
+   "dmgAll": 399,
+   "heals": 5,
+   "candies": 669,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 150.85000000000318,
+   "fN": 40,
+   "fRange": 43.950000000001005,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 25,
+   "bossT": 142.68333333332524,
+   "bossN": 5,
+   "bossDmg": 299,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 100,
+    "throw": 208,
+    "ring": 91
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "health",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 4,
+   "n": 5,
+   "tWin": 294.3166666666551,
+   "tAll": 321.1999999999882,
+   "dmgAll": 613.2800000000001,
+   "heals": 6,
+   "candies": 647,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 55,
+   "fSum": 235.34999999999627,
+   "fN": 59,
+   "fRange": 59.866666666665694,
+   "waveLoss": 1,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 51,
+   "bossT": 120.54999999999319,
+   "bossN": 4,
+   "bossDmg": 168,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 445.2800000000001,
+    "throw": 112,
+    "ring": 28,
+    "wall": 28
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "health",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 274.86666666665496,
+   "tAll": 398.3166666666505,
+   "dmgAll": 1095.36,
+   "heals": 7,
+   "candies": 636,
+   "spawned": 74,
+   "diedNoAttack": 0,
+   "kills": 69,
+   "fSum": 287.11666666666133,
+   "fN": 74,
+   "fRange": 70.966666666665,
+   "waveLoss": 1,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 20,
+   "bossT": 109.93333333332711,
+   "bossN": 3,
+   "bossDmg": 440,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 655.3599999999999,
+    "throw": 380,
+    "ring": 60
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "health",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 430.149999999982,
+   "dmgAll": 1873.4159999999997,
+   "heals": 13,
+   "candies": 888,
+   "spawned": 90,
+   "diedNoAttack": 0,
+   "kills": 85,
+   "fSum": 363.46666666665976,
+   "fN": 90,
+   "fRange": 90.29999999999848,
+   "waveLoss": 1,
+   "bossLoss": 4,
+   "timeout": 0,
+   "maxCandies": 23,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 624,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 1249.416,
+    "throw": 624
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "health",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 2,
+   "n": 5,
+   "tWin": 194.73333333332485,
+   "tAll": 411.7999999999831,
+   "dmgAll": 1793.216,
+   "heals": 13,
+   "candies": 1100,
+   "spawned": 110,
+   "diedNoAttack": 0,
+   "kills": 105,
+   "fSum": 423.99999999999113,
+   "fN": 110,
+   "fRange": 108.74999999999804,
+   "waveLoss": 1,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 39,
+   "bossT": 65.93333333332959,
+   "bossN": 2,
+   "bossDmg": 675,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 1110.8799999999999,
+    "throw": 567,
+    "ring": 54,
+    "contact": 7.336,
+    "spiral": 27,
+    "wall": 27
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "health",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 405.06666666665006,
+   "dmgAll": 2052.46,
+   "heals": 18,
+   "candies": 827,
+   "spawned": 125,
+   "diedNoAttack": 3,
+   "kills": 123,
+   "fSum": 452.84999999999155,
+   "fN": 122,
+   "fRange": 119.38333333333097,
+   "waveLoss": 1,
+   "bossLoss": 4,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 874.8,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 1177.66,
+    "throw": 837,
+    "avalanche": 37.8
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "health",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 313.999999999986,
+   "tAll": 423.98333333331567,
+   "dmgAll": 1706.8440000000005,
+   "heals": 20,
+   "candies": 867,
+   "spawned": 139,
+   "diedNoAttack": 2,
+   "kills": 129,
+   "fSum": 508.6166666666583,
+   "fN": 136,
+   "fRange": 140.783333333331,
+   "waveLoss": 2,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 16,
+   "bossT": 109.13333333332713,
+   "bossN": 3,
+   "bossDmg": 391.5,
+   "bossReached": 3,
+   "dmgBy": {
+    "candy": 1315.3440000000005,
+    "throw": 290,
+    "spiral": 58,
+    "dash": 43.5
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "health",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 1,
+   "n": 5,
+   "tWin": 120.88333333332776,
+   "tAll": 422.0333333333158,
+   "dmgAll": 1962.6519999999998,
+   "heals": 22,
+   "candies": 1056,
+   "spawned": 160,
+   "diedNoAttack": 7,
+   "kills": 139,
+   "fSum": 549.8333333333227,
+   "fN": 153,
+   "fRange": 153.18333333333086,
+   "waveLoss": 3,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 39,
+   "bossT": 37.79999999999785,
+   "bossN": 1,
+   "bossDmg": 496,
+   "bossReached": 2,
+   "dmgBy": {
+    "candy": 1466.6519999999998,
+    "throw": 496
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "health",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 308.8999999999889,
+   "dmgAll": 1383.152,
+   "heals": 10,
+   "candies": 715,
+   "spawned": 167,
+   "diedNoAttack": 4,
+   "kills": 114,
+   "fSum": 579.6833333333223,
+   "fN": 160,
+   "fRange": 159.749999999997,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1383.152
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "health",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 277.233333333324,
+   "dmgAll": 1335.1400000000003,
+   "heals": 9,
+   "candies": 734,
+   "spawned": 162,
+   "diedNoAttack": 8,
+   "kills": 108,
+   "fSum": 547.0333333333231,
+   "fN": 147,
+   "fRange": 156.9999999999975,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 11,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1328.4920000000002,
+    "contact": 6.648000000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "power",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 246.3166666666591,
+   "tAll": 246.3166666666591,
+   "dmgAll": 278,
+   "heals": 5,
+   "candies": 582,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 149.96666666666903,
+   "fN": 40,
+   "fRange": 40.250000000000654,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 25,
+   "bossT": 129.83333333332598,
+   "bossN": 5,
+   "bossDmg": 208,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 70,
+    "throw": 130,
+    "ring": 78
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "power",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 298.3666666666561,
+   "tAll": 298.3666666666561,
+   "dmgAll": 389.12,
+   "heals": 5,
+   "candies": 610,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 229.33333333333354,
+   "fN": 60,
+   "fRange": 62.33333333333307,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 42,
+   "bossT": 123.64999999999297,
+   "bossN": 5,
+   "bossDmg": 126,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 263.12,
+    "throw": 70,
+    "ring": 14,
+    "wall": 42
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "power",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 276.24999999999073,
+   "tAll": 276.24999999999073,
+   "dmgAll": 618.048,
+   "heals": 6,
+   "candies": 352,
+   "spawned": 75,
+   "diedNoAttack": 5,
+   "kills": 75,
+   "fSum": 294.6666666666664,
+   "fN": 70,
+   "fRange": 66.76666666666641,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 20,
+   "bossT": 110.29999999999373,
+   "bossN": 5,
+   "bossDmg": 360,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 258.048,
+    "throw": 360
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "power",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 2,
+   "n": 5,
+   "tWin": 120.58333333332905,
+   "tAll": 232.38333333332656,
+   "dmgAll": 708.1840000000002,
+   "heals": 8,
+   "candies": 395,
+   "spawned": 90,
+   "diedNoAttack": 6,
+   "kills": 79,
+   "fSum": 295.5166666666642,
+   "fN": 80,
+   "fRange": 79.21666666666616,
+   "waveLoss": 2,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 22,
+   "bossT": 40.53333333333103,
+   "bossN": 2,
+   "bossDmg": 300,
+   "bossReached": 3,
+   "dmgBy": {
+    "candy": 408.1840000000001,
+    "throw": 264,
+    "dash": 36
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "power",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 214.09999999999172,
+   "tAll": 302.66666666665594,
+   "dmgAll": 818.656,
+   "heals": 11,
+   "candies": 706,
+   "spawned": 109,
+   "diedNoAttack": 6,
+   "kills": 102,
+   "fSum": 392.13333333332923,
+   "fN": 102,
+   "fRange": 96.24999999999869,
+   "waveLoss": 1,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 28,
+   "bossT": 69.66666666666273,
+   "bossN": 3,
+   "bossDmg": 324,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 494.65599999999995,
+    "throw": 270,
+    "ring": 27,
+    "spiral": 27
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "power",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 212.11666666666105,
+   "dmgAll": 747.7400000000001,
+   "heals": 8,
+   "candies": 432,
+   "spawned": 116,
+   "diedNoAttack": 6,
+   "kills": 89,
+   "fSum": 371.7166666666608,
+   "fN": 104,
+   "fRange": 105.23333333333215,
+   "waveLoss": 4,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 81,
+   "bossReached": 1,
+   "dmgBy": {
+    "candy": 666.7400000000001,
+    "throw": 81
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "power",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 177.21666666666303,
+   "dmgAll": 712.8800000000001,
+   "heals": 9,
+   "candies": 380,
+   "spawned": 116,
+   "diedNoAttack": 5,
+   "kills": 73,
+   "fSum": 378.7166666666649,
+   "fN": 102,
+   "fRange": 103.80000000000001,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 712.8800000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "power",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 214.5666666666609,
+   "dmgAll": 850.94,
+   "heals": 7,
+   "candies": 490,
+   "spawned": 138,
+   "diedNoAttack": 2,
+   "kills": 91,
+   "fSum": 480.43333333332646,
+   "fN": 131,
+   "fRange": 134.48333333333102,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 843.3520000000001,
+    "contact": 7.588000000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "power",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 318.41666666665503,
+   "dmgAll": 1201.216,
+   "heals": 11,
+   "candies": 739,
+   "spawned": 165,
+   "diedNoAttack": 2,
+   "kills": 117,
+   "fSum": 551.6999999999898,
+   "fN": 161,
+   "fRange": 168.43333333333044,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 9,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1193.5439999999999,
+    "contact": 7.672000000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "poor",
+   "upg": "power",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 275.59999999999076,
+   "dmgAll": 1353.9760000000003,
+   "heals": 10,
+   "candies": 731,
+   "spawned": 167,
+   "diedNoAttack": 1,
+   "kills": 109,
+   "fSum": 572.6666666666581,
+   "fN": 162,
+   "fRange": 182.18333333333047,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 1353.9760000000003
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "balanced",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 245.21666666665917,
+   "tAll": 245.21666666665917,
+   "dmgAll": 39,
+   "heals": 0,
+   "candies": 599,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 144.0166666666689,
+   "fN": 40,
+   "fRange": 40.3000000000008,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 26,
+   "bossT": 128.5666666666594,
+   "bossN": 5,
+   "bossDmg": 39,
+   "bossReached": 5,
+   "dmgBy": {
+    "throw": 39
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "balanced",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 367.3999999999856,
+   "tAll": 367.3999999999856,
+   "dmgAll": 327.216,
+   "heals": 4,
+   "candies": 797,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 233.68333333333211,
+   "fN": 60,
+   "fRange": 56.34999999999978,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 49,
+   "bossT": 150.58333333332482,
+   "bossN": 5,
+   "bossDmg": 56,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 271.216,
+    "throw": 56
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "balanced",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 372.7499999999853,
+   "tAll": 372.7499999999853,
+   "dmgAll": 437.216,
+   "heals": 8,
+   "candies": 557,
+   "spawned": 75,
+   "diedNoAttack": 0,
+   "kills": 75,
+   "fSum": 291.19999999999607,
+   "fN": 75,
+   "fRange": 76.333333333332,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 20,
+   "bossT": 153.13333333332466,
+   "bossN": 5,
+   "bossDmg": 300,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 137.216,
+    "throw": 300
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "balanced",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 422.08333333331575,
+   "tAll": 422.08333333331575,
+   "dmgAll": 664.7600000000001,
+   "heals": 10,
+   "candies": 848,
+   "spawned": 90,
+   "diedNoAttack": 0,
+   "kills": 90,
+   "fSum": 326.94999999999425,
+   "fN": 90,
+   "fRange": 91.13333333333198,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 23,
+   "bossT": 157.1999999999911,
+   "bossN": 5,
+   "bossDmg": 240,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 424.76000000000005,
+    "throw": 240
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "balanced",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 485.46666666664555,
+   "tAll": 485.46666666664555,
+   "dmgAll": 991.88,
+   "heals": 14,
+   "candies": 1368,
+   "spawned": 110,
+   "diedNoAttack": 0,
+   "kills": 110,
+   "fSum": 393.96666666665755,
+   "fN": 110,
+   "fRange": 108.26666666666426,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 41,
+   "bossT": 164.73333333332397,
+   "bossN": 5,
+   "bossDmg": 405,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 586.88,
+    "throw": 405
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "balanced",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 4,
+   "n": 5,
+   "tWin": 444.0999999999799,
+   "tAll": 548.4833333333086,
+   "dmgAll": 1462.96,
+   "heals": 21,
+   "candies": 1080,
+   "spawned": 125,
+   "diedNoAttack": 0,
+   "kills": 125,
+   "fSum": 494.466666666657,
+   "fN": 125,
+   "fRange": 128.6333333333312,
+   "waveLoss": 0,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 157.5666666666577,
+   "bossN": 4,
+   "bossDmg": 810,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 652.96,
+    "throw": 810
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "balanced",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 579.6333333333068,
+   "tAll": 579.6333333333068,
+   "dmgAll": 1142.576,
+   "heals": 19,
+   "candies": 1231,
+   "spawned": 140,
+   "diedNoAttack": 5,
+   "kills": 140,
+   "fSum": 472.7999999999915,
+   "fN": 135,
+   "fRange": 135.1833333333308,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 17,
+   "bossT": 210.2166666666547,
+   "bossN": 5,
+   "bossDmg": 464,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 678.576,
+    "throw": 464
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "balanced",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 4,
+   "n": 5,
+   "tWin": 540.116666666665,
+   "tAll": 607.1999999999958,
+   "dmgAll": 1554.196,
+   "heals": 24,
+   "candies": 1575,
+   "spawned": 160,
+   "diedNoAttack": 5,
+   "kills": 151,
+   "fSum": 535.6166666666572,
+   "fN": 155,
+   "fRange": 153.51666666666364,
+   "waveLoss": 1,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 39,
+   "bossT": 169.80000000001428,
+   "bossN": 4,
+   "bossDmg": 558,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 996.1959999999999,
+    "throw": 558
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "balanced",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 2,
+   "n": 5,
+   "tWin": 287.5666666666798,
+   "tAll": 606.2499999999989,
+   "dmgAll": 1689.5080000000003,
+   "heals": 21,
+   "candies": 1498,
+   "spawned": 180,
+   "diedNoAttack": 4,
+   "kills": 169,
+   "fSum": 591.949999999987,
+   "fN": 174,
+   "fRange": 181.9166666666627,
+   "waveLoss": 1,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 40,
+   "bossT": 92.13333333335498,
+   "bossN": 2,
+   "bossDmg": 582,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 1099.2880000000002,
+    "contact": 8.22,
+    "throw": 540,
+    "avalanche": 42
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "balanced",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 1,
+   "n": 5,
+   "tWin": 173.56666666669693,
+   "tAll": 780.2000000000817,
+   "dmgAll": 2431.1760000000004,
+   "heals": 28,
+   "candies": 2185,
+   "spawned": 200,
+   "diedNoAttack": 4,
+   "kills": 200,
+   "fSum": 665.5333333333189,
+   "fN": 196,
+   "fRange": 193.7666666666622,
+   "waveLoss": 0,
+   "bossLoss": 4,
+   "timeout": 0,
+   "maxCandies": 48,
+   "bossT": 63.783333333368546,
+   "bossN": 1,
+   "bossDmg": 1188,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 1243.1760000000004,
+    "throw": 1188
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "speed",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 244.88333333332585,
+   "tAll": 244.88333333332585,
+   "dmgAll": 112,
+   "heals": 0,
+   "candies": 594,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 144.06666666666914,
+   "fN": 40,
+   "fRange": 41.850000000000904,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 26,
+   "bossT": 130.38333333332594,
+   "bossN": 5,
+   "bossDmg": 52,
+   "bossReached": 5,
+   "dmgBy": {
+    "throw": 52,
+    "candy": 60
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "speed",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 364.6499999999857,
+   "tAll": 364.6499999999857,
+   "dmgAll": 244.23200000000003,
+   "heals": 3,
+   "candies": 765,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 240.73333333333036,
+   "fN": 60,
+   "fRange": 64.48333333333267,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 51,
+   "bossT": 149.64999999999154,
+   "bossN": 5,
+   "bossDmg": 55.999999999999986,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 188.23200000000003,
+    "wall": 14,
+    "throw": 42
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "speed",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 446.2666666666478,
+   "tAll": 446.2666666666478,
+   "dmgAll": 383.23199999999997,
+   "heals": 6,
+   "candies": 709,
+   "spawned": 75,
+   "diedNoAttack": 0,
+   "kills": 75,
+   "fSum": 292.56666666666206,
+   "fN": 75,
+   "fRange": 74.79999999999848,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 20,
+   "bossT": 174.14999999999014,
+   "bossN": 5,
+   "bossDmg": 160,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 223.232,
+    "throw": 160
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "speed",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 1,
+   "n": 5,
+   "tWin": 115.63333333332805,
+   "tAll": 374.2333333333185,
+   "dmgAll": 707.5840000000001,
+   "heals": 7,
+   "candies": 772,
+   "spawned": 88,
+   "diedNoAttack": 0,
+   "kills": 72,
+   "fSum": 307.89999999999264,
+   "fN": 87,
+   "fRange": 89.06666666666473,
+   "waveLoss": 3,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 21,
+   "bossT": 45.68333333333074,
+   "bossN": 1,
+   "bossDmg": 144,
+   "bossReached": 2,
+   "dmgBy": {
+    "candy": 563.5840000000001,
+    "throw": 144
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "speed",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 390.0499999999868,
+   "tAll": 530.466666666648,
+   "dmgAll": 921.3039999999999,
+   "heals": 12,
+   "candies": 1479,
+   "spawned": 110,
+   "diedNoAttack": 0,
+   "kills": 99,
+   "fSum": 389.8166666666563,
+   "fN": 110,
+   "fRange": 106.49999999999719,
+   "waveLoss": 2,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 39,
+   "bossT": 131.14999999999765,
+   "bossN": 3,
+   "bossDmg": 216,
+   "bossReached": 3,
+   "dmgBy": {
+    "candy": 697.9679999999998,
+    "throw": 216,
+    "contact": 7.336
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "speed",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 1,
+   "n": 5,
+   "tWin": 164.65000000002317,
+   "tAll": 640.3166666666792,
+   "dmgAll": 1655.0000000000002,
+   "heals": 19,
+   "candies": 1429,
+   "spawned": 125,
+   "diedNoAttack": 0,
+   "kills": 118,
+   "fSum": 453.98333333332,
+   "fN": 125,
+   "fRange": 124.18333333333004,
+   "waveLoss": 1,
+   "bossLoss": 3,
+   "timeout": 0,
+   "maxCandies": 11,
+   "bossT": 60.266666666694476,
+   "bossN": 1,
+   "bossDmg": 648,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 999.5800000000002,
+    "throw": 648,
+    "contact": 7.42
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "speed",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 588.5166666668115,
+   "tAll": 856.3666666668472,
+   "dmgAll": 1967.6720000000003,
+   "heals": 22,
+   "candies": 1941,
+   "spawned": 140,
+   "diedNoAttack": 0,
+   "kills": 131,
+   "fSum": 522.4333333333202,
+   "fN": 139,
+   "fRange": 151.09999999999604,
+   "waveLoss": 1,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 17,
+   "bossT": 228.916666666828,
+   "bossN": 3,
+   "bossDmg": 841,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 1126.6720000000003,
+    "throw": 841
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "speed",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 487.6666666667312,
+   "tAll": 727.8666666667394,
+   "dmgAll": 1845.6620000000003,
+   "heals": 21,
+   "candies": 1946,
+   "spawned": 160,
+   "diedNoAttack": 0,
+   "kills": 155,
+   "fSum": 566.266666666652,
+   "fN": 160,
+   "fRange": 162.91666666666254,
+   "waveLoss": 1,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 40,
+   "bossT": 159.0500000000793,
+   "bossN": 3,
+   "bossDmg": 837,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 995.1120000000002,
+    "contact": 13.55,
+    "throw": 837
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "speed",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 2,
+   "n": 5,
+   "tWin": 334.10000000005016,
+   "tAll": 620.1166666667044,
+   "dmgAll": 1596.372,
+   "heals": 15,
+   "candies": 1492,
+   "spawned": 180,
+   "diedNoAttack": 1,
+   "kills": 159,
+   "fSum": 582.5833333333198,
+   "fN": 179,
+   "fRange": 187.06666666666288,
+   "waveLoss": 3,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 41,
+   "bossT": 101.00000000006082,
+   "bossN": 2,
+   "bossDmg": 342,
+   "bossReached": 2,
+   "dmgBy": {
+    "candy": 1245.056,
+    "contact": 9.316,
+    "throw": 300,
+    "avalanche": 42
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "speed",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 522.7000000000924,
+   "tAll": 716.700000000084,
+   "dmgAll": 1925.9640000000002,
+   "heals": 20,
+   "candies": 2028,
+   "spawned": 197,
+   "diedNoAttack": 3,
+   "kills": 185,
+   "fSum": 660.2166666666521,
+   "fN": 193,
+   "fRange": 205.21666666666184,
+   "waveLoss": 1,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 49,
+   "bossT": 194.33333333344052,
+   "bossN": 3,
+   "bossDmg": 726,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 1199.9640000000004,
+    "throw": 726
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "health",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 245.74999999999244,
+   "tAll": 245.74999999999244,
+   "dmgAll": 116,
+   "heals": 0,
+   "candies": 594,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 149.10000000000295,
+   "fN": 40,
+   "fRange": 39.216666666667415,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 27,
+   "bossT": 129.98333333332596,
+   "bossN": 5,
+   "bossDmg": 26,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 90,
+    "throw": 26
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "health",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 370.49999999998545,
+   "tAll": 370.49999999998545,
+   "dmgAll": 306.64,
+   "heals": 4,
+   "candies": 852,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 232.86666666666434,
+   "fN": 60,
+   "fRange": 59.349999999999206,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 51,
+   "bossT": 154.5833333333246,
+   "bossN": 5,
+   "bossDmg": 84,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 222.64000000000001,
+    "wall": 28,
+    "throw": 56
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "health",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 448.3833333333143,
+   "tAll": 448.3833333333143,
+   "dmgAll": 645.152,
+   "heals": 9,
+   "candies": 730,
+   "spawned": 75,
+   "diedNoAttack": 0,
+   "kills": 75,
+   "fSum": 281.14999999999486,
+   "fN": 75,
+   "fRange": 74.54999999999868,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 21,
+   "bossT": 175.14999999999006,
+   "bossN": 5,
+   "bossDmg": 340,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 305.152,
+    "throw": 340
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "health",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 576.9166666666404,
+   "tAll": 576.9166666666404,
+   "dmgAll": 1091.2400000000002,
+   "heals": 6,
+   "candies": 1253,
+   "spawned": 90,
+   "diedNoAttack": 0,
+   "kills": 90,
+   "fSum": 347.73333333332556,
+   "fN": 90,
+   "fRange": 86.49999999999821,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 23,
+   "bossT": 224.63333333332056,
+   "bossN": 5,
+   "bossDmg": 480,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 611.24,
+    "throw": 480
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "health",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 484.5666666666456,
+   "tAll": 484.5666666666456,
+   "dmgAll": 1088.048,
+   "heals": 13,
+   "candies": 1382,
+   "spawned": 110,
+   "diedNoAttack": 0,
+   "kills": 110,
+   "fSum": 433.8166666666568,
+   "fN": 110,
+   "fRange": 103.54999999999801,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 40,
+   "bossT": 165.0166666666573,
+   "bossN": 5,
+   "bossDmg": 432,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 656.048,
+    "throw": 432
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "health",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 493.73333333331175,
+   "tAll": 493.73333333331175,
+   "dmgAll": 1441.6999999999998,
+   "heals": 17,
+   "candies": 962,
+   "spawned": 125,
+   "diedNoAttack": 3,
+   "kills": 125,
+   "fSum": 435.34999999999366,
+   "fN": 122,
+   "fRange": 118.44999999999796,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 173.23333333332351,
+   "bossN": 5,
+   "bossDmg": 864,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 577.7,
+    "throw": 864
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "health",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 513.5499999999772,
+   "tAll": 513.5499999999772,
+   "dmgAll": 1086.664,
+   "heals": 14,
+   "candies": 1033,
+   "spawned": 140,
+   "diedNoAttack": 3,
+   "kills": 140,
+   "fSum": 496.766666666658,
+   "fN": 137,
+   "fRange": 144.5833333333308,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 17,
+   "bossT": 172.8499999999902,
+   "bossN": 5,
+   "bossDmg": 377,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 709.6640000000001,
+    "throw": 377
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "health",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 599.2666666666391,
+   "tAll": 599.2666666666391,
+   "dmgAll": 1791.3559999999998,
+   "heals": 27,
+   "candies": 1539,
+   "spawned": 160,
+   "diedNoAttack": 4,
+   "kills": 160,
+   "fSum": 549.5833333333239,
+   "fN": 156,
+   "fRange": 158.29999999999723,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 38,
+   "bossT": 184.71666666665618,
+   "bossN": 5,
+   "bossDmg": 806,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 985.3559999999999,
+    "throw": 806
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "health",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 2,
+   "n": 5,
+   "tWin": 282.30000000000894,
+   "tAll": 642.0500000000009,
+   "dmgAll": 2005.0480000000002,
+   "heals": 22,
+   "candies": 1550,
+   "spawned": 180,
+   "diedNoAttack": 5,
+   "kills": 179,
+   "fSum": 620.0666666666534,
+   "fN": 175,
+   "fRange": 179.69999999999564,
+   "waveLoss": 1,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 41,
+   "bossT": 87.15000000001744,
+   "bossN": 2,
+   "bossDmg": 840,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 1165.0480000000002,
+    "throw": 840
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "health",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 1,
+   "n": 5,
+   "tWin": 173.65000000003033,
+   "tAll": 668.9833333333714,
+   "dmgAll": 1946.0740000000003,
+   "heals": 19,
+   "candies": 1847,
+   "spawned": 200,
+   "diedNoAttack": 5,
+   "kills": 194,
+   "fSum": 673.8166666666516,
+   "fN": 195,
+   "fRange": 200.89999999999554,
+   "waveLoss": 2,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 48,
+   "bossT": 64.31666666670192,
+   "bossN": 1,
+   "bossDmg": 627,
+   "bossReached": 3,
+   "dmgBy": {
+    "candy": 1309.6560000000004,
+    "contact": 9.418000000000001,
+    "ring": 33,
+    "throw": 594
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "power",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 244.38333333332588,
+   "tAll": 244.38333333332588,
+   "dmgAll": 76,
+   "heals": 1,
+   "candies": 597,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 139.16666666666933,
+   "fN": 40,
+   "fRange": 39.71666666666751,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 26,
+   "bossT": 130.4499999999926,
+   "bossN": 5,
+   "bossDmg": 26,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 50,
+    "throw": 26
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "power",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 287.1166666666568,
+   "tAll": 287.1166666666568,
+   "dmgAll": 243.728,
+   "heals": 4,
+   "candies": 564,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 249.33333333333266,
+   "fN": 60,
+   "fRange": 61.566666666666535,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 39,
+   "bossT": 113.99999999999352,
+   "bossN": 5,
+   "bossDmg": 98,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 145.728,
+    "wall": 14,
+    "throw": 84
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "power",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 276.6833333333241,
+   "tAll": 276.6833333333241,
+   "dmgAll": 250.11200000000002,
+   "heals": 3,
+   "candies": 388,
+   "spawned": 75,
+   "diedNoAttack": 3,
+   "kills": 75,
+   "fSum": 269.94999999999936,
+   "fN": 72,
+   "fRange": 68.36666666666635,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 20,
+   "bossT": 111.08333333332702,
+   "bossN": 5,
+   "bossDmg": 160,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 90.112,
+    "throw": 160
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "power",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 307.36666666665565,
+   "tAll": 307.36666666665565,
+   "dmgAll": 305.272,
+   "heals": 6,
+   "candies": 569,
+   "spawned": 90,
+   "diedNoAttack": 5,
+   "kills": 90,
+   "fSum": 290.8499999999974,
+   "fN": 85,
+   "fRange": 85.91666666666649,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 23,
+   "bossT": 108.38333333332719,
+   "bossN": 5,
+   "bossDmg": 96,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 209.27200000000002,
+    "throw": 96
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "power",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 4,
+   "n": 5,
+   "tWin": 284.9833333333223,
+   "tAll": 323.69999999998805,
+   "dmgAll": 722.4879999999999,
+   "heals": 13,
+   "candies": 786,
+   "spawned": 110,
+   "diedNoAttack": 4,
+   "kills": 104,
+   "fSum": 401.8833333333297,
+   "fN": 106,
+   "fRange": 104.26666666666597,
+   "waveLoss": 1,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 31,
+   "bossT": 91.23333333332818,
+   "bossN": 4,
+   "bossDmg": 297,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 425.48799999999994,
+    "throw": 297
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "power",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 2,
+   "n": 5,
+   "tWin": 179.26666666665906,
+   "tAll": 342.049999999987,
+   "dmgAll": 873.1400000000001,
+   "heals": 14,
+   "candies": 667,
+   "spawned": 125,
+   "diedNoAttack": 7,
+   "kills": 117,
+   "fSum": 415.78333333332796,
+   "fN": 118,
+   "fRange": 121.38333333333182,
+   "waveLoss": 2,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 61.03333333332988,
+   "bossN": 2,
+   "bossDmg": 270,
+   "bossReached": 3,
+   "dmgBy": {
+    "candy": 603.1400000000001,
+    "throw": 270
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "power",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 2,
+   "n": 5,
+   "tWin": 210.66666666665728,
+   "tAll": 482.6666666666457,
+   "dmgAll": 954.0160000000001,
+   "heals": 18,
+   "candies": 1018,
+   "spawned": 140,
+   "diedNoAttack": 5,
+   "kills": 140,
+   "fSum": 473.2666666666586,
+   "fN": 135,
+   "fRange": 135.14999999999773,
+   "waveLoss": 0,
+   "bossLoss": 3,
+   "timeout": 0,
+   "maxCandies": 18,
+   "bossT": 74.01666666666246,
+   "bossN": 2,
+   "bossDmg": 522,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 424.512,
+    "throw": 522,
+    "contact": 7.5040000000000004
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "power",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 0,
+   "n": 5,
+   "tWin": 0,
+   "tAll": 307.4166666666556,
+   "dmgAll": 858.5280000000001,
+   "heals": 7,
+   "candies": 711,
+   "spawned": 160,
+   "diedNoAttack": 6,
+   "kills": 122,
+   "fSum": 520.2833333333261,
+   "fN": 152,
+   "fRange": 161.84999999999775,
+   "waveLoss": 5,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 0,
+   "bossN": 0,
+   "bossDmg": 0,
+   "bossReached": 0,
+   "dmgBy": {
+    "candy": 858.5280000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "power",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 424.00000000001387,
+   "tAll": 645.1166666666705,
+   "dmgAll": 1493.38,
+   "heals": 22,
+   "candies": 1586,
+   "spawned": 180,
+   "diedNoAttack": 4,
+   "kills": 179,
+   "fSum": 560.69999999999,
+   "fN": 176,
+   "fRange": 188.36666666666264,
+   "waveLoss": 1,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 41,
+   "bossT": 128.90000000002675,
+   "bossN": 3,
+   "bossDmg": 570,
+   "bossReached": 4,
+   "dmgBy": {
+    "candy": 915.1600000000001,
+    "throw": 570,
+    "contact": 8.22
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "casual",
+   "upg": "power",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 1,
+   "n": 5,
+   "tWin": 173.20000000002997,
+   "tAll": 603.3833333333723,
+   "dmgAll": 1890.2120000000004,
+   "heals": 21,
+   "candies": 1682,
+   "spawned": 200,
+   "diedNoAttack": 2,
+   "kills": 175,
+   "fSum": 657.9499999999837,
+   "fN": 195,
+   "fRange": 194.5499999999953,
+   "waveLoss": 3,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 48,
+   "bossT": 64.45000000003486,
+   "bossN": 1,
+   "bossDmg": 462.00000000000006,
+   "bossReached": 2,
+   "dmgBy": {
+    "candy": 1428.2120000000004,
+    "throw": 462
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "balanced",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 243.0999999999926,
+   "tAll": 243.0999999999926,
+   "dmgAll": 10,
+   "heals": 0,
+   "candies": 575,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 151.5500000000026,
+   "fN": 40,
+   "fRange": 38.45000000000065,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 25,
+   "bossT": 128.5666666666594,
+   "bossN": 5,
+   "bossDmg": 0,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 10
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "balanced",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 359.34999999998604,
+   "tAll": 359.34999999998604,
+   "dmgAll": 28,
+   "heals": 1,
+   "candies": 767,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 235.699999999998,
+   "fN": 60,
+   "fRange": 57.93333333333285,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 38,
+   "bossT": 144.11666666665852,
+   "bossN": 5,
+   "bossDmg": 28,
+   "bossReached": 5,
+   "dmgBy": {
+    "wall": 14,
+    "throw": 14
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "balanced",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 370.4333333333187,
+   "tAll": 370.4333333333187,
+   "dmgAll": 178.912,
+   "heals": 1,
+   "candies": 568,
+   "spawned": 75,
+   "diedNoAttack": 0,
+   "kills": 75,
+   "fSum": 280.11666666666315,
+   "fN": 75,
+   "fRange": 74.06666666666543,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 20,
+   "bossT": 152.34999999999138,
+   "bossN": 5,
+   "bossDmg": 140,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 32.768,
+    "contact": 6.144,
+    "throw": 140
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "balanced",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 418.333333333316,
+   "tAll": 418.333333333316,
+   "dmgAll": 179.744,
+   "heals": 6,
+   "candies": 842,
+   "spawned": 90,
+   "diedNoAttack": 0,
+   "kills": 90,
+   "fSum": 319.8999999999959,
+   "fN": 90,
+   "fRange": 86.99999999999902,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 23,
+   "bossT": 154.59999999999124,
+   "bossN": 5,
+   "bossDmg": 72,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 12.432,
+    "candy": 95.31200000000001,
+    "throw": 72
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "balanced",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 486.74999999997874,
+   "tAll": 486.74999999997874,
+   "dmgAll": 315.312,
+   "heals": 4,
+   "candies": 1392,
+   "spawned": 110,
+   "diedNoAttack": 0,
+   "kills": 110,
+   "fSum": 386.64999999999293,
+   "fN": 110,
+   "fRange": 104.84999999999795,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 41,
+   "bossT": 168.1999999999905,
+   "bossN": 5,
+   "bossDmg": 243,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 13.624,
+    "throw": 243,
+    "candy": 58.688
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "balanced",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 547.7333333333087,
+   "tAll": 547.7333333333087,
+   "dmgAll": 753.24,
+   "heals": 15,
+   "candies": 1088,
+   "spawned": 125,
+   "diedNoAttack": 0,
+   "kills": 125,
+   "fSum": 433.61666666665855,
+   "fN": 125,
+   "fRange": 129.51666666666432,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 189.86666666665587,
+   "bossN": 5,
+   "bossDmg": 378,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 334.96000000000004,
+    "contact": 40.28,
+    "throw": 378
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "balanced",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 573.7499999999739,
+   "tAll": 573.7499999999739,
+   "dmgAll": 445.272,
+   "heals": 6,
+   "candies": 1212,
+   "spawned": 140,
+   "diedNoAttack": 6,
+   "kills": 140,
+   "fSum": 426.4666666666607,
+   "fN": 134,
+   "fRange": 136.01666666666435,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 19,
+   "bossT": 204.46666666665504,
+   "bossN": 5,
+   "bossDmg": 203,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 189.74399999999997,
+    "throw": 203,
+    "contact": 52.528000000000006
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "balanced",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 677.0999999999996,
+   "tAll": 677.0999999999996,
+   "dmgAll": 1039.0720000000001,
+   "heals": 15,
+   "candies": 1747,
+   "spawned": 160,
+   "diedNoAttack": 4,
+   "kills": 160,
+   "fSum": 497.9833333333247,
+   "fN": 156,
+   "fRange": 157.53333333333057,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 34,
+   "bossT": 214.25000000001938,
+   "bossN": 5,
+   "bossDmg": 651,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 86.72000000000001,
+    "candy": 301.352,
+    "throw": 651
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "balanced",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 718.9000000000328,
+   "tAll": 718.9000000000328,
+   "dmgAll": 1064.876,
+   "heals": 16,
+   "candies": 1776,
+   "spawned": 180,
+   "diedNoAttack": 3,
+   "kills": 180,
+   "fSum": 542.1499999999901,
+   "fN": 177,
+   "fRange": 171.3333333333295,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 53,
+   "bossT": 229.73333333338746,
+   "bossN": 5,
+   "bossDmg": 592.5,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 253.068,
+    "candy": 271.808,
+    "throw": 540
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "balanced",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 861.9500000001466,
+   "tAll": 861.9500000001466,
+   "dmgAll": 1321.474,
+   "heals": 21,
+   "candies": 2412,
+   "spawned": 200,
+   "diedNoAttack": 2,
+   "kills": 200,
+   "fSum": 621.1499999999859,
+   "fN": 198,
+   "fRange": 200.666666666662,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 50,
+   "bossT": 316.35000000017124,
+   "bossN": 5,
+   "bossDmg": 584.1,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 552.892,
+    "contact": 207.582,
+    "throw": 561
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "speed",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 241.89999999999267,
+   "tAll": 241.89999999999267,
+   "dmgAll": 0,
+   "heals": 0,
+   "candies": 580,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 144.98333333333602,
+   "fN": 40,
+   "fRange": 39.31666666666746,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 25,
+   "bossT": 128.24999999999272,
+   "bossN": 5,
+   "bossDmg": 0,
+   "bossReached": 5,
+   "dmgBy": {}
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "speed",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 358.89999999998605,
+   "tAll": 358.89999999998605,
+   "dmgAll": 65.78000000000002,
+   "heals": 1,
+   "candies": 739,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 232.39999999999742,
+   "fN": 60,
+   "fRange": 59.649999999999544,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 37,
+   "bossT": 144.1666666666585,
+   "bossN": 5,
+   "bossDmg": 0,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 54.648,
+    "contact": 11.132000000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "speed",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 446.28333333331443,
+   "tAll": 446.28333333331443,
+   "dmgAll": 249.96800000000002,
+   "heals": 5,
+   "candies": 712,
+   "spawned": 75,
+   "diedNoAttack": 0,
+   "kills": 75,
+   "fSum": 278.0999999999946,
+   "fN": 75,
+   "fRange": 76.58333333333202,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 21,
+   "bossT": 174.54999999999012,
+   "bossN": 5,
+   "bossDmg": 166,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 24.576,
+    "candy": 59.392,
+    "throw": 140,
+    "snowfall": 26
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "speed",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 557.5499999999747,
+   "tAll": 557.5499999999747,
+   "dmgAll": 551.3120000000001,
+   "heals": 16,
+   "candies": 1176,
+   "spawned": 90,
+   "diedNoAttack": 0,
+   "kills": 90,
+   "fSum": 318.7166666666599,
+   "fN": 90,
+   "fRange": 85.69999999999814,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 23,
+   "bossT": 207.1166666666549,
+   "bossN": 5,
+   "bossDmg": 145.20000000000002,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 161.95200000000003,
+    "candy": 269.36,
+    "throw": 120
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "speed",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 1,
+   "n": 5,
+   "tWin": 129.44999999999516,
+   "tAll": 484.9166666666468,
+   "dmgAll": 878.6020000000001,
+   "heals": 9,
+   "candies": 1277,
+   "spawned": 110,
+   "diedNoAttack": 0,
+   "kills": 101,
+   "fSum": 396.5166666666572,
+   "fN": 110,
+   "fRange": 106.11666666666403,
+   "waveLoss": 3,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 38,
+   "bossT": 43.21666666666543,
+   "bossN": 1,
+   "bossDmg": 198.45,
+   "bossReached": 2,
+   "dmgBy": {
+    "contact": 264.11400000000003,
+    "candy": 425.488,
+    "throw": 189
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "speed",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 3,
+   "n": 5,
+   "tWin": 481.0666666667259,
+   "tAll": 778.5333333334136,
+   "dmgAll": 1623.21,
+   "heals": 24,
+   "candies": 1669,
+   "spawned": 125,
+   "diedNoAttack": 0,
+   "kills": 125,
+   "fSum": 407.9999999999898,
+   "fN": 125,
+   "fRange": 123.89999999999662,
+   "waveLoss": 0,
+   "bossLoss": 2,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 171.81666666673962,
+   "bossN": 3,
+   "bossDmg": 805.9499999999999,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 384.85,
+    "candy": 536.36,
+    "throw": 702
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "speed",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 961.4500000002258,
+   "tAll": 961.4500000002258,
+   "dmgAll": 1626.9080000000001,
+   "heals": 22,
+   "candies": 2096,
+   "spawned": 140,
+   "diedNoAttack": 0,
+   "kills": 140,
+   "fSum": 451.7166666666552,
+   "fN": 140,
+   "fRange": 135.9166666666633,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 18,
+   "bossT": 365.3166666669199,
+   "bossN": 5,
+   "bossDmg": 687.3,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 601.392,
+    "contact": 358.5160000000001,
+    "throw": 667
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "speed",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 807.1833333334364,
+   "tAll": 807.1833333334364,
+   "dmgAll": 1753.742,
+   "heals": 15,
+   "candies": 2167,
+   "spawned": 160,
+   "diedNoAttack": 0,
+   "kills": 160,
+   "fSum": 537.9499999999895,
+   "fN": 160,
+   "fRange": 156.43333333333027,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 40,
+   "bossT": 261.68333333346095,
+   "bossN": 5,
+   "bossDmg": 1075.7,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 483.46400000000006,
+    "contact": 216.27800000000002,
+    "throw": 1054
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "speed",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 839.3000000001286,
+   "tAll": 839.3000000001286,
+   "dmgAll": 1523.72,
+   "heals": 16,
+   "candies": 2069,
+   "spawned": 180,
+   "diedNoAttack": 2,
+   "kills": 180,
+   "fSum": 551.7666666666541,
+   "fN": 178,
+   "fRange": 180.49999999999596,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 49,
+   "bossT": 256.55000000015525,
+   "bossN": 5,
+   "bossDmg": 762,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 587.4560000000001,
+    "contact": 216.264,
+    "throw": 720
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "speed",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 4,
+   "n": 5,
+   "tWin": 685.1833333334472,
+   "tAll": 845.1833333334666,
+   "dmgAll": 1513.284,
+   "heals": 20,
+   "candies": 2339,
+   "spawned": 200,
+   "diedNoAttack": 3,
+   "kills": 200,
+   "fSum": 599.0666666666546,
+   "fN": 197,
+   "fRange": 203.44999999999527,
+   "waveLoss": 0,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 39,
+   "bossT": 247.20000000013357,
+   "bossN": 4,
+   "bossDmg": 795.3,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 235.5,
+    "candy": 551.784,
+    "throw": 726
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "health",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 242.74999999999264,
+   "tAll": 242.74999999999264,
+   "dmgAll": 0,
+   "heals": 0,
+   "candies": 577,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 147.3833333333358,
+   "fN": 40,
+   "fRange": 41.36666666666772,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 26,
+   "bossT": 128.08333333332607,
+   "bossN": 5,
+   "bossDmg": 0,
+   "bossReached": 5,
+   "dmgBy": {}
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "health",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 359.58333333331933,
+   "tAll": 359.58333333331933,
+   "dmgAll": 28,
+   "heals": 0,
+   "candies": 767,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 229.38333333333142,
+   "fN": 60,
+   "fRange": 59.04999999999939,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 48,
+   "bossT": 144.41666666665847,
+   "bossN": 5,
+   "bossDmg": 28,
+   "bossReached": 5,
+   "dmgBy": {
+    "throw": 28
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "health",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 444.56666666664785,
+   "tAll": 444.56666666664785,
+   "dmgAll": 145.12,
+   "heals": 1,
+   "candies": 693,
+   "spawned": 75,
+   "diedNoAttack": 0,
+   "kills": 75,
+   "fSum": 289.31666666666126,
+   "fN": 75,
+   "fRange": 71.2999999999986,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 20,
+   "bossT": 173.4333333333235,
+   "bossN": 5,
+   "bossDmg": 140,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 5.12,
+    "throw": 140
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "health",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 560.5499999999746,
+   "tAll": 560.5499999999746,
+   "dmgAll": 212.032,
+   "heals": 2,
+   "candies": 1215,
+   "spawned": 90,
+   "diedNoAttack": 0,
+   "kills": 90,
+   "fSum": 320.2333333333252,
+   "fN": 90,
+   "fRange": 82.2999999999981,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 23,
+   "bossT": 208.46666666665482,
+   "bossN": 5,
+   "bossDmg": 96,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 116.03200000000001,
+    "throw": 96
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "health",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 482.04999999997904,
+   "tAll": 482.04999999997904,
+   "dmgAll": 324.496,
+   "heals": 3,
+   "candies": 1370,
+   "spawned": 110,
+   "diedNoAttack": 0,
+   "kills": 110,
+   "fSum": 416.1166666666603,
+   "fN": 110,
+   "fRange": 104.26666666666512,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 38,
+   "bossT": 162.63333333332412,
+   "bossN": 5,
+   "bossDmg": 270,
+   "bossReached": 5,
+   "dmgBy": {
+    "throw": 270,
+    "candy": 54.496
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "health",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 491.98333333331186,
+   "tAll": 491.98333333331186,
+   "dmgAll": 416.15999999999997,
+   "heals": 4,
+   "candies": 933,
+   "spawned": 125,
+   "diedNoAttack": 6,
+   "kills": 125,
+   "fSum": 418.8333333333272,
+   "fN": 119,
+   "fRange": 114.41666666666525,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 11,
+   "bossT": 172.98333333332351,
+   "bossN": 5,
+   "bossDmg": 378,
+   "bossReached": 5,
+   "dmgBy": {
+    "throw": 378,
+    "candy": 30.740000000000002,
+    "contact": 7.42
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "health",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 509.81666666664415,
+   "tAll": 509.81666666664415,
+   "dmgAll": 296.744,
+   "heals": 3,
+   "candies": 1079,
+   "spawned": 140,
+   "diedNoAttack": 6,
+   "kills": 140,
+   "fSum": 459.23333333332744,
+   "fN": 134,
+   "fRange": 135.09999999999837,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 18,
+   "bossT": 172.26666666665687,
+   "bossN": 5,
+   "bossDmg": 174,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 114.70400000000001,
+    "contact": 8.040000000000001,
+    "throw": 174
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "health",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 596.233333333306,
+   "tAll": 596.233333333306,
+   "dmgAll": 608.7360000000001,
+   "heals": 10,
+   "candies": 1540,
+   "spawned": 160,
+   "diedNoAttack": 5,
+   "kills": 160,
+   "fSum": 537.5499999999923,
+   "fN": 155,
+   "fRange": 151.19999999999789,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 41,
+   "bossT": 183.54999999998955,
+   "bossN": 5,
+   "bossDmg": 496,
+   "bossReached": 5,
+   "dmgBy": {
+    "throw": 496,
+    "candy": 112.736
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "health",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 696.916666666682,
+   "tAll": 696.916666666682,
+   "dmgAll": 788.116,
+   "heals": 12,
+   "candies": 1734,
+   "spawned": 180,
+   "diedNoAttack": 3,
+   "kills": 180,
+   "fSum": 580.7833333333217,
+   "fN": 177,
+   "fRange": 175.59999999999653,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 40,
+   "bossT": 205.41666666670346,
+   "bossN": 5,
+   "bossDmg": 450,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 290.44000000000005,
+    "contact": 47.676,
+    "throw": 450
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "health",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 856.3833333334754,
+   "tAll": 856.3833333334754,
+   "dmgAll": 1572.9640000000002,
+   "heals": 21,
+   "candies": 2401,
+   "spawned": 200,
+   "diedNoAttack": 6,
+   "kills": 200,
+   "fSum": 602.0666666666547,
+   "fN": 194,
+   "fRange": 191.149999999996,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 46,
+   "bossT": 311.9166666668334,
+   "bossN": 5,
+   "bossDmg": 968.5500000000001,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 421.0400000000001,
+    "contact": 194.924,
+    "throw": 957
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "power",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 242.58333333332598,
+   "tAll": 242.58333333332598,
+   "dmgAll": 10,
+   "heals": 0,
+   "candies": 579,
+   "spawned": 40,
+   "diedNoAttack": 0,
+   "kills": 40,
+   "fSum": 143.45000000000272,
+   "fN": 40,
+   "fRange": 38.56666666666739,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 26,
+   "bossT": 128.58333333332604,
+   "bossN": 5,
+   "bossDmg": 0,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 10
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "power",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 284.0333333333236,
+   "tAll": 284.0333333333236,
+   "dmgAll": 10.120000000000001,
+   "heals": 0,
+   "candies": 554,
+   "spawned": 60,
+   "diedNoAttack": 0,
+   "kills": 60,
+   "fSum": 235.2500000000012,
+   "fN": 60,
+   "fRange": 60.483333333333505,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 36,
+   "bossT": 112.04999999999363,
+   "bossN": 5,
+   "bossDmg": 0,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 10.120000000000001
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "power",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 275.29999999999075,
+   "tAll": 275.29999999999075,
+   "dmgAll": 32.288,
+   "heals": 0,
+   "candies": 375,
+   "spawned": 75,
+   "diedNoAttack": 0,
+   "kills": 75,
+   "fSum": 260.70000000000044,
+   "fN": 75,
+   "fRange": 70.55000000000028,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 21,
+   "bossT": 109.98333333332708,
+   "bossN": 5,
+   "bossDmg": 20,
+   "bossReached": 5,
+   "dmgBy": {
+    "throw": 20,
+    "candy": 12.288
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "power",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 302.44999999998925,
+   "tAll": 302.44999999998925,
+   "dmgAll": 48.864000000000004,
+   "heals": 0,
+   "candies": 528,
+   "spawned": 90,
+   "diedNoAttack": 7,
+   "kills": 90,
+   "fSum": 267.2333333333328,
+   "fN": 83,
+   "fRange": 77.89999999999957,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 23,
+   "bossT": 104.08333333332742,
+   "bossN": 5,
+   "bossDmg": 24,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 24.864,
+    "throw": 24
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "power",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 355.7333333333196,
+   "tAll": 355.7333333333196,
+   "dmgAll": 218.592,
+   "heals": 2,
+   "candies": 910,
+   "spawned": 110,
+   "diedNoAttack": 6,
+   "kills": 110,
+   "fSum": 338.8333333333302,
+   "fN": 104,
+   "fRange": 97.49999999999895,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 40,
+   "bossT": 114.53333333332685,
+   "bossN": 5,
+   "bossDmg": 162,
+   "bossReached": 5,
+   "dmgBy": {
+    "throw": 162,
+    "candy": 56.592
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "power",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 443.3833333333146,
+   "tAll": 443.3833333333146,
+   "dmgAll": 518.51,
+   "heals": 13,
+   "candies": 847,
+   "spawned": 125,
+   "diedNoAttack": 3,
+   "kills": 125,
+   "fSum": 391.61666666666207,
+   "fN": 122,
+   "fRange": 119.38333333333156,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 10,
+   "bossT": 149.16666666665822,
+   "bossN": 5,
+   "bossDmg": 324,
+   "bossReached": 5,
+   "dmgBy": {
+    "throw": 324,
+    "contact": 50.349999999999994,
+    "candy": 144.16000000000003
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "power",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 510.3333333333108,
+   "tAll": 510.3333333333108,
+   "dmgAll": 496.00000000000006,
+   "heals": 10,
+   "candies": 1032,
+   "spawned": 140,
+   "diedNoAttack": 6,
+   "kills": 140,
+   "fSum": 434.9999999999952,
+   "fN": 134,
+   "fRange": 129.04999999999808,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 16,
+   "bossT": 172.26666666665687,
+   "bossN": 5,
+   "bossDmg": 214.60000000000002,
+   "bossReached": 5,
+   "dmgBy": {
+    "contact": 92.59200000000001,
+    "candy": 229.40800000000002,
+    "throw": 174
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "power",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 4,
+   "n": 5,
+   "tWin": 478.4166666666447,
+   "tAll": 570.3833333333074,
+   "dmgAll": 1203.85,
+   "heals": 19,
+   "candies": 1475,
+   "spawned": 160,
+   "diedNoAttack": 2,
+   "kills": 160,
+   "fSum": 500.76666666665943,
+   "fN": 158,
+   "fRange": 156.7999999999969,
+   "waveLoss": 0,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 40,
+   "bossT": 146.23333333332502,
+   "bossN": 4,
+   "bossDmg": 661.85,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 338.208,
+    "contact": 214.64200000000002,
+    "throw": 651
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "power",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 5,
+   "n": 5,
+   "tWin": 704.3833333333545,
+   "tAll": 704.3833333333545,
+   "dmgAll": 1019.2800000000001,
+   "heals": 15,
+   "candies": 1681,
+   "spawned": 180,
+   "diedNoAttack": 5,
+   "kills": 180,
+   "fSum": 522.1333333333243,
+   "fN": 175,
+   "fRange": 173.86666666666326,
+   "waveLoss": 0,
+   "bossLoss": 0,
+   "timeout": 0,
+   "maxCandies": 41,
+   "bossT": 215.76666666670923,
+   "bossN": 5,
+   "bossDmg": 411,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 434.016,
+    "contact": 195.264,
+    "throw": 390
+   }
+  }
+ },
+ {
+  "task": {
+   "bot": "expert",
+   "upg": "power",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204
+  },
+  "R": {
+   "wins": 4,
+   "n": 5,
+   "tWin": 690.2166666667845,
+   "tAll": 852.7833333334727,
+   "dmgAll": 1492.6200000000001,
+   "heals": 24,
+   "candies": 2381,
+   "spawned": 200,
+   "diedNoAttack": 6,
+   "kills": 200,
+   "fSum": 608.2499999999884,
+   "fN": 194,
+   "fRange": 192.31666666666268,
+   "waveLoss": 0,
+   "bossLoss": 1,
+   "timeout": 0,
+   "maxCandies": 49,
+   "bossT": 254.88333333347074,
+   "bossN": 4,
+   "bossDmg": 894.3000000000002,
+   "bossReached": 5,
+   "dmgBy": {
+    "candy": 440.98400000000004,
+    "contact": 226.63599999999997,
+    "throw": 825
+   }
+  }
+ }
+]
