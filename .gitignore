@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-artifacts/
+*.log
+.env*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
