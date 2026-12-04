@@ -2,6 +2,7 @@
 // Запуск: npm run build && node scripts/e2e-flow.mjs
 import { chromium } from 'playwright';
 import { auditBrowser } from './e2e-audit.mjs';
+import { auditCharacterArt } from './e2e-art.mjs';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'node:http';
 import { readFile, mkdir } from 'node:fs/promises';
@@ -137,6 +138,7 @@ const after = await page.evaluate(()=>({lvl:window.__game.world && window.__game
 ok('resize does not reset game', after.lvl===before.lvl && after.t>=before.t, JSON.stringify([before,after]));
 await shot('landscape');
 await auditBrowser(browser, url, artifacts, ok, errors);
+await auditCharacterArt(browser, url, artifacts, ok, errors);
 log('ERRORS:\n'+errors.join('\n'));
 ok('no unexpected browser errors', errors.length===0, errors.join('\n'));
 console.log(`Browser assertions: ${passed} passed, ${failed} failed`);

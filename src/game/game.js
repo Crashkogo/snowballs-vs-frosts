@@ -90,6 +90,7 @@ export class Game {
     this.ac.abort();
     this.input.destroy();
     this.audio.destroy();
+    this.renderer.destroy();
     this.ui.destroy();
     platform.gameplayStop();
     if (window.__game === this) delete window.__game;
@@ -748,6 +749,10 @@ export class Game {
 
   debugAction(action, n, options) {
     if (!this.debug) return;
+    if (action === 'art') {
+      this.renderer.art.setMode(options?.art);
+      return;
+    }
     if (action === 'level' && options) {
       try { this.startPlaytest({...options, level:n}); } catch (e) { this.ui.debugStatus(e.message); }
       return;

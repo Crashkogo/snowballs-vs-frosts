@@ -460,6 +460,7 @@ export class UI {
     const d = this.el.debug;
     d.hidden = false;
     d.innerHTML = `<button class="dbg-toggle" data-dbg="toggle">DBG</button><div class="dbg-body" hidden>
+      <label>Графика <select id="dbg-art"><option value="sprites">Художественные спрайты</option><option value="procedural">Процедурная графика</option></select></label>
       <label>Уровень <select id="dbg-level">${LEVELS.map((l) => `<option value="${l.n}">${l.n}</option>`).join('')}</select></label>
       <label>Прокачка <select id="dbg-strategy"><option>balanced</option><option>speed</option><option>health</option><option>power</option></select></label>
       <label>Сценарий <select id="dbg-mode"><option value="level">Весь уровень</option><option value="boss">Только босс</option></select></label>
@@ -492,6 +493,10 @@ export class UI {
       },
       { signal: this.ac.signal },
     );
+    d.querySelector('#dbg-art').addEventListener('change', e => {
+      e.stopPropagation();
+      actions('art', 0, { art: e.target.value });
+    }, { signal: this.ac.signal });
   }
 
   debugStatus(text) {

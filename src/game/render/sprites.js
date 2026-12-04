@@ -76,8 +76,88 @@ export function drawSparkle(c, x, y, size, color, rot = 0, alpha = 1) {
   c.restore();
 }
 
+// Whole neutral images reuse the existing ground anchor and pose transforms.
+// There are no procedural body parts in this branch; only independent effects/props.
+function drawRasterCharacter(c, o, frame, player) {
+  const s = o.s || 1, t = o.t || 0;
+  const alpha = o.alpha === undefined ? 1 : o.alpha;
+  const bob = o.moving ? Math.abs(Math.sin(o.walk || 0)) : 0;
+  c.save();
+  c.translate(o.x, o.y);
+  if (o.shadow !== 0) {
+    c.globalAlpha = alpha * (player ? (o.shadow ?? 1) : (o.shadowA ?? 1));
+    c.fillStyle = player ? 'rgba(35,70,115,0.24)' : 'rgba(35,70,115,0.26)';
+    ell(c, 0, player ? 1 : 2 * s, (player ? 18 : 28) * s, (player ? 6.5 : 9.5) * s);
+    c.fill();
+  }
+  c.globalAlpha = alpha;
+  c.translate(0, -(o.lift || 0) + (o.sink || 0));
+  if (o.rot) {
+    const pivot = o.pivot || 0;
+    c.translate(0, pivot); c.rotate(o.rot); c.translate(0, -pivot);
+  }
+  if (o.shake) c.translate(Math.sin(t * 70) * 1.8 * s, 0);
+  const idle = Math.sin(t * (player ? 3.2 : 2.6) + (player ? 0 : o.seed || 0)) * (player ? 0.018 : 0.02);
+  c.scale((o.face || 1) * s * (o.sx || 1) * (1 + bob * (player ? 0.03 : 0.04)), s * (o.sy || 1) * (1 - bob * (player ? 0.03 : 0.05) + idle));
+  const wind = o.atk?.ph === 'wind' && !o.raise ? o.atk.u : 0;
+  const lean = player ? -(o.throwU || 0) * 0.06 : wind ? -0.12 * wind : o.atk?.ph === 'rec' ? 0.2 * (1 - o.atk.u) : 0;
+  c.rotate(lean + (!player && o.moving ? 0.07 + Math.sin(o.walk || 0) * 0.05 : 0));
+  c.translate(0, -bob * (player ? 2.4 : 4.2));
+  if (o.glow > 0) {
+    c.globalAlpha = alpha * (0.18 + 0.32 * o.glow + Math.sin(t * 24) * 0.05 * o.glow);
+    c.fillStyle = o.glowColor || '#ffd23f';
+    ell(c, 0, -42, 40 + 22 * o.glow, 48 + 22 * o.glow); c.fill();
+  }
+  if (!player && o.deco >= 3) {
+    c.globalAlpha = alpha * (0.28 + Math.sin(t * 3) * 0.06);
+    c.fillStyle = o.auraColor || (o.phase2 ? '#ffd23f' : '#9fd8ff');
+    ell(c, 0, -42, 58, 62); c.fill();
+  }
+  c.globalAlpha = alpha;
+  const u = frame.unit;
+  const x = -frame.ax * u, y = -frame.ay * u, size = frame.size * u;
+  c.drawImage(frame.image, x, y, size, size);
+  if (o.flash > 0 || o.hurt) {
+    c.globalAlpha = alpha * (o.hurt ? 0.45 : Math.min(1, o.flash) * 0.62);
+    c.drawImage(frame.flash, x, y, size, size);
+    c.globalAlpha = alpha;
+  }
+  // Rank accents for red bosses. The grand sprite already owns its crown and mantle.
+  if (!player && o.type === 'red' && o.deco >= 1) {
+    c.strokeStyle = '#2f9e55'; c.lineWidth = 2.4;
+    c.beginPath(); c.moveTo(-20, -48); c.quadraticCurveTo(0, -36, 20, -48); c.stroke();
+    const cols = ['#ff4d6d', '#ffd23f', '#4cc9f0', '#ffffff', '#b388ff'];
+    for (let i = 0; i < 5; i++) {
+      const k = (i + 0.5) / 5;
+      c.fillStyle = cols[i]; c.globalAlpha = alpha * (0.65 + 0.35 * Math.sin(t * 4 + i * 1.7));
+      circ(c, -20 + 40 * k, -47 + (1 - (2 * k - 1) ** 2) * 6.5, 2.3); c.fill();
+    }
+    c.globalAlpha = alpha; c.fillStyle = '#ffd23f';
+    drawStar(c, -3, -86, 5.6, 2.4); c.fill();
+    if (o.deco >= 2) {
+      c.fillStyle = '#f3c63a';
+      ell(c, -21, -48, 7.5, 4.2, -0.5); c.fill();
+      ell(c, 21, -48, 7.5, 4.2, 0.5); c.fill();
+      c.strokeStyle = '#f3c63a'; c.lineWidth = 1.8;
+      circ(c, -6.2, -71, 5.3); c.stroke(); circ(c, 6.2, -71, 5.3); c.stroke();
+    }
+  }
+  // Props stay at the neutral mittens until dedicated wind/release poses are approved.
+  if (player && o.throwU > 0.55) drawSnowball(c, 21, -24, 5.4);
+  if (!player && wind > 0 && o.candy) drawCandySprite(c, o.candy, 27, -34, t * 9, 1.15);
+  if (o.tired) {
+    for (let i = 0; i < 3; i++) {
+      const a = t * 4 + i * 2.1;
+      c.fillStyle = '#ffd23f'; drawStar(c, Math.cos(a) * 20, -104 + Math.sin(a) * 5, 5, 2.2); c.fill();
+    }
+  }
+  c.restore();
+}
+
 // ============================ ИГРОК =====================================
 export function drawPlayer(c, o) {
+  const frame = o.art?.get('player');
+  if (frame) return drawRasterCharacter(c, o, frame, true);
   const s = o.s || 1;
   const t = o.t || 0;
   const moving = o.moving ? 1 : 0;
@@ -264,6 +344,8 @@ export function drawPlayer(c, o) {
 
 // ========================== ДЕД МОРОЗ ===================================
 export function drawSanta(c, o) {
+  const frame = o.art?.get(o.type);
+  if (frame) return drawRasterCharacter(c, o, frame, false);
   const pal = ENEMY_TYPES[o.type].palette;
   const s = o.s || 1;
   const t = o.t || 0;

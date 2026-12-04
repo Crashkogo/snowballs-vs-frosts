@@ -6,12 +6,16 @@ import { buildBackdrop } from './backdrop.js';
 import { attackPose } from '../sim/attack.js';
 import { applyBossPose, drawBossOverlays, drawBossTelegraphs, drawHazards } from './bossfx.js';
 import { drawCandySprite, drawHeartGift, drawHeartSmall, drawPlayer, drawSanta, drawSnowball, drawSparkle } from './sprites.js';
+import { CharacterAssets } from './character-assets.js';
+import { PILOT_ASSETS } from '../assets/pilot.js';
 
 const SANTA_S = 1.0; // базовый масштаб спрайта Деда Мороза
 const PLAYER_S = 1.25;
 
 export class Renderer {
   constructor(canvas) {
+    this.art = new CharacterAssets(PILOT_ASSETS);
+    this.art.load();
     this.canvas = canvas;
     this.ctx = canvas.getContext('2d');
     this.bg = document.createElement('canvas');
@@ -34,6 +38,11 @@ export class Renderer {
     this.flakes = [];
     const r = mulberry32(77);
     for (let i = 0; i < 380; i++) this.flakes.push({ x: r(), y: r(), sp: 20 + r() * 40, rad: 1 + r() * 2.4, ph: r() * TAU, sw: 8 + r() * 18 });
+  }
+
+  destroy() {
+    this.art.destroy();
+    this.bg.width = this.bg.height = 0;
   }
 
   /** Подстраивает размеры под окно и devicePixelRatio. Состояние игры не затрагивается. */
@@ -305,7 +314,7 @@ export class Renderer {
     o.rot = rot;
     o.sink = sink;
     o.shadow = shadow;
-    drawPlayer(c, o);
+    drawPlayer(c, { ...o, art: this.art });
     if (p.down) {
       const u = Math.min(1, p.downT / 0.9);
       c.fillStyle = 'rgba(150,185,225,0.55)';
@@ -343,7 +352,7 @@ export class Renderer {
     } else if (e.popT < 1) {
       o.s *= Math.max(0.05, easeOutBack(e.popT)); // появление «выскакиванием»
     }
-    drawSanta(c, o);
+    drawSanta(c, { ...o, art: this.art });
     if (e.isBoss) drawBossOverlays(c, e, baseS, t);
 
     // линия броска (направление уже зафиксировано) и «!» — враг сейчас бросит конфету
@@ -408,7 +417,7 @@ export class Renderer {
     c.beginPath();
     c.rect(e.x - 220 * K, e.y - 520 * K, 440 * K, 520 * K + 8);
     c.clip();
-    drawSanta(c, o);
+    drawSanta(c, { ...o, art: this.art });
     c.restore();
     if (u > 0.36) {
       const m = Math.min(1, (u - 0.36) / 0.2);
@@ -452,16 +461,16 @@ export class Renderer {
     for (const it of list) {
       if (it.k === 'p') {
         const j = Math.abs(Math.sin(t * 4)) * 14;
-        drawPlayer(c, { x: cx, y: cy + 20 - j, s: 1.5, face: 1, t, moving: false, walk: t * 8, throwU: Math.abs(Math.sin(t * 2)) > 0.9 ? 1 : 0, shadow: 1 - j / 40, look: 0 });
+        drawPlayer(c, { art: this.art, x: cx, y: cy + 20 - j, s: 1.5, face: 1, t, moving: false, walk: t * 8, throwU: Math.abs(Math.sin(t * 2)) > 0.9 ? 1 : 0, shadow: 1 - j / 40, look: 0 });
         c.fillStyle = 'rgba(40,80,120,0.0)';
       } else if (it.k === 's') {
         const x = cx + Math.cos(it.a) * 330 * (it.i < 2 ? 1 : it.i > 2 ? 1 : 0.9);
         const y = it.y;
         const j = Math.abs(Math.sin(t * 3.4 + it.i * 1.1)) * 20;
-        drawSanta(c, { x: cx + (x - cx) * 0.95, y: y - j, s: 1.2, face: x < cx ? 1 : -1, t, type: it.type, walk: 0, mood: 'happy', cheeks: true, seed: it.i, shadowA: 1 - j / 50 });
+        drawSanta(c, { art: this.art, x: cx + (x - cx) * 0.95, y: y - j, s: 1.2, face: x < cx ? 1 : -1, t, type: it.type, walk: 0, mood: 'happy', cheeks: true, seed: it.i, shadowA: 1 - j / 50 });
       } else {
         const j = Math.abs(Math.sin(t * 2.6)) * 12;
-        drawSanta(c, { x: cx, y: cy - 170 - j, s: 2.3, face: 1, t, type: 'grand', walk: 0, mood: 'happy', cheeks: true, deco: 3, seed: 2, shadowA: 1 - j / 40 });
+        drawSanta(c, { art: this.art, x: cx, y: cy - 170 - j, s: 2.3, face: 1, t, type: 'grand', walk: 0, mood: 'happy', cheeks: true, deco: 3, seed: 2, shadowA: 1 - j / 40 });
       }
     }
   }
@@ -610,11 +619,11 @@ export class Renderer {
     for (const m of cast) {
       const hop = Math.abs(Math.sin(t * 2.2 + m.ph)) * 6 * f;
       const wind = clamp(Math.sin(t * 1.4 + m.ph * 2) * 1.6 - 0.6, 0, 1);
-      drawSanta(c, { x: cssW * m.x, y: gy - hop, s: m.s * f * 1.35, face: m.face, t, type: m.type, walk: 0, atk: wind > 0 ? { ph: 'wind', u: wind, snap: 0.28 } : null, candy: ENEMY_TYPES[m.type].candy, seed: m.ph, shadowA: 1 - hop / 20 });
+      drawSanta(c, { art: this.art, x: cssW * m.x, y: gy - hop, s: m.s * f * 1.35, face: m.face, t, type: m.type, walk: 0, atk: wind > 0 ? { ph: 'wind', u: wind, snap: 0.28 } : null, candy: ENEMY_TYPES[m.type].candy, seed: m.ph, shadowA: 1 - hop / 20 });
     }
     const ph = (t % 2.4) / 2.4;
     const throwU = ph < 0.3 ? 1 - ph / 0.3 : 0;
-    drawPlayer(c, { x: px, y: gy - Math.abs(Math.sin(t * 3)) * 5 * f, s: 1.75 * f, face: -1, t, moving: false, walk: t * 8, throwU });
+    drawPlayer(c, { art: this.art, x: px, y: gy - Math.abs(Math.sin(t * 3)) * 5 * f, s: 1.75 * f, face: -1, t, moving: false, walk: t * 8, throwU });
     // летящий снежок и конфета
     const sb = clamp((ph - 0.12) / 0.5, 0, 1);
     if (sb > 0 && sb < 1) {

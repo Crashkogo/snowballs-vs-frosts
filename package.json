@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test:syntax": "node scripts/syntax.mjs",
-    "test": "node scripts/checks.mjs && node --test scripts/regression.test.mjs",
+    "test": "node scripts/checks.mjs && node --test scripts/regression.test.mjs scripts/character-assets.test.mjs",
     "test:e2e": "npm run build && node scripts/e2e-flow.mjs",
     "simulate": "node scripts/simulate.mjs",
     "check": "npm run test:syntax && npm run typecheck && npm test && npm run test:e2e"

@@ -1,0 +1,1037 @@
+{
+  "build": {
+    "before": 377466,
+    "after": 794831,
+    "gzip": 432327
+  },
+  "scenes": [
+    {
+      "scene": "menu",
+      "seed": null,
+      "state": "MENU",
+      "time": null,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 1.0533596837944663,
+      "boost": 1,
+      "width": 1920,
+      "height": 1080,
+      "dpr": 1,
+      "file": "screenshots/menu-1920x1080.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": null
+    },
+    {
+      "scene": "level1",
+      "seed": 42,
+      "state": "PLAYING",
+      "time": 4.999999999999988,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.9960474308300395,
+      "boost": 1,
+      "width": 1920,
+      "height": 1080,
+      "dpr": 1,
+      "file": "screenshots/level1-1920x1080.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 84.66403162055336,
+        "red": 95.6205533596838,
+        "boss": 210.36521739130436
+      }
+    },
+    {
+      "scene": "final",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 4.733333333333322,
+      "phase": 1,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.9960474308300395,
+      "boost": 1,
+      "width": 1920,
+      "height": 1080,
+      "dpr": 1,
+      "file": "screenshots/final-1920x1080.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 84.66403162055336,
+        "red": 95.6205533596838,
+        "boss": 210.36521739130436
+      }
+    },
+    {
+      "scene": "menu",
+      "seed": null,
+      "state": "MENU",
+      "time": null,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.6976284584980237,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/menu-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": null
+    },
+    {
+      "scene": "level1",
+      "seed": 42,
+      "state": "PLAYING",
+      "time": 4.999999999999988,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.6403162055335968,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/level1-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 54.42687747035573,
+        "red": 61.4703557312253,
+        "boss": 135.23478260869567
+      }
+    },
+    {
+      "scene": "final",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 4.733333333333322,
+      "phase": 1,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.6403162055335968,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/final-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 54.42687747035573,
+        "red": 61.4703557312253,
+        "boss": 135.23478260869567
+      }
+    },
+    {
+      "scene": "boss1",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 4.733333333333322,
+      "phase": 1,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.6403162055335968,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/boss1-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 54.42687747035573,
+        "red": 61.4703557312253,
+        "boss": 135.23478260869567
+      }
+    },
+    {
+      "scene": "spiral",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 18.083333333333588,
+      "phase": 2,
+      "ability": "spiral",
+      "stage": "exec",
+      "armor": true,
+      "z": 0,
+      "scale": 0.6403162055335968,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/spiral-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 54.42687747035573,
+        "red": 61.4703557312253,
+        "boss": 135.23478260869567
+      }
+    },
+    {
+      "scene": "armor",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 16.883333333333656,
+      "phase": 2,
+      "ability": "spiral",
+      "stage": "prep",
+      "armor": true,
+      "z": 0,
+      "scale": 0.6403162055335968,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/armor-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 54.42687747035573,
+        "red": 61.4703557312253,
+        "boss": 135.23478260869567
+      }
+    },
+    {
+      "scene": "armor-break",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 19.733333333333494,
+      "phase": 2,
+      "ability": "spiral",
+      "stage": "rec",
+      "armor": false,
+      "z": 0,
+      "scale": 0.6403162055335968,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/armor-break-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 54.42687747035573,
+        "red": 61.4703557312253,
+        "boss": 135.23478260869567
+      }
+    },
+    {
+      "scene": "dash",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 8.633333333333342,
+      "phase": 2,
+      "ability": "dash",
+      "stage": "exec",
+      "armor": false,
+      "z": 0,
+      "scale": 0.6403162055335968,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/dash-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 54.42687747035573,
+        "red": 61.4703557312253,
+        "boss": 135.23478260869567
+      }
+    },
+    {
+      "scene": "jump",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 15.316666666667007,
+      "phase": 3,
+      "ability": "jump",
+      "stage": "exec",
+      "armor": false,
+      "z": 132.6,
+      "scale": 0.6403162055335968,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/jump-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 54.42687747035573,
+        "red": 61.4703557312253,
+        "boss": 135.23478260869567
+      }
+    },
+    {
+      "scene": "phase2",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 4.7499999999999885,
+      "phase": 2,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.6403162055335968,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/phase2-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 54.42687747035573,
+        "red": 61.4703557312253,
+        "boss": 135.23478260869567
+      }
+    },
+    {
+      "scene": "phase3",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 6.26666666666665,
+      "phase": 3,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.6403162055335968,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/phase3-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 54.42687747035573,
+        "red": 61.4703557312253,
+        "boss": 135.23478260869567
+      }
+    },
+    {
+      "scene": "wall",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 18.600000000000225,
+      "phase": 3,
+      "ability": "wall",
+      "stage": "prep",
+      "armor": false,
+      "z": 0,
+      "scale": 0.6403162055335968,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/wall-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 54.42687747035573,
+        "red": 61.4703557312253,
+        "boss": 135.23478260869567
+      }
+    },
+    {
+      "scene": "defeat",
+      "seed": 42,
+      "state": "DEFEAT",
+      "time": 7.366666666666646,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.6976284584980237,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/defeat-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 59.298418972332016,
+        "red": 66.97233201581028,
+        "boss": 147.33913043478262
+      }
+    },
+    {
+      "scene": "party",
+      "seed": null,
+      "state": "VICTORY",
+      "time": 1.4999999999999996,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.6976284584980237,
+      "boost": 1,
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "file": "screenshots/party-1280x720.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": null
+    },
+    {
+      "scene": "menu",
+      "seed": null,
+      "state": "MENU",
+      "time": null,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/menu-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": null
+    },
+    {
+      "scene": "level1",
+      "seed": 42,
+      "state": "PLAYING",
+      "time": 4.999999999999988,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/level1-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "final",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 4.733333333333322,
+      "phase": 1,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/final-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "boss1",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 4.733333333333322,
+      "phase": 1,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/boss1-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "spiral",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 18.083333333333588,
+      "phase": 2,
+      "ability": "spiral",
+      "stage": "exec",
+      "armor": true,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/spiral-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "armor",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 16.883333333333656,
+      "phase": 2,
+      "ability": "spiral",
+      "stage": "prep",
+      "armor": true,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/armor-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "armor-break",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 19.733333333333494,
+      "phase": 2,
+      "ability": "spiral",
+      "stage": "rec",
+      "armor": false,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/armor-break-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "dash",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 8.633333333333342,
+      "phase": 2,
+      "ability": "dash",
+      "stage": "exec",
+      "armor": false,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/dash-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "jump",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 15.316666666667007,
+      "phase": 3,
+      "ability": "jump",
+      "stage": "exec",
+      "armor": false,
+      "z": 132.6,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/jump-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "phase2",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 4.7499999999999885,
+      "phase": 2,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/phase2-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "phase3",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 6.26666666666665,
+      "phase": 3,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/phase3-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "wall",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 18.600000000000225,
+      "phase": 3,
+      "ability": "wall",
+      "stage": "prep",
+      "armor": false,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/wall-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "defeat",
+      "seed": 42,
+      "state": "DEFEAT",
+      "time": 7.366666666666646,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.40289256198347106,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/defeat-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 46.23192148760331,
+        "red": 52.21487603305786,
+        "boss": 95.51454545454547
+      }
+    },
+    {
+      "scene": "party",
+      "seed": null,
+      "state": "VICTORY",
+      "time": 1.4999999999999996,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.38537549407114624,
+      "boost": 1.35,
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "file": "screenshots/party-390x844.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": null
+    },
+    {
+      "scene": "menu",
+      "seed": null,
+      "state": "MENU",
+      "time": null,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.371900826446281,
+      "boost": 1.35,
+      "width": 360,
+      "height": 640,
+      "dpr": 3,
+      "file": "screenshots/menu-360x640.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": null
+    },
+    {
+      "scene": "level1",
+      "seed": 42,
+      "state": "PLAYING",
+      "time": 4.999999999999988,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.371900826446281,
+      "boost": 1.35,
+      "width": 360,
+      "height": 640,
+      "dpr": 3,
+      "file": "screenshots/level1-360x640.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 42.675619834710744,
+        "red": 48.198347107438025,
+        "boss": 88.16727272727273
+      }
+    },
+    {
+      "scene": "final",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 4.733333333333322,
+      "phase": 1,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.371900826446281,
+      "boost": 1.35,
+      "width": 360,
+      "height": 640,
+      "dpr": 3,
+      "file": "screenshots/final-360x640.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 42.675619834710744,
+        "red": 48.198347107438025,
+        "boss": 88.16727272727273
+      }
+    },
+    {
+      "scene": "menu",
+      "seed": null,
+      "state": "MENU",
+      "time": null,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.3715415019762846,
+      "boost": 1.35,
+      "width": 844,
+      "height": 390,
+      "dpr": 3,
+      "file": "screenshots/menu-844x390.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": null
+    },
+    {
+      "scene": "level1",
+      "seed": 42,
+      "state": "PLAYING",
+      "time": 4.999999999999988,
+      "phase": null,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.3774703557312253,
+      "boost": 1.35,
+      "width": 844,
+      "height": 390,
+      "dpr": 3,
+      "file": "screenshots/level1-844x390.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 43.31472332015811,
+        "red": 48.920158102766806,
+        "boss": 89.48765217391305
+      }
+    },
+    {
+      "scene": "final",
+      "seed": 42,
+      "state": "BOSS_FIGHT",
+      "time": 4.733333333333322,
+      "phase": 1,
+      "ability": null,
+      "stage": null,
+      "armor": false,
+      "z": 0,
+      "scale": 0.3774703557312253,
+      "boost": 1.35,
+      "width": 844,
+      "height": 390,
+      "dpr": 3,
+      "file": "screenshots/final-844x390.png",
+      "identicalWorld": true,
+      "neutralCombatCSS": {
+        "player": 43.31472332015811,
+        "red": 48.920158102766806,
+        "boss": 89.48765217391305
+      }
+    }
+  ],
+  "performance": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "dpr": 1,
+      "scene": "spiral",
+      "procedural": {
+        "mean": 3.462777778175142,
+        "p50": 0.3999999761581421,
+        "p95": 0.5
+      },
+      "sprites": {
+        "mean": 3.8427777773804133,
+        "p50": 0.2999999523162842,
+        "p95": 0.40000009536743164
+      },
+      "rafProfile": {
+        "procedural": {
+          "intervalP50": 16.700000000000045,
+          "intervalP95": 16.800000000000182,
+          "fps": 60.00150003750093,
+          "drawP50": 0.6000000238418579,
+          "drawP95": 0.8999999761581421
+        },
+        "sprites": {
+          "intervalP50": 16.699999999999818,
+          "intervalP95": 16.700000000000273,
+          "fps": 60.001500037500946,
+          "drawP50": 0.5,
+          "drawP95": 0.6999999284744263
+        },
+        "scene": "L10 phase 1 after 900 fixed steps",
+        "warmup": 20,
+        "samples": 80,
+        "renderOnly": true
+      }
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "dpr": 1,
+      "scene": "spiral",
+      "procedural": {
+        "mean": 2.557777778307597,
+        "p50": 0.3999999761581421,
+        "p95": 0.5
+      },
+      "sprites": {
+        "mean": 2.503333333465788,
+        "p50": 0.2999999523162842,
+        "p95": 0.3999999761581421
+      },
+      "rafProfile": {
+        "procedural": {
+          "intervalP50": 16.699999999999818,
+          "intervalP95": 16.700000000000045,
+          "fps": 60.00600060006,
+          "drawP50": 0.6000000238418579,
+          "drawP95": 0.8000000715255737
+        },
+        "sprites": {
+          "intervalP50": 16.699999999999818,
+          "intervalP95": 16.700000000000273,
+          "fps": 60.001500037500946,
+          "drawP50": 0.5,
+          "drawP95": 0.6999999284744263
+        },
+        "scene": "L10 phase 1 after 900 fixed steps",
+        "warmup": 20,
+        "samples": 80,
+        "renderOnly": true
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "scene": "spiral",
+      "procedural": {
+        "mean": 4.888888890213437,
+        "p50": 0.3999999761581421,
+        "p95": 0.5
+      },
+      "sprites": {
+        "mean": 4.707222222619587,
+        "p50": 0.2999999523162842,
+        "p95": 0.3999999761581421
+      },
+      "rafProfile": {
+        "procedural": {
+          "intervalP50": 16.699999999999932,
+          "intervalP95": 16.799999999999955,
+          "fps": 60.00150003750093,
+          "drawP50": 0.6000000238418579,
+          "drawP95": 0.9000000953674316
+        },
+        "sprites": {
+          "intervalP50": 16.699999999999818,
+          "intervalP95": 16.700000000000273,
+          "fps": 60.001500037500946,
+          "drawP50": 0.5,
+          "drawP95": 0.6999999284744263
+        },
+        "scene": "L10 phase 1 after 900 fixed steps",
+        "warmup": 20,
+        "samples": 80,
+        "renderOnly": true
+      }
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "dpr": 3,
+      "scene": "spiral",
+      "procedural": {
+        "mean": 4.571666666534212,
+        "p50": 0.3999999761581421,
+        "p95": 0.6000000238418579
+      },
+      "sprites": {
+        "mean": 4.745000000794729,
+        "p50": 0.2999999523162842,
+        "p95": 0.5
+      },
+      "rafProfile": {
+        "procedural": {
+          "intervalP50": 16.700000000000045,
+          "intervalP95": 16.799999999999955,
+          "fps": 60.001500037500946,
+          "drawP50": 0.6000000238418579,
+          "drawP95": 0.9000000953674316
+        },
+        "sprites": {
+          "intervalP50": 16.699999999999818,
+          "intervalP95": 16.700000000000273,
+          "fps": 60.00150003750093,
+          "drawP50": 0.5999999046325684,
+          "drawP95": 0.8000000715255737
+        },
+        "scene": "L10 phase 1 after 900 fixed steps",
+        "warmup": 20,
+        "samples": 80,
+        "renderOnly": true
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "dpr": 3,
+      "scene": "spiral",
+      "procedural": {
+        "mean": 4.379444444841809,
+        "p50": 0.3999999761581421,
+        "p95": 0.7999999523162842
+      },
+      "sprites": {
+        "mean": 5.014999999602636,
+        "p50": 0.2999999523162842,
+        "p95": 0.40000009536743164
+      },
+      "rafProfile": {
+        "procedural": {
+          "intervalP50": 16.700000000000045,
+          "intervalP95": 16.700000000000045,
+          "fps": 60.00150003750093,
+          "drawP50": 0.6000000238418579,
+          "drawP95": 1
+        },
+        "sprites": {
+          "intervalP50": 16.699999999999818,
+          "intervalP95": 16.800000000000182,
+          "fps": 60.001500037500946,
+          "drawP50": 0.5,
+          "drawP95": 0.7000000476837158
+        },
+        "scene": "L10 phase 1 after 900 fixed steps",
+        "warmup": 20,
+        "samples": 80,
+        "renderOnly": true
+      }
+    }
+  ],
+  "errors": [],
+  "recordings": [
+    {
+      "name": "movement",
+      "duration": 7.12,
+      "width": 844,
+      "height": 390
+    },
+    {
+      "name": "boss",
+      "duration": 8.72,
+      "width": 844,
+      "height": 390
+    }
+  ],
+  "verification": {
+    "mechanicAssertions": 57,
+    "originalNodeTests": 31,
+    "newNodeTests": 7,
+    "originalChromiumAssertions": 122,
+    "newChromiumAssertions": 9,
+    "checkExitCode": 0
+  }
+}
