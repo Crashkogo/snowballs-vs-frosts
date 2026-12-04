@@ -1,0 +1,118 @@
+{
+  "stage": "ART-01B",
+  "date": "2026-12-04",
+  "generator": "OpenAI built-in image_gen.imagegen",
+  "model": "Underlying model identifier not exposed by the tool",
+  "status": "Awaiting user art approval",
+  "provisional_style_references": [
+    "A01-v3",
+    "A02-v1"
+  ],
+  "variants": [
+    {
+      "id": "A01-v1",
+      "source_file": "exec-987a1624-eb26-4c0a-82b0-f2496958c85f.png",
+      "references": [],
+      "prompt": "Use case: stylized-concept. Asset type: A01 hero variant 1, high quality transparent game-character concept for a premium casual winter mobile arcade \"Snowballs vs Frosts\".\nGenerate ONE complete full-body character, alone, 1024x1024 square, genuine transparent alpha background.\nSubject: a small friendly focused winter adventurer with a very round oversized expressive head, warm rosy cheeks, simple large clear eyes, a coral-red knitted pom-pom beanie with a broad cream ribbed cuff, golden-yellow chunky scarf, plump turquoise puffer jacket, matching coral mittens, dark navy winter trousers and rounded navy winter boots. Variant 1 design language: compact soft plush toy proportions, round face, short broad bubble jacket, stubby but clearly separated legs, big rounded boots; scarf neatly tucked with one simple short tail. Face slightly smiling and focused, not a baby.\nStyle: one professional artist's premium mobile-game art, soft cartoon 3D volume combined with bold readable arcade shapes. Clean continuous dark navy outer contour, selective thin inner lines, broad color blocks and two or three tonal values, gently matte fabric, broad soft highlights. Very little microtexture: no embroidery or tiny accessories. The character must remain recognizable at 40 pixels tall.\nCamera: elevated frontal view looking down about 15 degrees, torso and head turned slightly to viewer's RIGHT about 12 degrees; see the top of the hat and shoulders. Neutral standing pose with feet planted and arms relaxed slightly away from torso. Empty closed mittens visible, not holding anything. Full character including pom-pom and both boots must be visible.\nLighting: broad soft top-front lighting, cool soft fill, no strongly directional side light; easy to mirror later. Composition centered with transparent padding. Approximate foot-ground anchor at x=50%, y=87.5%; head top around y=12%.\nNo background, no ground, no pedestal, NO cast or contact shadow outside the character, no halo, no snow particles, no magic, no props, no weapons, no snowball, no candy, no staff, no lettering, no logo, no UI. Do not depict checkerboard squares; leave the background truly transparent.",
+      "original": "originals/A01-v1.png",
+      "candidate": "candidates/A01-v1.png",
+      "size": 384,
+      "anchor": [
+        192,
+        336
+      ]
+    },
+    {
+      "id": "A01-v2",
+      "source_file": "exec-2bfbfa7f-4a32-4d87-979a-b4deed972c57.png",
+      "references": [
+        "A01-v1"
+      ],
+      "prompt": "Use case: stylized-concept. Asset type: A01 hero variant 2 for the same premium casual winter mobile arcade.\nImage 1 is STYLE REFERENCE ONLY: preserve its polished cartoon 3D rendering, soft top/front lighting, dark navy outline language and coral/turquoise/gold/navy palette. Create a genuinely DIFFERENT character design, not a reskin or a copy of its face.\nOne isolated FULL BODY winter child adventurer standing neutrally, empty hands, genuine TRANSPARENT alpha background. Square composition preferred, generous empty transparent margin all around, no clipping.\nVariant 2 \"snow scout\": a slightly taller compact silhouette with a rounded oval face, small friendly focused dark eyes with strong brows (less oversized than reference), a few simple blond forelocks, a lower round coral pom-pom knit cap with a narrower ivory cuff, a big golden-yellow scarf loop with a short tail tucked sideways, turquoise puffy parka with a rounded longer hem and only two broad padding sections, navy trousers and chunky round navy boots. Coral mittens relaxed beside the torso. Make the face, hat proportions, jacket silhouette and leg proportions clearly distinct from reference while staying in the same game family.\nElevated FRONT view looking down about 15 degrees, a small turn to viewer's RIGHT about 12 degrees; visible tops of hat and shoulders. Feet planted evenly, relaxed neutral standing pose. Friendly alert expression, no aggression. Big readable color masses and premium soft toy-like volume, no microdecorations, must read at 40px character height. Broad diffuse top-front light and cool soft fill, modest matte highlights, clean dark blue external contour.\nCharacter center at x50%, approximate foot anchor y87.5%, top around y12%, BOTH boots and pompom completely inside frame.\nNo ground, no pedestal, NO shadow outside the character, no background or checkerboard squares, no atmospheric haze, no aura, no snow particles, no props, no weapons, no snowball or candy, no staff, no text or logo or UI. Return only this single new variant on real transparency.",
+      "original": "originals/A01-v2.png",
+      "candidate": "candidates/A01-v2.png",
+      "size": 384,
+      "anchor": [
+        192,
+        336
+      ]
+    },
+    {
+      "id": "A01-v3",
+      "source_file": "exec-c7533bed-0ca4-4d02-aff1-d5ea179154b5.png",
+      "references": [
+        "A01-v1"
+      ],
+      "prompt": "Use case: stylized-concept. A01 hero variant 3 for the same premium casual winter mobile game. Image 1 is only the STYLE reference: match its soft sculpted cartoon 3D, navy outline, lighting and palette, but design a distinctly different hero silhouette and face.\nCreate ONE full-body small winter adventurer on genuine transparent alpha. Third design \"sturdy snowball champion\": stocky broad rounded-trapezoid turquoise puffer jacket with broad raglan shoulders, TWO large simple padding masses, short navy legs and particularly big rounded navy boots with a simple icy-blue sole. Big rounded-square head (not the reference's round baby face), compact dark oval eyes, slightly lower straight friendly eyebrows, broad warm cheeks, small nose, confident gentle smile; only a short dark brown fringe. Coral-red beanie is lower and wider with ONE round pompom tilted slightly towards the back, broad ivory cuff. Golden-yellow scarf with a short wide rectangular tail at viewer-left, coral mittens held empty at the sides. Proportions: head around 40% of total body height, wide jacket and clearly separated oversized boots. Make the face shape, hat silhouette, scarf arrangement and body masses noticeably different from both a round bobblehead and a tall scout, while retaining one coherent professional game art style.\nElevated FRONT camera looking down about 15 degrees, turned slightly to viewer's RIGHT about 12 degrees, visible hat top and shoulders. Neutral standing only; feet planted on a common baseline, relaxed empty hands, no action. Polished chunky toy-like matte fabric with broad highlights, dark navy external contour, minimal seams/detail. It must read clearly at 40px high. Soft broad TOP-FRONT light, cool fill, no side-light drama.\nSquare transparent composition, generous margin above pompom and beneath boots, approximate foot-ground point at 50% x / 87.5% y. Entire character visible.\nDo not add floor, shadow, pedestal, checkerboard, background, magic, particles, props, snowballs, candy, staff, weapons, lettering, branding or interface. No cast/contact shadow outside the character.",
+      "original": "originals/A01-v3.png",
+      "candidate": "candidates/A01-v3.png",
+      "size": 384,
+      "anchor": [
+        192,
+        336
+      ]
+    },
+    {
+      "id": "A02-v1",
+      "source_file": "exec-ac503a86-3c2d-4be0-8e97-fb6a3f21abbd.png",
+      "references": [
+        "A01-v3"
+      ],
+      "prompt": "Use case: stylized-concept. A02 red Ded Moroz variant 1, an ordinary opponent for the SAME winter arcade as the reference hero.\nImage 1 is the chosen HERO STYLE REFERENCE, not the character to copy. Match its professional soft sculpted cartoon 3D, matte chunky materials, simplified features, dark NAVY external contours, lighting, camera and level of detail.\nGenerate ONE isolated full-body Russian DED MOROZ on genuine transparent alpha. A compact round elderly winter grandfather in rich crimson-red traditional winter shuba, with a knee-length rounded hem, broad light ivory fur collar and simple vertical ivory fur opening down the front. Short rounded red fur hat with a broad ivory fur band, no long floppy Santa point. Thick white eyebrows, small bright alert eyes, broad rounded red nose, big voluminous white beard built from 3–4 clean soft clumps and a large moustache. Amusing mildly grumpy focused face, still warm and playful, not scary. Large red mittens visibly EMPTY at the sides, chunky navy winter boots and a hint of navy trousers. Variant 1 silhouette: squat pear-shaped shuba, broad round beard with a gentle central point, very compact cap. A single broad warm-gold clasp is sufficient; avoid small embroidery.\nNeutral standing, feet planted apart on common baseline, arms relaxed with a narrow clear gap between mittens and coat. Camera elevated frontal, looking down about 15 degrees, turned slightly to viewer's RIGHT about 12 degrees; see the top of the hat and shoulders. Same soft broad TOP-FRONT light/cool fill as hero; no hard side light. Strong crisp navy silhouette and cool blue-grey shadows in white fur for readability on snow. Broad 2–3 tone color areas, no realistic hair strands. Recognizable when only 40px high.\nFull character including hat and both boots visible with transparent padding. Approximate foot-ground anchor at x50%, y87.5%. No scenery, ground, falling shadow, contact shadow, background, checkerboard, particles, halo, magic, staff, snowball, candy, weapon, lettering, branding or UI. Do not copy the human hero face or turquoise jacket; make a Russian winter grandfather from that same game's art family.",
+      "original": "originals/A02-v1.png",
+      "candidate": "candidates/A02-v1.png",
+      "size": 384,
+      "anchor": [
+        192,
+        336
+      ]
+    },
+    {
+      "id": "A02-v2",
+      "source_file": "exec-026f1aad-e87a-4300-a97b-31cc7d1d44fc.png",
+      "references": [
+        "A01-v3"
+      ],
+      "prompt": "Use case: stylized-concept. A02 red Ded Moroz variant 2. Image 1 is the HERO STYLE REFERENCE ONLY: use the same premium soft cartoon 3D, matte chunky shading, navy outlines, camera and top/front lighting. Create a different elderly Russian winter opponent, NOT the child hero.\nOne full-body compact Russian Ded Moroz on true transparent alpha. Variant 2 \"round winter grumbler\": a broad barrel-shaped crimson red knee-length shuba with a clean rounded lower silhouette, enormous white fur wrist cuffs and a narrower rounded fur collar; compact short legs with big dark navy boots. Low red dome fur cap with a broad ivory band, flatter and wider on the head. Face is a wider rounded rectangle with small close-set dark eyes, broad high arched white eyebrows, chunky red nose and a playful slightly disgruntled expression. The moustache is a wide simple sweeping horizontal shape. The big white beard is a SHORTER BROAD fan with three clearly separated rounded lobes, not a long point. Give the shuba ONE simple broad ivory front stripe and a small uncomplicated gold round clasp under the beard. Mittens red, hands EMPTY and relaxed a little away from body. No thin curls, embroidery or jewellery.\nDesign must be meaningfully distinct from a pear-bodied Ded Moroz with a pointed beard: use broad cap, squat barrel torso, flat wide beard and different facial proportions. Still the same professional art style and friendly arcade setting as the reference.\nElevated FRONT view looking down about 15 degrees; slight turn to viewer's RIGHT about 12 degrees, visible cap top/shoulders. Neutral symmetrical planted feet, no gesture or action. Full silhouette clearly bounded by dark navy; white beard uses cool-grey shadows. Minimal details that survive at 40px height. Broad diffuse top-front light and soft cool fill, no dramatic side light.\nEntire character visible including both boots and cap, transparent margin around every edge, approximate foot-ground point at x50%, y87.5%. No staff, weapon, candy, snowball, background, checkerboard, ground, pedestal, cast/contact shadow, halo, magic, particles, writing, logo or UI.",
+      "original": "originals/A02-v2.png",
+      "candidate": "candidates/A02-v2.png",
+      "size": 384,
+      "anchor": [
+        192,
+        336
+      ]
+    },
+    {
+      "id": "A03-v1",
+      "source_file": "exec-d8d63ef6-e431-41c8-8936-e096bd64ed6c.png",
+      "references": [
+        "A01-v3",
+        "A02-v1"
+      ],
+      "prompt": "Use case: stylized-concept. A03 final Great Ded Moroz variant 1, same premium casual winter mobile game.\nInput Image 1: selected HERO, STYLE/CAMERA/LIGHTING reference. Input Image 2: selected ordinary RED DED MOROZ, MATERIALS/FACE LANGUAGE reference. Generate a NEW character, one final winter king, not either existing character recolored.\nONE isolated full-body imposing but warm and nonfrightening GREAT DED MOROZ on genuine transparent alpha. Broad massive rounded shoulders, a large substantial rounded body with a regal bell-shaped knee-length royal COBALT BLUE winter shuba, a very large clean white beard with a broad moustache and 3–4 sculpted clumps, dignified expressive eyebrows, clear kind but stern eyes, rounded rosy cheeks and nose. Two oversized ivory FUR SHOULDER MANTLES extending his upper silhouette sideways, thick fur cuffs, large cobalt mittens empty at his sides, chunky dark navy boots. Simple broad GOLD front edging, one large gold chest clasp; no fine ornament.\nA striking FROST CROWN sits on his head: three broad icy cyan rounded crystal peaks, cool blue shadow facets, a thick warm gold base band. Crown is a real solid part of the silhouette, no glowing effects or floating parts. Variant 1 silhouette: grand broad shoulders over a rounded tapering bell coat, taller crown and medium-long sweeping beard. Must feel like a distinct final-boss design with a royal shoulder line, not merely an enlarged red enemy.\nExactly the same sculpted soft cartoon 3D language as the reference images: large matte shapes, broad restrained highlights, strong clean DARK NAVY external contour, minimal seams/texture, high readability at small size; no realistic individual fur strands. Friendly festive arcade, powerful not menacing.\nCamera: elevated FRONT looking down about 15 degrees, turned slightly to viewer's RIGHT about 12 degrees, visible crown top and shoulders. NEUTRAL relaxed standing pose, arms resting beside torso, both empty mitten shapes visible, feet planted on common ground baseline. Lighting broad diffuse TOP-FRONT, soft cool fill, no hard side lighting.\nFull body from top of crown to both boot soles, generous transparent padding, approximate foot-ground point at x50%, y87.5%. No ground, podium, contact or cast shadow, background, checkerboard, snow particles, magic, aura, staff, weapon, candy, snowball, lettering, UI or logo.",
+      "original": "originals/A03-v1.png",
+      "candidate": "candidates/A03-v1.png",
+      "size": 512,
+      "anchor": [
+        256,
+        448
+      ]
+    },
+    {
+      "id": "A03-v2",
+      "source_file": "exec-55486c1b-cdf2-405d-86a7-8bd220ff3a28.png",
+      "references": [
+        "A01-v3",
+        "A02-v1"
+      ],
+      "prompt": "Use case: stylized-concept. A03 Great Ded Moroz variant 2, final boss for the same premium winter arcade.\nImage 1 = selected hero STYLE reference. Image 2 = selected red grandfather STYLE reference. Both set the camera, navy contour, soft sculpted volume and front-top lighting. Create ONE NEW final boss on true transparent alpha.\nVariant 2 \"frost emperor\": extra broad square-rounded upper torso and powerful rounded silhouette, wide but low FROST CROWN made of FIVE broad blunt ice points with a central hexagonal icy-blue jewel, cool cyan facets and a simple gold base rim. The crown must be clearly wider and lower than a tall three-crystal crown. Royal deep BLUE shuba with gold front trim and ONE uncomplicated oval gold clasp; large ivory fur shoulder pads form a broad continuous shoulder line. Large white beard is a WIDE ROUND TWO-TIER FAN ending in three blunt lobes, not a long central point; enormous sweeping white moustache. Smaller focused kind eyes, wide warm cheeks, thick expressive white eyebrows, amused dignified expression, formidable but not scary. Empty cobalt mittens at the sides, large navy winter boots with a simple pale sole. Body is more stocky and square-shouldered than a bell-shaped ordinary Moroz; emphasize his own royal upper-body silhouette. Minimize tiny decorative seams, gemstones and fur texture.\nNeutral standing, clearly separated feet planted on a common baseline, relaxed arms. Camera elevated frontal looking down about 15 degrees with a slight turn to viewer's RIGHT about 12 degrees; show tops of shoulders/crown, keep same perspective as references. All body parts visible with breathing room.\nPremium polished casual mobile-game cartoon 3D with broad matte highlights, simple 2–3-tone color masses, soft chunky shapes, dark navy crisp outer contour, cool fill in white fur. Broad diffuse TOP-FRONT light, no dramatic lateral shadows. Maintain good expression and silhouette when reduced to 40–50px.\nCompose centered, transparent padding on all sides, approximate foot-ground point at 50% x / 87.5% y. No ground or base, no cast/contact shadow, no background or baked checkerboard, no aura/magic/snow particles, no staff/weapon/candy/snowball/props, no text/branding/UI.",
+      "original": "originals/A03-v2.png",
+      "candidate": "candidates/A03-v2.png",
+      "size": 512,
+      "anchor": [
+        256,
+        448
+      ]
+    }
+  ]
+}
