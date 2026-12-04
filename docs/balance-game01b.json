@@ -1,0 +1,5010 @@
+{
+  "stage": "GAME-01B",
+  "status": "candidate awaiting human recheck",
+  "beforeCommit": "4b551d08bdcbf7af2a10a2879d0a711aa3937f3b",
+  "afterConfigSha256": "8d0edfc9e83cfa40b1cbb7ffab619fba4afbee6cf97e3103a1d828af211141e5",
+  "environment": {
+    "node": "v22.16.0",
+    "platform": "win32",
+    "step": 0.016666666666666666
+  },
+  "seeds": [
+    20261204,
+    20261205,
+    20261206
+  ],
+  "runsPerSeed": 10,
+  "runsPerCombination": 30,
+  "baseArgs": "--levels=8,9,10 --bots=still,circle,poor,casual,expert --upg=balanced,speed,health,power --runs=10 --jobs=4 --telemetry",
+  "groups": [
+    {
+      "bot": "still",
+      "strategy": "balanced",
+      "level": 8,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 575.8333333333392,
+        "dmgAll": 5450.352000000001,
+        "heals": 0,
+        "candies": 1065,
+        "spawned": 504,
+        "diedNoAttack": 26,
+        "kills": 210,
+        "fSum": 1341.750000000026,
+        "fN": 437,
+        "fRange": 412.2333333333422,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 531.8333333333416,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5450.352000000001
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 586.7833333333385,
+        "dmgAll": 5434.092,
+        "heals": 0,
+        "candies": 1035,
+        "spawned": 505,
+        "diedNoAttack": 26,
+        "kills": 211,
+        "fSum": 1358.0000000000264,
+        "fN": 442,
+        "fRange": 416.2833333333424,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 542.7833333333408,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5434.092
+        }
+      }
+    },
+    {
+      "bot": "still",
+      "strategy": "balanced",
+      "level": 9,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 561.9500000000065,
+        "dmgAll": 5459.1759999999995,
+        "heals": 0,
+        "candies": 1082,
+        "spawned": 532,
+        "diedNoAttack": 22,
+        "kills": 211,
+        "fSum": 1387.3666666666927,
+        "fN": 469,
+        "fRange": 434.1500000000094,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 11,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 517.9500000000088,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5459.1759999999995
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 563.2333333333398,
+        "dmgAll": 5420.815999999999,
+        "heals": 0,
+        "candies": 1012,
+        "spawned": 523,
+        "diedNoAttack": 22,
+        "kills": 205,
+        "fSum": 1386.2333333333595,
+        "fN": 468,
+        "fRange": 433.46666666667625,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 11,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 519.2333333333421,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5420.815999999999
+        }
+      }
+    },
+    {
+      "bot": "still",
+      "strategy": "balanced",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 565.6333333333397,
+        "dmgAll": 5890.128000000001,
+        "heals": 0,
+        "candies": 1242,
+        "spawned": 555,
+        "diedNoAttack": 31,
+        "kills": 208,
+        "fSum": 1439.8000000000263,
+        "fN": 486,
+        "fRange": 455.8166666666765,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 11,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 521.6333333333421,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5890.128000000001
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 576.6666666666724,
+        "dmgAll": 5892.344000000001,
+        "heals": 0,
+        "candies": 1193,
+        "spawned": 564,
+        "diedNoAttack": 31,
+        "kills": 212,
+        "fSum": 1450.7333333333597,
+        "fN": 492,
+        "fRange": 463.3000000000098,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 10,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 532.6666666666747,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5892.344000000001
+        }
+      }
+    },
+    {
+      "bot": "still",
+      "strategy": "speed",
+      "level": 8,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 594.4166666666714,
+        "dmgAll": 5881.7840000000015,
+        "heals": 0,
+        "candies": 1188,
+        "spawned": 432,
+        "diedNoAttack": 0,
+        "kills": 139,
+        "fSum": 1244.6666666666836,
+        "fN": 400,
+        "fRange": 368.750000000006,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 550.4166666666739,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5881.7840000000015
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 608.6833333333373,
+        "dmgAll": 5917.556000000001,
+        "heals": 0,
+        "candies": 1144,
+        "spawned": 430,
+        "diedNoAttack": 0,
+        "kills": 139,
+        "fSum": 1250.550000000016,
+        "fN": 405,
+        "fRange": 371.16666666667254,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 564.6833333333398,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5909.968000000002,
+          "contact": 7.588000000000001
+        }
+      }
+    },
+    {
+      "bot": "still",
+      "strategy": "speed",
+      "level": 9,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 596.0666666666713,
+        "dmgAll": 5880.039999999999,
+        "heals": 0,
+        "candies": 1143,
+        "spawned": 521,
+        "diedNoAttack": 21,
+        "kills": 199,
+        "fSum": 1355.2666666666905,
+        "fN": 461,
+        "fRange": 424.9166666666756,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 552.0666666666738,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5880.039999999999
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 598.1333333333379,
+        "dmgAll": 5894.287999999999,
+        "heals": 0,
+        "candies": 1085,
+        "spawned": 521,
+        "diedNoAttack": 21,
+        "kills": 199,
+        "fSum": 1390.383333333356,
+        "fN": 472,
+        "fRange": 438.5333333333415,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 8,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 554.1333333333403,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5894.287999999999
+        }
+      }
+    },
+    {
+      "bot": "still",
+      "strategy": "speed",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 570.0833333333394,
+        "dmgAll": 5925.584000000001,
+        "heals": 0,
+        "candies": 1251,
+        "spawned": 566,
+        "diedNoAttack": 26,
+        "kills": 220,
+        "fSum": 1484.3666666666934,
+        "fN": 505,
+        "fRange": 471.90000000001004,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 11,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 526.0833333333417,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5925.584000000001
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 578.6666666666723,
+        "dmgAll": 5937.772000000001,
+        "heals": 0,
+        "candies": 1178,
+        "spawned": 569,
+        "diedNoAttack": 26,
+        "kills": 215,
+        "fSum": 1500.6500000000265,
+        "fN": 506,
+        "fRange": 470.2166666666763,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 10,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 534.6666666666747,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5937.772000000001
+        }
+      }
+    },
+    {
+      "bot": "still",
+      "strategy": "health",
+      "level": 8,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 623.6333333333364,
+        "dmgAll": 5913.22,
+        "heals": 0,
+        "candies": 1200,
+        "spawned": 549,
+        "diedNoAttack": 35,
+        "kills": 258,
+        "fSum": 1428.500000000024,
+        "fN": 467,
+        "fRange": 436.40000000000805,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 579.6333333333389,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5913.22
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 615.8833333333369,
+        "dmgAll": 5908.884000000001,
+        "heals": 0,
+        "candies": 1117,
+        "spawned": 548,
+        "diedNoAttack": 35,
+        "kills": 255,
+        "fSum": 1438.0333333333579,
+        "fN": 473,
+        "fRange": 443.88333333334094,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 571.8833333333394,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5908.884000000001
+        }
+      }
+    },
+    {
+      "bot": "still",
+      "strategy": "health",
+      "level": 9,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 591.050000000005,
+        "dmgAll": 5969.911999999999,
+        "heals": 0,
+        "candies": 1143,
+        "spawned": 539,
+        "diedNoAttack": 31,
+        "kills": 222,
+        "fSum": 1402.2166666666913,
+        "fN": 471,
+        "fRange": 439.66666666667544,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 547.0500000000075,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5969.911999999999
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 586.2000000000052,
+        "dmgAll": 5926.071999999999,
+        "heals": 0,
+        "candies": 1072,
+        "spawned": 546,
+        "diedNoAttack": 31,
+        "kills": 224,
+        "fSum": 1400.1500000000256,
+        "fN": 472,
+        "fRange": 437.20000000000925,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 542.2000000000077,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5926.071999999999
+        }
+      }
+    },
+    {
+      "bot": "still",
+      "strategy": "health",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 573.9666666666725,
+        "dmgAll": 5885.696,
+        "heals": 0,
+        "candies": 1256,
+        "spawned": 556,
+        "diedNoAttack": 32,
+        "kills": 205,
+        "fSum": 1447.8500000000263,
+        "fN": 486,
+        "fRange": 453.78333333334297,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 11,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 529.9666666666749,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5885.696
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 575.4833333333391,
+        "dmgAll": 5931.124,
+        "heals": 0,
+        "candies": 1179,
+        "spawned": 565,
+        "diedNoAttack": 32,
+        "kills": 212,
+        "fSum": 1479.7333333333606,
+        "fN": 501,
+        "fRange": 467.4666666666765,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 10,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 531.4833333333415,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5931.124
+        }
+      }
+    },
+    {
+      "bot": "still",
+      "strategy": "power",
+      "level": 8,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 496.5166666666763,
+        "dmgAll": 4038.9840000000004,
+        "heals": 0,
+        "candies": 833,
+        "spawned": 493,
+        "diedNoAttack": 36,
+        "kills": 199,
+        "fSum": 1260.4666666666958,
+        "fN": 418,
+        "fRange": 381.366666666677,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 452.5166666666761,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 4038.9840000000004
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 500.91666666667584,
+        "dmgAll": 4088.848,
+        "heals": 0,
+        "candies": 807,
+        "spawned": 499,
+        "diedNoAttack": 36,
+        "kills": 205,
+        "fSum": 1274.500000000029,
+        "fN": 421,
+        "fRange": 385.1833333333435,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 8,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 456.91666666667606,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 4088.848
+        }
+      }
+    },
+    {
+      "bot": "still",
+      "strategy": "power",
+      "level": 9,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 527.4666666666751,
+        "dmgAll": 5005.432000000001,
+        "heals": 0,
+        "candies": 981,
+        "spawned": 521,
+        "diedNoAttack": 30,
+        "kills": 198,
+        "fSum": 1326.5500000000275,
+        "fN": 452,
+        "fRange": 424.08333333334355,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 483.466666666676,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5005.432000000001
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 537.2166666666744,
+        "dmgAll": 5008.72,
+        "heals": 0,
+        "candies": 942,
+        "spawned": 518,
+        "diedNoAttack": 30,
+        "kills": 196,
+        "fSum": 1330.2166666666935,
+        "fN": 450,
+        "fRange": 423.6333333333432,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 9,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 493.2166666666759,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5008.72
+        }
+      }
+    },
+    {
+      "bot": "still",
+      "strategy": "power",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 554.4333333333403,
+        "dmgAll": 5871.292,
+        "heals": 0,
+        "candies": 1221,
+        "spawned": 562,
+        "diedNoAttack": 26,
+        "kills": 211,
+        "fSum": 1456.0666666666934,
+        "fN": 491,
+        "fRange": 456.98333333334335,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 11,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 510.43333333334266,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5871.292
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 568.4333333333395,
+        "dmgAll": 5945.528,
+        "heals": 1,
+        "candies": 1182,
+        "spawned": 562,
+        "diedNoAttack": 26,
+        "kills": 206,
+        "fSum": 1477.6333333333596,
+        "fN": 499,
+        "fRange": 461.51666666667603,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 11,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 524.4333333333418,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 5945.528
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "balanced",
+      "level": 8,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2117.5666666665848,
+        "dmgAll": 6675.082,
+        "heals": 14,
+        "candies": 5015,
+        "spawned": 876,
+        "diedNoAttack": 21,
+        "kills": 661,
+        "fSum": 2856.416666666627,
+        "fN": 828,
+        "fRange": 798.3499999999865,
+        "waveLoss": 22,
+        "bossLoss": 8,
+        "timeout": 0,
+        "maxCandies": 38,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 1054,
+        "bossReached": 8,
+        "diagnostics": {
+          "waveSeconds": 1929.349999999929,
+          "exposedSeconds": 34.749999999999915,
+          "entryCount": 8,
+          "entryBefore": 1.3505257142857143,
+          "entryAfter": 5.3733828571428575,
+          "entryBelow75": 6,
+          "phases": {
+            "1": 117.68333333333514
+          }
+        },
+        "dmgBy": {
+          "candy": 4364.184000000001,
+          "contact": 1256.8980000000001,
+          "throw": 744,
+          "wall": 310
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1910.2333333332633,
+        "dmgAll": 6063.2,
+        "heals": 6,
+        "candies": 4135,
+        "spawned": 842,
+        "diedNoAttack": 21,
+        "kills": 593,
+        "fSum": 2764.933333333299,
+        "fN": 802,
+        "fRange": 768.1333333333218,
+        "waveLoss": 26,
+        "bossLoss": 4,
+        "timeout": 0,
+        "maxCandies": 36,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 589,
+        "bossReached": 4,
+        "diagnostics": {
+          "waveSeconds": 1790.1166666666036,
+          "exposedSeconds": 16.283333333333296,
+          "entryCount": 4,
+          "entryBefore": 0.8661600000000003,
+          "entryAfter": 2.877588571428572,
+          "entryBelow75": 3,
+          "phases": {
+            "1": 62.85000000000075
+          }
+        },
+        "dmgBy": {
+          "candy": 4261.204,
+          "contact": 1212.996,
+          "throw": 496,
+          "wall": 93
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "balanced",
+      "level": 9,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1795.8333333332732,
+        "dmgAll": 6069.203999999999,
+        "heals": 9,
+        "candies": 4139,
+        "spawned": 885,
+        "diedNoAttack": 15,
+        "kills": 596,
+        "fSum": 2864.48333333329,
+        "fN": 852,
+        "fRange": 818.7999999999863,
+        "waveLoss": 27,
+        "bossLoss": 3,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 330,
+        "bossReached": 3,
+        "diagnostics": {
+          "waveSeconds": 1692.8499999999422,
+          "exposedSeconds": 4.516666666666656,
+          "entryCount": 3,
+          "entryBefore": 0.23058285714285692,
+          "entryAfter": 1.7391542857142857,
+          "entryBelow75": 3,
+          "phases": {
+            "1": 49.033333333332806
+          }
+        },
+        "dmgBy": {
+          "contact": 1344.2440000000001,
+          "candy": 4394.96,
+          "throw": 210,
+          "wall": 120
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1792.4166666666074,
+        "dmgAll": 6091.824,
+        "heals": 13,
+        "candies": 3798,
+        "spawned": 891,
+        "diedNoAttack": 15,
+        "kills": 593,
+        "fSum": 2803.383333333294,
+        "fN": 852,
+        "fRange": 831.3499999999858,
+        "waveLoss": 28,
+        "bossLoss": 2,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 180,
+        "bossReached": 2,
+        "diagnostics": {
+          "waveSeconds": 1697.8333333332753,
+          "exposedSeconds": 4.516666666666656,
+          "entryCount": 2,
+          "entryBefore": 0.007588571428571334,
+          "entryAfter": 1.013302857142857,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 43.94999999999938
+          }
+        },
+        "dmgBy": {
+          "contact": 1317.392,
+          "candy": 4594.432000000001,
+          "throw": 150,
+          "shock": 30
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "balanced",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2042.83333333326,
+        "dmgAll": 6744.304000000002,
+        "heals": 18,
+        "candies": 5506,
+        "spawned": 1006,
+        "diedNoAttack": 21,
+        "kills": 667,
+        "fSum": 3170.7166666666153,
+        "fN": 965,
+        "fRange": 932.2499999999823,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 39,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 165,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1972.5499999999265,
+          "exposedSeconds": 0,
+          "entryCount": 1,
+          "entryBefore": 0.27569473684210516,
+          "entryAfter": 0.7756947368421051,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 22.966666666666644
+          }
+        },
+        "dmgBy": {
+          "candy": 4731.160000000001,
+          "contact": 1848.1440000000002,
+          "wall": 33,
+          "ring": 66,
+          "throw": 66
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1948.8166666665943,
+        "dmgAll": 6472.5300000000025,
+        "heals": 13,
+        "candies": 4778,
+        "spawned": 984,
+        "diedNoAttack": 21,
+        "kills": 642,
+        "fSum": 3088.8166666666193,
+        "fN": 944,
+        "fRange": 916.3499999999835,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 37,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 132,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1888.8333333332646,
+          "exposedSeconds": 0,
+          "entryCount": 1,
+          "entryBefore": 0.1252631578947368,
+          "entryAfter": 0.6252631578947367,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 12.666666666666876
+          }
+        },
+        "dmgBy": {
+          "candy": 4761.076000000001,
+          "contact": 1579.4540000000002,
+          "throw": 99,
+          "ring": 33
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "speed",
+      "level": 8,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2297.4333333332415,
+        "dmgAll": 6635.882,
+        "heals": 8,
+        "candies": 5452,
+        "spawned": 861,
+        "diedNoAttack": 0,
+        "kills": 606,
+        "fSum": 2784.1833333332747,
+        "fN": 851,
+        "fRange": 823.6333333333138,
+        "waveLoss": 26,
+        "bossLoss": 4,
+        "timeout": 0,
+        "maxCandies": 36,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 527,
+        "bossReached": 4,
+        "diagnostics": {
+          "waveSeconds": 2190.8333333332475,
+          "exposedSeconds": 14.066666666666636,
+          "entryCount": 4,
+          "entryBefore": 0.3809578947368422,
+          "entryAfter": 2.380957894736842,
+          "entryBelow75": 4,
+          "phases": {
+            "1": 49.3333333333341
+          }
+        },
+        "dmgBy": {
+          "candy": 4747.92,
+          "contact": 1360.9620000000002,
+          "throw": 372,
+          "wall": 155
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2528.4999999999177,
+        "dmgAll": 6721.07,
+        "heals": 8,
+        "candies": 5703,
+        "spawned": 891,
+        "diedNoAttack": 0,
+        "kills": 652,
+        "fSum": 2894.3833333332686,
+        "fN": 880,
+        "fRange": 849.7333333333124,
+        "waveLoss": 25,
+        "bossLoss": 5,
+        "timeout": 0,
+        "maxCandies": 39,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 713,
+        "bossReached": 5,
+        "diagnostics": {
+          "waveSeconds": 2373.8166666665707,
+          "exposedSeconds": 32.60000000000009,
+          "entryCount": 5,
+          "entryBefore": 0.7077368421052631,
+          "entryAfter": 3.207736842105263,
+          "entryBelow75": 5,
+          "phases": {
+            "1": 94.09999999999938
+          }
+        },
+        "dmgBy": {
+          "candy": 4647.108,
+          "contact": 1360.962,
+          "throw": 496,
+          "wall": 217
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "speed",
+      "level": 9,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2226.533333333261,
+        "dmgAll": 6498.923999999999,
+        "heals": 9,
+        "candies": 5147,
+        "spawned": 909,
+        "diedNoAttack": 18,
+        "kills": 615,
+        "fSum": 2866.033333333289,
+        "fN": 870,
+        "fRange": 836.7499999999848,
+        "waveLoss": 27,
+        "bossLoss": 3,
+        "timeout": 0,
+        "maxCandies": 39,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 340.5,
+        "bossReached": 3,
+        "diagnostics": {
+          "waveSeconds": 2123.4166666665847,
+          "exposedSeconds": 2.0000000000000027,
+          "entryCount": 3,
+          "entryBefore": 0.13507368421052648,
+          "entryAfter": 1.6350736842105265,
+          "entryBelow75": 3,
+          "phases": {
+            "1": 49.166666666666984
+          }
+        },
+        "dmgBy": {
+          "candy": 4573.608,
+          "contact": 1595.316,
+          "throw": 270,
+          "wall": 60
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2284.4166666665847,
+        "dmgAll": 6459.800000000001,
+        "heals": 10,
+        "candies": 4897,
+        "spawned": 928,
+        "diedNoAttack": 18,
+        "kills": 635,
+        "fSum": 2917.0833333332866,
+        "fN": 891,
+        "fRange": 852.1666666666506,
+        "waveLoss": 28,
+        "bossLoss": 2,
+        "timeout": 0,
+        "maxCandies": 37,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 240,
+        "bossReached": 2,
+        "diagnostics": {
+          "waveSeconds": 2201.2499999999136,
+          "exposedSeconds": 1.0000000000000013,
+          "entryCount": 2,
+          "entryBefore": 0.1676210526315792,
+          "entryAfter": 1.1676210526315791,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 32.533333333333616
+          }
+        },
+        "dmgBy": {
+          "candy": 4625.120000000001,
+          "contact": 1594.6800000000003,
+          "throw": 210,
+          "wall": 30
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "speed",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1865.9333333332659,
+        "dmgAll": 6594.724000000001,
+        "heals": 17,
+        "candies": 4941,
+        "spawned": 966,
+        "diedNoAttack": 23,
+        "kills": 624,
+        "fSum": 2946.3333333332916,
+        "fN": 916,
+        "fRange": 881.7999999999845,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 37,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 165,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1805.5333333332692,
+          "exposedSeconds": 0,
+          "entryCount": 1,
+          "entryBefore": 0.22202105263157876,
+          "entryAfter": 0.7220210526315788,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 13.083333333333563
+          }
+        },
+        "dmgBy": {
+          "candy": 4922.844000000001,
+          "contact": 1506.88,
+          "throw": 132,
+          "ring": 33
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2025.5333333332594,
+        "dmgAll": 6866.886000000001,
+        "heals": 19,
+        "candies": 5044,
+        "spawned": 998,
+        "diedNoAttack": 23,
+        "kills": 666,
+        "fSum": 3065.8833333332855,
+        "fN": 946,
+        "fRange": 917.3333333333156,
+        "waveLoss": 28,
+        "bossLoss": 2,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 297,
+        "bossReached": 2,
+        "diagnostics": {
+          "waveSeconds": 1936.2166666665953,
+          "exposedSeconds": 0,
+          "entryCount": 2,
+          "entryBefore": 0.22946315789473654,
+          "entryAfter": 1.2294631578947366,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 38.6833333333337
+          }
+        },
+        "dmgBy": {
+          "candy": 4957.192000000001,
+          "contact": 1612.694,
+          "throw": 231,
+          "ring": 33,
+          "wall": 33
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "health",
+      "level": 8,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1623.4833333332797,
+        "dmgAll": 6536.508000000001,
+        "heals": 13,
+        "candies": 3754,
+        "spawned": 861,
+        "diedNoAttack": 29,
+        "kills": 581,
+        "fSum": 3034.1166666666327,
+        "fN": 809,
+        "fRange": 772.7333333333229,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 37,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 155,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1554.3833333332834,
+          "exposedSeconds": 5.733333333333318,
+          "entryCount": 1,
+          "entryBefore": 0.1987263157894734,
+          "entryAfter": 0.6987263157894734,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 21.783333333333378
+          }
+        },
+        "dmgBy": {
+          "candy": 5334.3640000000005,
+          "contact": 1047.1440000000002,
+          "throw": 124,
+          "wall": 31
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1764.1666666666051,
+        "dmgAll": 7250.721999999998,
+        "heals": 25,
+        "candies": 3805,
+        "spawned": 876,
+        "diedNoAttack": 29,
+        "kills": 631,
+        "fSum": 3069.2166666666303,
+        "fN": 828,
+        "fRange": 784.9166666666554,
+        "waveLoss": 26,
+        "bossLoss": 4,
+        "timeout": 0,
+        "maxCandies": 35,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 589,
+        "bossReached": 4,
+        "diagnostics": {
+          "waveSeconds": 1652.983333333278,
+          "exposedSeconds": 16.116666666666628,
+          "entryCount": 4,
+          "entryBefore": 0.7831789473684212,
+          "entryAfter": 2.7253368421052633,
+          "entryBelow75": 3,
+          "phases": {
+            "1": 53.91666666666752
+          }
+        },
+        "dmgBy": {
+          "candy": 5550.08,
+          "contact": 1111.642,
+          "throw": 403,
+          "wall": 186
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "health",
+      "level": 9,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2059.433333333257,
+        "dmgAll": 7266.216,
+        "heals": 22,
+        "candies": 4776,
+        "spawned": 935,
+        "diedNoAttack": 25,
+        "kills": 662,
+        "fSum": 3067.916666666627,
+        "fN": 881,
+        "fRange": 846.033333333319,
+        "waveLoss": 25,
+        "bossLoss": 5,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 790.5,
+        "bossReached": 5,
+        "diagnostics": {
+          "waveSeconds": 1886.3333333332648,
+          "exposedSeconds": 13.46666666666664,
+          "entryCount": 5,
+          "entryBefore": 1.074842105263158,
+          "entryAfter": 3.5748421052631576,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 112.51666666666613
+          }
+        },
+        "dmgBy": {
+          "candy": 4820.2080000000005,
+          "contact": 1666.0080000000003,
+          "throw": 450,
+          "wall": 300,
+          "shock": 30
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1908.89999999993,
+        "dmgAll": 6358.9800000000005,
+        "heals": 9,
+        "candies": 4047,
+        "spawned": 952,
+        "diedNoAttack": 25,
+        "kills": 638,
+        "fSum": 3178.483333333287,
+        "fN": 905,
+        "fRange": 877.449999999984,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 120,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1851.9999999999332,
+          "exposedSeconds": 0,
+          "entryCount": 1,
+          "entryBefore": 0.0309052631578947,
+          "entryAfter": 0.5309052631578947,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 9.583333333333389
+          }
+        },
+        "dmgBy": {
+          "candy": 4767.6,
+          "contact": 1471.38,
+          "throw": 90,
+          "wall": 30
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "health",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1949.4666666665946,
+        "dmgAll": 6651.472000000001,
+        "heals": 17,
+        "candies": 5241,
+        "spawned": 989,
+        "diedNoAttack": 18,
+        "kills": 646,
+        "fSum": 3094.4333333332825,
+        "fN": 953,
+        "fRange": 929.5833333333157,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 132,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1890.7333333332647,
+          "exposedSeconds": 0,
+          "entryCount": 1,
+          "entryBefore": 0.17828421052631574,
+          "entryAfter": 0.6782842105263157,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 11.416666666666814
+          }
+        },
+        "dmgBy": {
+          "candy": 5168.820000000001,
+          "contact": 1350.652,
+          "throw": 99,
+          "ring": 33
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1847.0833333332669,
+        "dmgAll": 6436.372000000001,
+        "heals": 14,
+        "candies": 4487,
+        "spawned": 966,
+        "diedNoAttack": 18,
+        "kills": 611,
+        "fSum": 3056.5666666666207,
+        "fN": 917,
+        "fRange": 890.1999999999855,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 8,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 1803.0833333332694,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 4932.816000000001,
+          "contact": 1503.556
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "power",
+      "level": 8,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1348.0333333332953,
+        "dmgAll": 4423.58,
+        "heals": 10,
+        "candies": 2974,
+        "spawned": 764,
+        "diedNoAttack": 28,
+        "kills": 484,
+        "fSum": 2419.2333333333154,
+        "fN": 707,
+        "fRange": 673.7833333333265,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 22,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 93,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1293.6666666666317,
+          "exposedSeconds": 2.2166666666666637,
+          "entryCount": 1,
+          "entryBefore": 0.1950923076923077,
+          "entryAfter": 0.6950923076923077,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 7.04999999999998
+          }
+        },
+        "dmgBy": {
+          "candy": 3438.448000000001,
+          "contact": 892.1320000000001,
+          "throw": 93
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1501.6333333332866,
+        "dmgAll": 4519.832,
+        "heals": 10,
+        "candies": 3170,
+        "spawned": 805,
+        "diedNoAttack": 28,
+        "kills": 532,
+        "fSum": 2563.333333333307,
+        "fN": 752,
+        "fRange": 726.4999999999903,
+        "waveLoss": 28,
+        "bossLoss": 2,
+        "timeout": 0,
+        "maxCandies": 25,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 186,
+        "bossReached": 2,
+        "diagnostics": {
+          "waveSeconds": 1428.1333333332907,
+          "exposedSeconds": 5.733333333333323,
+          "entryCount": 2,
+          "entryBefore": 0.27798461538461516,
+          "entryAfter": 1.277984615384615,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 22.866666666666966
+          }
+        },
+        "dmgBy": {
+          "candy": 3356.0640000000003,
+          "contact": 977.7680000000001,
+          "throw": 155,
+          "wall": 31
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "power",
+      "level": 9,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1763.1333333332718,
+        "dmgAll": 5422.716,
+        "heals": 8,
+        "candies": 4006,
+        "spawned": 896,
+        "diedNoAttack": 34,
+        "kills": 595,
+        "fSum": 2844.0833333332976,
+        "fN": 835,
+        "fRange": 813.5999999999879,
+        "waveLoss": 28,
+        "bossLoss": 2,
+        "timeout": 0,
+        "maxCandies": 33,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 180.00000000000003,
+        "bossReached": 2,
+        "diagnostics": {
+          "waveSeconds": 1699.749999999942,
+          "exposedSeconds": 0,
+          "entryCount": 2,
+          "entryBefore": 0.04567499999999999,
+          "entryAfter": 1.045675,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 12.749999999999964
+          }
+        },
+        "dmgBy": {
+          "candy": 4082.6,
+          "contact": 1160.116,
+          "throw": 90,
+          "wall": 90
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1661.266666666611,
+        "dmgAll": 5318.888000000001,
+        "heals": 8,
+        "candies": 3442,
+        "spawned": 876,
+        "diedNoAttack": 34,
+        "kills": 555,
+        "fSum": 2766.34999999997,
+        "fN": 817,
+        "fRange": 786.2666666666562,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 8,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 1617.2666666666132,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 4110,
+          "contact": 1208.8880000000001
+        }
+      }
+    },
+    {
+      "bot": "circle",
+      "strategy": "power",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2112.683333333252,
+        "dmgAll": 6978.074000000002,
+        "heals": 20,
+        "candies": 5709,
+        "spawned": 1020,
+        "diedNoAttack": 14,
+        "kills": 701,
+        "fSum": 3149.1833333332834,
+        "fN": 977,
+        "fRange": 945.0333333333151,
+        "waveLoss": 27,
+        "bossLoss": 3,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 396,
+        "bossReached": 3,
+        "diagnostics": {
+          "waveSeconds": 2016.6833333332575,
+          "exposedSeconds": 0,
+          "entryCount": 3,
+          "entryBefore": 0.3022421052631574,
+          "entryAfter": 1.8022421052631574,
+          "entryBelow75": 3,
+          "phases": {
+            "1": 42.05000000000066
+          }
+        },
+        "dmgBy": {
+          "candy": 4971.596000000001,
+          "contact": 1610.478,
+          "throw": 297,
+          "wall": 66,
+          "ring": 33
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1886.5333333332646,
+        "dmgAll": 6572.804000000002,
+        "heals": 14,
+        "candies": 4593,
+        "spawned": 971,
+        "diedNoAttack": 14,
+        "kills": 630,
+        "fSum": 2996.533333333292,
+        "fN": 927,
+        "fRange": 893.9333333333182,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 14,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 132,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1831.7666666666014,
+          "exposedSeconds": 0,
+          "entryCount": 1,
+          "entryBefore": 0.06921052631578947,
+          "entryAfter": 0.5692105263157895,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 7.449999999999979
+          }
+        },
+        "dmgBy": {
+          "candy": 4972.7040000000015,
+          "contact": 1468.1000000000001,
+          "throw": 99,
+          "wall": 33
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "balanced",
+      "level": 8,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1882.383333333265,
+        "dmgAll": 7840.983999999999,
+        "heals": 63,
+        "candies": 4430,
+        "spawned": 887,
+        "diedNoAttack": 24,
+        "kills": 651,
+        "fSum": 3039.6833333332843,
+        "fN": 846,
+        "fRange": 895.866666666652,
+        "waveLoss": 28,
+        "bossLoss": 2,
+        "timeout": 0,
+        "maxCandies": 32,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 279,
+        "bossReached": 2,
+        "diagnostics": {
+          "waveSeconds": 1805.6833333332693,
+          "exposedSeconds": 8.59999999999998,
+          "entryCount": 2,
+          "entryBefore": 0.5002285714285715,
+          "entryAfter": 1.5059428571428572,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 26.06666666666706
+          }
+        },
+        "dmgBy": {
+          "candy": 7540.304,
+          "contact": 21.680000000000003,
+          "throw": 248,
+          "wall": 31
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2156.033333333249,
+        "dmgAll": 8924.158,
+        "heals": 78,
+        "candies": 4839,
+        "spawned": 920,
+        "diedNoAttack": 24,
+        "kills": 722,
+        "fSum": 3142.4999999999445,
+        "fN": 875,
+        "fRange": 920.5833333333167,
+        "waveLoss": 23,
+        "bossLoss": 7,
+        "timeout": 0,
+        "maxCandies": 38,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 1147,
+        "bossReached": 7,
+        "diagnostics": {
+          "waveSeconds": 1957.5499999999272,
+          "exposedSeconds": 39.08333333333323,
+          "entryCount": 7,
+          "entryBefore": 1.1198285714285712,
+          "entryAfter": 4.639828571428572,
+          "entryBelow75": 7,
+          "phases": {
+            "1": 131.26666666666728
+          }
+        },
+        "dmgBy": {
+          "candy": 7741.928,
+          "throw": 1085,
+          "contact": 35.230000000000004,
+          "wall": 62
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "balanced",
+      "level": 9,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2293.266666666595,
+        "dmgAll": 9211.68,
+        "heals": 98,
+        "candies": 5431,
+        "spawned": 1042,
+        "diedNoAttack": 22,
+        "kills": 807,
+        "fSum": 3529.166666666595,
+        "fN": 1010,
+        "fRange": 1091.066666666644,
+        "waveLoss": 27,
+        "bossLoss": 3,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 630,
+        "bossReached": 3,
+        "diagnostics": {
+          "waveSeconds": 2133.533333333251,
+          "exposedSeconds": 14.549999999999965,
+          "entryCount": 3,
+          "entryBefore": 0.47574857142857124,
+          "entryAfter": 1.9843199999999999,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 105.78333333333117
+          }
+        },
+        "dmgBy": {
+          "candy": 8550.992000000002,
+          "contact": 30.688000000000002,
+          "throw": 480,
+          "wall": 120,
+          "shock": 30
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2170.799999999915,
+        "dmgAll": 8721.092,
+        "heals": 86,
+        "candies": 4712,
+        "spawned": 1015,
+        "diedNoAttack": 22,
+        "kills": 773,
+        "fSum": 3406.9166666666015,
+        "fN": 984,
+        "fRange": 1025.8833333333146,
+        "waveLoss": 27,
+        "bossLoss": 3,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 540,
+        "bossReached": 3,
+        "diagnostics": {
+          "waveSeconds": 2050.049999999922,
+          "exposedSeconds": 7.466666666666656,
+          "entryCount": 3,
+          "entryBefore": 1.0648685714285715,
+          "entryAfter": 2.4300342857142856,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 66.80000000000001
+          }
+        },
+        "dmgBy": {
+          "candy": 8124.648,
+          "contact": 56.444,
+          "throw": 420,
+          "wall": 90,
+          "shock": 30
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "balanced",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1901.0166666665973,
+        "dmgAll": 8926.602000000003,
+        "heals": 79,
+        "candies": 5092,
+        "spawned": 1052,
+        "diedNoAttack": 25,
+        "kills": 715,
+        "fSum": 3590.433333333268,
+        "fN": 1003,
+        "fRange": 1063.3499999999808,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 11,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 1857.0166666665996,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 8886.160000000002,
+          "contact": 40.44200000000001
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2116.81666666664,
+        "dmgAll": 9299.630000000001,
+        "heals": 81,
+        "candies": 5251,
+        "spawned": 1043,
+        "diedNoAttack": 25,
+        "kills": 740,
+        "fSum": 3545.849999999936,
+        "fN": 993,
+        "fRange": 1046.7499999999814,
+        "waveLoss": 27,
+        "bossLoss": 3,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 660,
+        "bossReached": 3,
+        "diagnostics": {
+          "waveSeconds": 1944.666666666595,
+          "exposedSeconds": 10.01666666666664,
+          "entryCount": 3,
+          "entryBefore": 0.9176631578947363,
+          "entryAfter": 2.4176631578947365,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 53.61666666666747,
+            "2": 45.06666666666667,
+            "3": 19.516666666666794
+          }
+        },
+        "dmgBy": {
+          "candy": 8578.136000000002,
+          "throw": 561,
+          "ring": 66,
+          "contact": 61.494000000000014,
+          "shock": 33
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "speed",
+      "level": 8,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2053.316666666589,
+        "dmgAll": 8292.057999999999,
+        "heals": 63,
+        "candies": 4937,
+        "spawned": 908,
+        "diedNoAttack": 0,
+        "kills": 625,
+        "fSum": 3156.699999999926,
+        "fN": 885,
+        "fRange": 928.7166666666454,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 11,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 2009.3166666665913,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 8268.751999999999,
+          "contact": 23.306000000000004
+        }
+      },
+      "after": {
+        "wins": 1,
+        "n": 30,
+        "tWin": 165.23333333335697,
+        "tAll": 2406.1999999999334,
+        "dmgAll": 9085.710000000001,
+        "heals": 77,
+        "candies": 5423,
+        "spawned": 913,
+        "diedNoAttack": 0,
+        "kills": 683,
+        "fSum": 3228.033333333252,
+        "fN": 900,
+        "fRange": 953.0999999999773,
+        "waveLoss": 26,
+        "bossLoss": 3,
+        "timeout": 0,
+        "maxCandies": 37,
+        "bossT": 53.916666666695335,
+        "bossN": 1,
+        "bossDmg": 682,
+        "bossReached": 4,
+        "diagnostics": {
+          "waveSeconds": 2265.4833333332435,
+          "exposedSeconds": 25.666666666667,
+          "entryCount": 4,
+          "entryBefore": 1.0544842105263155,
+          "entryAfter": 3.054484210526316,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 79.89999999999876
+          }
+        },
+        "dmgBy": {
+          "candy": 8381.488,
+          "contact": 22.222,
+          "throw": 589,
+          "wall": 93
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "speed",
+      "level": 9,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2273.433333333278,
+        "dmgAll": 9241.972000000002,
+        "heals": 80,
+        "candies": 5309,
+        "spawned": 970,
+        "diedNoAttack": 23,
+        "kills": 699,
+        "fSum": 3278.6999999999402,
+        "fN": 924,
+        "fRange": 993.8333333333153,
+        "waveLoss": 27,
+        "bossLoss": 3,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 480,
+        "bossReached": 3,
+        "diagnostics": {
+          "waveSeconds": 2144.6166666665836,
+          "exposedSeconds": 9.033333333333314,
+          "entryCount": 3,
+          "entryBefore": 0.3383789473684209,
+          "entryAfter": 1.8383789473684207,
+          "entryBelow75": 3,
+          "phases": {
+            "1": 74.86666666666574
+          }
+        },
+        "dmgBy": {
+          "candy": 8717.584,
+          "contact": 44.388000000000005,
+          "throw": 450,
+          "wall": 30
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2296.783333333258,
+        "dmgAll": 8853.744,
+        "heals": 77,
+        "candies": 4941,
+        "spawned": 1000,
+        "diedNoAttack": 23,
+        "kills": 695,
+        "fSum": 3444.683333333266,
+        "fN": 960,
+        "fRange": 1010.6666666666479,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 179.99999999999994,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 2219.616666666579,
+          "exposedSeconds": 4.516666666666656,
+          "entryCount": 1,
+          "entryBefore": 0.17141052631578968,
+          "entryAfter": 0.6714105263157897,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 29.849999999999586
+          }
+        },
+        "dmgBy": {
+          "candy": 8628.808,
+          "contact": 44.93600000000001,
+          "throw": 150,
+          "shock": 30
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "speed",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1925.3666666665958,
+        "dmgAll": 8497.806,
+        "heals": 72,
+        "candies": 5194,
+        "spawned": 1068,
+        "diedNoAttack": 23,
+        "kills": 728,
+        "fSum": 3689.74999999993,
+        "fN": 1018,
+        "fRange": 1067.1833333333134,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 12,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 1881.3666666665986,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 8489.496000000001,
+          "contact": 8.31
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 2158.8333333332553,
+        "dmgAll": 9435.544000000004,
+        "heals": 90,
+        "candies": 5379,
+        "spawned": 1094,
+        "diedNoAttack": 23,
+        "kills": 781,
+        "fSum": 3809.566666666587,
+        "fN": 1053,
+        "fRange": 1123.3333333333107,
+        "waveLoss": 28,
+        "bossLoss": 2,
+        "timeout": 0,
+        "maxCandies": 38,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 330.0000000000001,
+        "bossReached": 2,
+        "diagnostics": {
+          "waveSeconds": 2065.9333333332547,
+          "exposedSeconds": 1.0000000000000013,
+          "entryCount": 2,
+          "entryBefore": 0.4746947368421052,
+          "entryAfter": 1.474694736842105,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 35.21666666666723,
+            "2": 7.04999999999998
+          }
+        },
+        "dmgBy": {
+          "candy": 9091.140000000003,
+          "contact": 14.404,
+          "throw": 297,
+          "ring": 33
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "health",
+      "level": 8,
+      "before": {
+        "wins": 2,
+        "n": 30,
+        "tWin": 238.91666666665566,
+        "tAll": 2295.7166666665753,
+        "dmgAll": 10710.188,
+        "heals": 103,
+        "candies": 5606,
+        "spawned": 942,
+        "diedNoAttack": 36,
+        "kills": 801,
+        "fSum": 3227.2999999999442,
+        "fN": 903,
+        "fRange": 922.5333333333158,
+        "waveLoss": 19,
+        "bossLoss": 9,
+        "timeout": 0,
+        "maxCandies": 39,
+        "bossT": 73.18333333332917,
+        "bossN": 2,
+        "bossDmg": 2139,
+        "bossReached": 11,
+        "diagnostics": {
+          "waveSeconds": 1967.0999999999267,
+          "exposedSeconds": 80.41666666666701,
+          "entryCount": 11,
+          "entryBefore": 3.031599999999999,
+          "entryAfter": 8.5316,
+          "entryBelow75": 5,
+          "phases": {
+            "1": 241.03333333333185
+          }
+        },
+        "dmgBy": {
+          "candy": 8563.599999999999,
+          "throw": 2046,
+          "wall": 93,
+          "contact": 7.588000000000001
+        }
+      },
+      "after": {
+        "wins": 3,
+        "n": 30,
+        "tWin": 363.66666666664986,
+        "tAll": 2311.3999999999073,
+        "dmgAll": 10304.996,
+        "heals": 95,
+        "candies": 5312,
+        "spawned": 940,
+        "diedNoAttack": 36,
+        "kills": 795,
+        "fSum": 3159.78333333328,
+        "fN": 899,
+        "fRange": 915.0499999999832,
+        "waveLoss": 20,
+        "bossLoss": 7,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 112.74999999999359,
+        "bossN": 3,
+        "bossDmg": 2046,
+        "bossReached": 10,
+        "diagnostics": {
+          "waveSeconds": 1959.0166666665941,
+          "exposedSeconds": 85.1833333333339,
+          "entryCount": 10,
+          "entryBefore": 2.7152842105263155,
+          "entryAfter": 7.715284210526316,
+          "entryBelow75": 5,
+          "phases": {
+            "1": 264.5666666666639
+          }
+        },
+        "dmgBy": {
+          "candy": 8251.408,
+          "throw": 1953,
+          "wall": 93,
+          "contact": 7.588000000000001
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "health",
+      "level": 9,
+      "before": {
+        "wins": 2,
+        "n": 30,
+        "tWin": 284.03333333334365,
+        "tAll": 2018.0999999999478,
+        "dmgAll": 8785.616,
+        "heals": 69,
+        "candies": 4733,
+        "spawned": 980,
+        "diedNoAttack": 24,
+        "kills": 714,
+        "fSum": 3316.3499999999376,
+        "fN": 944,
+        "fRange": 963.2666666666489,
+        "waveLoss": 27,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 87.03333333335226,
+        "bossN": 2,
+        "bossDmg": 570,
+        "bossReached": 3,
+        "diagnostics": {
+          "waveSeconds": 1868.566666666599,
+          "exposedSeconds": 11.333333333333304,
+          "entryCount": 3,
+          "entryBefore": 0.6103157894736849,
+          "entryAfter": 2.110315789473685,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 88.48333333333139
+          }
+        },
+        "dmgBy": {
+          "candy": 8203.560000000001,
+          "contact": 12.056000000000001,
+          "throw": 540,
+          "wall": 30
+        }
+      },
+      "after": {
+        "wins": 5,
+        "n": 30,
+        "tWin": 708.5333333333579,
+        "tAll": 2686.449999999957,
+        "dmgAll": 11371.856,
+        "heals": 130,
+        "candies": 6037,
+        "spawned": 1043,
+        "diedNoAttack": 24,
+        "kills": 852,
+        "fSum": 3509.616666666593,
+        "fN": 1007,
+        "fRange": 1027.316666666645,
+        "waveLoss": 20,
+        "bossLoss": 5,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 216.71666666671268,
+        "bossN": 5,
+        "bossDmg": 2400,
+        "bossReached": 10,
+        "diagnostics": {
+          "waveSeconds": 2235.799999999912,
+          "exposedSeconds": 53.499999999999865,
+          "entryCount": 10,
+          "entryBefore": 4.373431578947368,
+          "entryAfter": 8.93621052631579,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 355.73333333332596
+          }
+        },
+        "dmgBy": {
+          "candy": 8965.279999999999,
+          "throw": 2100,
+          "dash": 90,
+          "shock": 210,
+          "contact": 6.5760000000000005
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "health",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1812.0999999999358,
+        "dmgAll": 8423.570000000002,
+        "heals": 65,
+        "candies": 4873,
+        "spawned": 1028,
+        "diedNoAttack": 31,
+        "kills": 688,
+        "fSum": 3529.1999999999352,
+        "fN": 972,
+        "fRange": 1021.833333333315,
+        "waveLoss": 30,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 11,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 0,
+        "bossReached": 0,
+        "diagnostics": {
+          "waveSeconds": 1768.099999999938,
+          "exposedSeconds": 0,
+          "entryCount": 0,
+          "entryBefore": 0,
+          "entryAfter": 0,
+          "entryBelow75": 0,
+          "phases": {}
+        },
+        "dmgBy": {
+          "candy": 8400.856,
+          "contact": 22.714000000000002
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1958.7666666665937,
+        "dmgAll": 8746.460000000003,
+        "heals": 71,
+        "candies": 4803,
+        "spawned": 1057,
+        "diedNoAttack": 31,
+        "kills": 730,
+        "fSum": 3579.649999999932,
+        "fN": 1007,
+        "fRange": 1062.5499999999802,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 38,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 165,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1900.3999999999305,
+          "exposedSeconds": 0,
+          "entryCount": 1,
+          "entryBefore": 0.3548421052631577,
+          "entryAfter": 0.8548421052631576,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 11.050000000000129
+          }
+        },
+        "dmgBy": {
+          "candy": 8549.328000000001,
+          "contact": 32.132000000000005,
+          "throw": 132,
+          "ring": 33
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "power",
+      "level": 8,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1532.483333333285,
+        "dmgAll": 5932.178,
+        "heals": 69,
+        "candies": 3562,
+        "spawned": 883,
+        "diedNoAttack": 26,
+        "kills": 613,
+        "fSum": 2960.48333333329,
+        "fN": 833,
+        "fRange": 855.9833333333204,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 25,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 155,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1467.9333333332884,
+          "exposedSeconds": 5.433333333333319,
+          "entryCount": 1,
+          "entryBefore": 0.24070769230769207,
+          "entryAfter": 0.7407076923076921,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 17.233333333333636
+          }
+        },
+        "dmgBy": {
+          "candy": 5739.780000000001,
+          "contact": 37.398,
+          "throw": 155
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1710.9833333332747,
+        "dmgAll": 6410.08,
+        "heals": 79,
+        "candies": 3768,
+        "spawned": 887,
+        "diedNoAttack": 26,
+        "kills": 659,
+        "fSum": 2975.766666666622,
+        "fN": 841,
+        "fRange": 882.6666666666531,
+        "waveLoss": 26,
+        "bossLoss": 4,
+        "timeout": 0,
+        "maxCandies": 39,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 589,
+        "bossReached": 4,
+        "diagnostics": {
+          "waveSeconds": 1572.1166666666159,
+          "exposedSeconds": 24.983333333333263,
+          "entryCount": 4,
+          "entryBefore": 1.3123076923076917,
+          "entryAfter": 3.288215384615384,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 81.59999999999977
+          }
+        },
+        "dmgBy": {
+          "candy": 5813.492,
+          "throw": 527,
+          "wall": 62,
+          "contact": 7.588000000000001
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "power",
+      "level": 9,
+      "before": {
+        "wins": 1,
+        "n": 30,
+        "tWin": 141.06666666667107,
+        "tAll": 1948.2833333332774,
+        "dmgAll": 7385.768000000001,
+        "heals": 70,
+        "candies": 4598,
+        "spawned": 992,
+        "diedNoAttack": 23,
+        "kills": 703,
+        "fSum": 3347.6166666666068,
+        "fN": 954,
+        "fRange": 997.2333333333152,
+        "waveLoss": 28,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 49,
+        "bossT": 42.41666666667538,
+        "bossN": 1,
+        "bossDmg": 390,
+        "bossReached": 2,
+        "diagnostics": {
+          "waveSeconds": 1819.416666666602,
+          "exposedSeconds": 10.333333333333307,
+          "entryCount": 2,
+          "entryBefore": 0.6449499999999999,
+          "entryAfter": 1.63545,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 74.68333333333166
+          }
+        },
+        "dmgBy": {
+          "candy": 6944.255999999999,
+          "contact": 51.512,
+          "throw": 360,
+          "wall": 30
+        }
+      },
+      "after": {
+        "wins": 1,
+        "n": 30,
+        "tWin": 139.8666666666701,
+        "tAll": 1867.4499999999425,
+        "dmgAll": 7180.2919999999995,
+        "heals": 67,
+        "candies": 4031,
+        "spawned": 980,
+        "diedNoAttack": 23,
+        "kills": 683,
+        "fSum": 3299.766666666609,
+        "fN": 935,
+        "fRange": 981.8666666666493,
+        "waveLoss": 29,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 41.23333333334109,
+        "bossN": 1,
+        "bossDmg": 150,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1778.9666666666042,
+          "exposedSeconds": 5.816666666666651,
+          "entryCount": 1,
+          "entryBefore": 0.4258499999999996,
+          "entryAfter": 0.9258499999999996,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 37.616666666665814
+          }
+        },
+        "dmgBy": {
+          "candy": 6940.968000000001,
+          "contact": 89.32400000000001,
+          "throw": 120,
+          "wall": 30
+        }
+      }
+    },
+    {
+      "bot": "poor",
+      "strategy": "power",
+      "level": 10,
+      "before": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1821.8666666666052,
+        "dmgAll": 8480.854000000003,
+        "heals": 66,
+        "candies": 4888,
+        "spawned": 1029,
+        "diedNoAttack": 21,
+        "kills": 690,
+        "fSum": 3557.016666666607,
+        "fN": 982,
+        "fRange": 1051.6166666666495,
+        "waveLoss": 29,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 39,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 198.00000000000006,
+        "bossReached": 1,
+        "diagnostics": {
+          "waveSeconds": 1752.3833333332723,
+          "exposedSeconds": 0,
+          "entryCount": 1,
+          "entryBefore": 0.28141052631578944,
+          "entryAfter": 0.7814105263157894,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 18.550000000000228,
+            "2": 3.6166666666666587
+          }
+        },
+        "dmgBy": {
+          "candy": 8274.544000000002,
+          "contact": 8.31,
+          "throw": 165,
+          "ring": 33
+        }
+      },
+      "after": {
+        "wins": 0,
+        "n": 30,
+        "tWin": 0,
+        "tAll": 1954.4999999999318,
+        "dmgAll": 8716.692000000001,
+        "heals": 69,
+        "candies": 4852,
+        "spawned": 1044,
+        "diedNoAttack": 21,
+        "kills": 721,
+        "fSum": 3549.033333333271,
+        "fN": 1000,
+        "fRange": 1042.6499999999833,
+        "waveLoss": 28,
+        "bossLoss": 2,
+        "timeout": 0,
+        "maxCandies": 39,
+        "bossT": 0,
+        "bossN": 0,
+        "bossDmg": 297,
+        "bossReached": 2,
+        "diagnostics": {
+          "waveSeconds": 1868.183333333266,
+          "exposedSeconds": 0,
+          "entryCount": 2,
+          "entryBefore": 0.29456842105263115,
+          "entryAfter": 1.2945684210526311,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 31.550000000000395,
+            "2": 4.133333333333324
+          }
+        },
+        "dmgBy": {
+          "candy": 8419.692000000001,
+          "throw": 198,
+          "ring": 99
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "balanced",
+      "level": 8,
+      "before": {
+        "wins": 13,
+        "n": 30,
+        "tWin": 1765.0000000000025,
+        "tAll": 3510.983333333259,
+        "dmgAll": 10441.212,
+        "heals": 122,
+        "candies": 9039,
+        "spawned": 960,
+        "diedNoAttack": 24,
+        "kills": 922,
+        "fSum": 3192.1166666666004,
+        "fN": 936,
+        "fRange": 972.6833333333129,
+        "waveLoss": 7,
+        "bossLoss": 10,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 559.9833333333875,
+        "bossN": 13,
+        "bossDmg": 3999,
+        "bossReached": 23,
+        "diagnostics": {
+          "waveSeconds": 2564.949999999893,
+          "exposedSeconds": 266.6500000000039,
+          "entryCount": 23,
+          "entryBefore": 8.872502857142855,
+          "entryAfter": 19.626057142857142,
+          "entryBelow75": 8,
+          "phases": {
+            "1": 779.5999999999851
+          }
+        },
+        "dmgBy": {
+          "candy": 6442.212,
+          "throw": 3999
+        }
+      },
+      "after": {
+        "wins": 18,
+        "n": 30,
+        "tWin": 2443.016666666669,
+        "tAll": 3723.749999999948,
+        "dmgAll": 10066.771999999999,
+        "heals": 125,
+        "candies": 9135,
+        "spawned": 960,
+        "diedNoAttack": 24,
+        "kills": 941,
+        "fSum": 3132.399999999937,
+        "fN": 936,
+        "fRange": 944.7166666666483,
+        "waveLoss": 5,
+        "bossLoss": 7,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 772.4333333334076,
+        "bossN": 18,
+        "bossDmg": 4340,
+        "bossReached": 25,
+        "diagnostics": {
+          "waveSeconds": 2598.199999999891,
+          "exposedSeconds": 308.9833333333382,
+          "entryCount": 25,
+          "entryBefore": 11.953874285714285,
+          "entryAfter": 22.41248,
+          "entryBelow75": 4,
+          "phases": {
+            "1": 934.7333333333122
+          }
+        },
+        "dmgBy": {
+          "candy": 5720.268,
+          "throw": 4340,
+          "contact": 6.5040000000000004
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "balanced",
+      "level": 9,
+      "before": {
+        "wins": 12,
+        "n": 30,
+        "tWin": 1747.4500000000962,
+        "tAll": 3722.500000000038,
+        "dmgAll": 11213.964000000002,
+        "heals": 138,
+        "candies": 9152,
+        "spawned": 1077,
+        "diedNoAttack": 25,
+        "kills": 1026,
+        "fSum": 3490.9666666665917,
+        "fN": 1046,
+        "fRange": 1091.1333333333096,
+        "waveLoss": 6,
+        "bossLoss": 12,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 568.7666666668144,
+        "bossN": 12,
+        "bossDmg": 4176,
+        "bossReached": 24,
+        "diagnostics": {
+          "waveSeconds": 2680.7833333332196,
+          "exposedSeconds": 117.4499999999997,
+          "entryCount": 24,
+          "entryBefore": 8.8408,
+          "entryAfter": 19.894994285714283,
+          "entryBelow75": 8,
+          "phases": {
+            "1": 875.5166666666476
+          }
+        },
+        "dmgBy": {
+          "candy": 7007.8240000000005,
+          "contact": 30.14,
+          "throw": 4020,
+          "avalanche": 126,
+          "wall": 30
+        }
+      },
+      "after": {
+        "wins": 22,
+        "n": 30,
+        "tWin": 3198.883333333506,
+        "tAll": 4061.216666666815,
+        "dmgAll": 10765.184000000001,
+        "heals": 148,
+        "candies": 9428,
+        "spawned": 1073,
+        "diedNoAttack": 25,
+        "kills": 1052,
+        "fSum": 3485.0999999999267,
+        "fN": 1046,
+        "fRange": 1091.7499999999764,
+        "waveLoss": 3,
+        "bossLoss": 5,
+        "timeout": 0,
+        "maxCandies": 52,
+        "bossT": 1031.283333333601,
+        "bossN": 22,
+        "bossDmg": 4404,
+        "bossReached": 27,
+        "diagnostics": {
+          "waveSeconds": 2744.8833333332163,
+          "exposedSeconds": 165.34999999999968,
+          "entryCount": 27,
+          "entryBefore": 11.991771428571429,
+          "entryAfter": 24.03856,
+          "entryBelow75": 4,
+          "phases": {
+            "1": 1104.6833333333052
+          }
+        },
+        "dmgBy": {
+          "candy": 6337.072,
+          "throw": 4320,
+          "contact": 24.112000000000002,
+          "avalanche": 84
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "balanced",
+      "level": 10,
+      "before": {
+        "wins": 11,
+        "n": 30,
+        "tWin": 1915.1166666670042,
+        "tAll": 3846.7000000003495,
+        "dmgAll": 11214.186000000002,
+        "heals": 127,
+        "candies": 10804,
+        "spawned": 1180,
+        "diedNoAttack": 24,
+        "kills": 1062,
+        "fSum": 3879.5999999999103,
+        "fN": 1150,
+        "fRange": 1170.8666666666404,
+        "waveLoss": 13,
+        "bossLoss": 6,
+        "timeout": 0,
+        "maxCandies": 51,
+        "bossT": 712.6166666670583,
+        "bossN": 11,
+        "bossDmg": 3564,
+        "bossReached": 17,
+        "diagnostics": {
+          "waveSeconds": 2809.0333333332123,
+          "exposedSeconds": 93.86666666666642,
+          "entryCount": 17,
+          "entryBefore": 8.314852631578947,
+          "entryAfter": 15.755947368421053,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 315.0666666666705,
+            "2": 337.3333333333343,
+            "3": 245.83333333333485
+          }
+        },
+        "dmgBy": {
+          "candy": 7627.472000000002,
+          "throw": 3564,
+          "contact": 22.714000000000002
+        }
+      },
+      "after": {
+        "wins": 14,
+        "n": 30,
+        "tWin": 2443.7000000004346,
+        "tAll": 4536.100000000549,
+        "dmgAll": 12313.678,
+        "heals": 144,
+        "candies": 12019,
+        "spawned": 1199,
+        "diedNoAttack": 24,
+        "kills": 1156,
+        "fSum": 3928.9499999999052,
+        "fN": 1174,
+        "fRange": 1199.3166666666386,
+        "waveLoss": 5,
+        "bossLoss": 11,
+        "timeout": 0,
+        "maxCandies": 51,
+        "bossT": 911.5333333338369,
+        "bossN": 14,
+        "bossDmg": 5190.9,
+        "bossReached": 25,
+        "diagnostics": {
+          "waveSeconds": 3044.066666666533,
+          "exposedSeconds": 136.38333333333298,
+          "entryCount": 25,
+          "entryBefore": 11.428178947368417,
+          "entryAfter": 22.862715789473683,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 461.4333333333392,
+            "2": 518.8666666666677,
+            "3": 335.116666666669
+          }
+        },
+        "dmgBy": {
+          "candy": 7098.956000000001,
+          "throw": 5148,
+          "snowfall": 42.9,
+          "contact": 23.822
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "speed",
+      "level": 8,
+      "before": {
+        "wins": 13,
+        "n": 30,
+        "tWin": 2136.7500000002983,
+        "tAll": 4166.483333333677,
+        "dmgAll": 11821.838,
+        "heals": 130,
+        "candies": 11044,
+        "spawned": 959,
+        "diedNoAttack": 0,
+        "kills": 909,
+        "fSum": 3375.533333333251,
+        "fN": 958,
+        "fRange": 981.2166666666435,
+        "waveLoss": 8,
+        "bossLoss": 9,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 708.3000000003626,
+        "bossN": 13,
+        "bossDmg": 4836,
+        "bossReached": 22,
+        "diagnostics": {
+          "waveSeconds": 3014.416666666534,
+          "exposedSeconds": 341.15000000000504,
+          "entryCount": 22,
+          "entryBefore": 10.606831578947368,
+          "entryAfter": 19.65617894736842,
+          "entryBelow75": 4,
+          "phases": {
+            "1": 988.9499999999721
+          }
+        },
+        "dmgBy": {
+          "candy": 6960.364,
+          "contact": 25.474,
+          "throw": 4836
+        }
+      },
+      "after": {
+        "wins": 9,
+        "n": 30,
+        "tWin": 1473.066666666868,
+        "tAll": 4210.116666666978,
+        "dmgAll": 12369.964,
+        "heals": 125,
+        "candies": 10492,
+        "spawned": 950,
+        "diedNoAttack": 0,
+        "kills": 924,
+        "fSum": 3288.99999999992,
+        "fN": 950,
+        "fRange": 966.6166666666443,
+        "waveLoss": 5,
+        "bossLoss": 16,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 485.900000000246,
+        "bossN": 9,
+        "bossDmg": 5518,
+        "bossReached": 25,
+        "diagnostics": {
+          "waveSeconds": 3030.766666666533,
+          "exposedSeconds": 341.383333333339,
+          "entryCount": 25,
+          "entryBefore": 9.644526315789472,
+          "entryAfter": 21.414294736842102,
+          "entryBelow75": 5,
+          "phases": {
+            "1": 1020.4833333333073
+          }
+        },
+        "dmgBy": {
+          "candy": 6844.376,
+          "throw": 5518,
+          "contact": 7.588000000000001
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "speed",
+      "level": 9,
+      "before": {
+        "wins": 17,
+        "n": 30,
+        "tWin": 2860.0333333337758,
+        "tAll": 4354.083333333802,
+        "dmgAll": 11283.172,
+        "heals": 130,
+        "candies": 10687,
+        "spawned": 1078,
+        "diedNoAttack": 23,
+        "kills": 1019,
+        "fSum": 3500.5666666665857,
+        "fN": 1055,
+        "fRange": 1096.4166666666422,
+        "waveLoss": 9,
+        "bossLoss": 4,
+        "timeout": 0,
+        "maxCandies": 51,
+        "bossT": 876.9166666671999,
+        "bossN": 17,
+        "bossDmg": 3672,
+        "bossReached": 21,
+        "diagnostics": {
+          "waveSeconds": 3206.7499999998563,
+          "exposedSeconds": 148.26666666666645,
+          "entryCount": 21,
+          "entryBefore": 7.641284210526317,
+          "entryAfter": 17.554863157894737,
+          "entryBelow75": 6,
+          "phases": {
+            "1": 973.3333333333051
+          }
+        },
+        "dmgBy": {
+          "candy": 7584.3200000000015,
+          "contact": 26.852000000000004,
+          "throw": 3570,
+          "avalanche": 42,
+          "wall": 60
+        }
+      },
+      "after": {
+        "wins": 15,
+        "n": 30,
+        "tWin": 2528.216666667061,
+        "tAll": 4424.933333333814,
+        "dmgAll": 11684.528000000002,
+        "heals": 138,
+        "candies": 10243,
+        "spawned": 1078,
+        "diedNoAttack": 23,
+        "kills": 1028,
+        "fSum": 3531.2666666665837,
+        "fN": 1054,
+        "fRange": 1087.0833333333094,
+        "waveLoss": 7,
+        "bossLoss": 8,
+        "timeout": 0,
+        "maxCandies": 48,
+        "bossT": 779.1500000004742,
+        "bossN": 15,
+        "bossDmg": 4212,
+        "bossReached": 23,
+        "diagnostics": {
+          "waveSeconds": 3230.5333333331887,
+          "exposedSeconds": 149.86666666666636,
+          "entryCount": 23,
+          "entryBefore": 9.369347368421053,
+          "entryAfter": 19.20661052631579,
+          "entryBelow75": 8,
+          "phases": {
+            "1": 1020.8666666666383
+          }
+        },
+        "dmgBy": {
+          "candy": 7451.7040000000015,
+          "throw": 4170,
+          "contact": 20.824,
+          "avalanche": 42
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "speed",
+      "level": 10,
+      "before": {
+        "wins": 11,
+        "n": 30,
+        "tWin": 1916.5000000003386,
+        "tAll": 4213.650000000397,
+        "dmgAll": 12239.272000000003,
+        "heals": 137,
+        "candies": 11959,
+        "spawned": 1189,
+        "diedNoAttack": 20,
+        "kills": 1132,
+        "fSum": 3945.5499999999042,
+        "fN": 1168,
+        "fRange": 1187.8166666666377,
+        "waveLoss": 8,
+        "bossLoss": 11,
+        "timeout": 0,
+        "maxCandies": 50,
+        "bossT": 712.150000000393,
+        "bossN": 11,
+        "bossDmg": 4224,
+        "bossReached": 22,
+        "diagnostics": {
+          "waveSeconds": 2998.7999999998683,
+          "exposedSeconds": 107.23333333333306,
+          "entryCount": 22,
+          "entryBefore": 7.884536842105262,
+          "entryAfter": 18.660368421052627,
+          "entryBelow75": 5,
+          "phases": {
+            "1": 403.10000000000497,
+            "2": 415.3333333333344,
+            "3": 240.40000000000174
+          }
+        },
+        "dmgBy": {
+          "candy": 7989.788000000002,
+          "throw": 4191,
+          "contact": 25.484,
+          "ring": 33
+        }
+      },
+      "after": {
+        "wins": 10,
+        "n": 30,
+        "tWin": 1748.750000000313,
+        "tAll": 4071.8666666670715,
+        "dmgAll": 11862.478000000001,
+        "heals": 135,
+        "candies": 10750,
+        "spawned": 1191,
+        "diedNoAttack": 20,
+        "kills": 1098,
+        "fSum": 3940.7499999999063,
+        "fN": 1170,
+        "fRange": 1208.0999999999713,
+        "waveLoss": 10,
+        "bossLoss": 10,
+        "timeout": 0,
+        "maxCandies": 49,
+        "bossT": 655.0333333336957,
+        "bossN": 10,
+        "bossDmg": 4158,
+        "bossReached": 20,
+        "diagnostics": {
+          "waveSeconds": 2899.0666666665406,
+          "exposedSeconds": 104.14999999999974,
+          "entryCount": 20,
+          "entryBefore": 8.737484210526313,
+          "entryAfter": 17.479484210526316,
+          "entryBelow75": 6,
+          "phases": {
+            "1": 371.3333333333376,
+            "2": 390.5500000000009,
+            "3": 265.0833333333354
+          }
+        },
+        "dmgBy": {
+          "candy": 7695.060000000003,
+          "throw": 4125,
+          "contact": 9.418000000000001,
+          "wall": 33
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "health",
+      "level": 8,
+      "before": {
+        "wins": 25,
+        "n": 30,
+        "tWin": 2988.783333333196,
+        "tAll": 3524.6833333331715,
+        "dmgAll": 11112.536,
+        "heals": 135,
+        "candies": 9115,
+        "spawned": 960,
+        "diedNoAttack": 28,
+        "kills": 960,
+        "fSum": 3278.7166666666067,
+        "fN": 932,
+        "fRange": 947.6999999999822,
+        "waveLoss": 0,
+        "bossLoss": 5,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 919.6499999999478,
+        "bossN": 25,
+        "bossDmg": 5363,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2342.633333333239,
+          "exposedSeconds": 318.5333333333368,
+          "entryCount": 30,
+          "entryBefore": 14.422336842105263,
+          "entryAfter": 27.327621052631578,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 949.7999999999847
+          }
+        },
+        "dmgBy": {
+          "candy": 5749.536,
+          "throw": 5332,
+          "wall": 31
+        }
+      },
+      "after": {
+        "wins": 29,
+        "n": 30,
+        "tWin": 3468.4833333331735,
+        "tAll": 3581.866666666502,
+        "dmgAll": 10783.012,
+        "heals": 135,
+        "candies": 8816,
+        "spawned": 960,
+        "diedNoAttack": 28,
+        "kills": 960,
+        "fSum": 3260.8999999999405,
+        "fN": 932,
+        "fRange": 937.6833333333163,
+        "waveLoss": 0,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 1065.3666666666063,
+        "bossN": 29,
+        "bossDmg": 5208,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2344.233333333239,
+          "exposedSeconds": 329.93333333333715,
+          "entryCount": 30,
+          "entryBefore": 14.82741052631579,
+          "entryAfter": 27.561705263157897,
+          "entryBelow75": 4,
+          "phases": {
+            "1": 991.1833333333157
+          }
+        },
+        "dmgBy": {
+          "candy": 5567.424,
+          "throw": 5177,
+          "contact": 7.588000000000001,
+          "wall": 31
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "health",
+      "level": 9,
+      "before": {
+        "wins": 18,
+        "n": 30,
+        "tWin": 2552.6666666667566,
+        "tAll": 3714.6833333333816,
+        "dmgAll": 10988.464,
+        "heals": 132,
+        "candies": 9001,
+        "spawned": 1077,
+        "diedNoAttack": 31,
+        "kills": 1031,
+        "fSum": 3568.5333333332565,
+        "fN": 1045,
+        "fRange": 1081.2666666666423,
+        "waveLoss": 8,
+        "bossLoss": 4,
+        "timeout": 0,
+        "maxCandies": 51,
+        "bossT": 782.7000000001673,
+        "bossN": 18,
+        "bossDmg": 3882,
+        "bossReached": 22,
+        "diagnostics": {
+          "waveSeconds": 2701.6666666665524,
+          "exposedSeconds": 123.04999999999968,
+          "entryCount": 22,
+          "entryBefore": 10.243747368421051,
+          "entryAfter": 20.005894736842105,
+          "entryBelow75": 3,
+          "phases": {
+            "1": 832.149999999981
+          }
+        },
+        "dmgBy": {
+          "candy": 7098.792000000001,
+          "throw": 3840,
+          "avalanche": 42,
+          "contact": 7.672000000000001
+        }
+      },
+      "after": {
+        "wins": 26,
+        "n": 30,
+        "tWin": 3677.9000000001224,
+        "tAll": 4100.7333333334445,
+        "dmgAll": 11166.256,
+        "heals": 146,
+        "candies": 9488,
+        "spawned": 1080,
+        "diedNoAttack": 31,
+        "kills": 1064,
+        "fSum": 3545.3333333332585,
+        "fN": 1049,
+        "fRange": 1072.066666666643,
+        "waveLoss": 2,
+        "bossLoss": 2,
+        "timeout": 0,
+        "maxCandies": 50,
+        "bossT": 1123.9333333335674,
+        "bossN": 26,
+        "bossDmg": 4770,
+        "bossReached": 28,
+        "diagnostics": {
+          "waveSeconds": 2774.4833333332144,
+          "exposedSeconds": 164.84999999999957,
+          "entryCount": 28,
+          "entryBefore": 13.727326315789472,
+          "entryAfter": 26.454063157894737,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 1097.083333333307
+          }
+        },
+        "dmgBy": {
+          "candy": 6396.256000000001,
+          "throw": 4770
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "health",
+      "level": 10,
+      "before": {
+        "wins": 4,
+        "n": 30,
+        "tWin": 692.5333333334529,
+        "tAll": 3570.366666666806,
+        "dmgAll": 11031.254,
+        "heals": 106,
+        "candies": 9972,
+        "spawned": 1191,
+        "diedNoAttack": 20,
+        "kills": 1076,
+        "fSum": 3978.5999999999085,
+        "fN": 1167,
+        "fRange": 1202.1499999999724,
+        "waveLoss": 15,
+        "bossLoss": 11,
+        "timeout": 0,
+        "maxCandies": 50,
+        "bossT": 254.76666666680606,
+        "bossN": 4,
+        "bossDmg": 2970,
+        "bossReached": 15,
+        "diagnostics": {
+          "waveSeconds": 2850.53333333321,
+          "exposedSeconds": 54.18333333333321,
+          "entryCount": 15,
+          "entryBefore": 4.809884210526315,
+          "entryAfter": 12.213799999999997,
+          "entryBelow75": 5,
+          "phases": {
+            "1": 270.71666666667016,
+            "2": 238.15000000000148,
+            "3": 103.01666666666762
+          }
+        },
+        "dmgBy": {
+          "candy": 8051.836000000002,
+          "contact": 9.418000000000001,
+          "ring": 33,
+          "throw": 2904,
+          "shock": 33
+        }
+      },
+      "after": {
+        "wins": 16,
+        "n": 30,
+        "tWin": 2791.4000000004958,
+        "tAll": 4439.116666667194,
+        "dmgAll": 12658.004,
+        "heals": 160,
+        "candies": 11759,
+        "spawned": 1196,
+        "diedNoAttack": 20,
+        "kills": 1146,
+        "fSum": 3962.949999999913,
+        "fN": 1176,
+        "fRange": 1217.9999999999723,
+        "waveLoss": 7,
+        "bossLoss": 7,
+        "timeout": 0,
+        "maxCandies": 52,
+        "bossT": 1038.5500000005745,
+        "bossN": 16,
+        "bossDmg": 4389,
+        "bossReached": 23,
+        "diagnostics": {
+          "waveSeconds": 3026.299999999867,
+          "exposedSeconds": 129.783333333333,
+          "entryCount": 23,
+          "entryBefore": 8.744042105263155,
+          "entryAfter": 19.446273684210524,
+          "entryBelow75": 6,
+          "phases": {
+            "1": 424.53333333333865,
+            "2": 456.11666666666736,
+            "3": 355.08333333333576
+          }
+        },
+        "dmgBy": {
+          "candy": 8253.492000000002,
+          "throw": 4389,
+          "contact": 15.512
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "power",
+      "level": 8,
+      "before": {
+        "wins": 8,
+        "n": 30,
+        "tWin": 955.4166666666226,
+        "tAll": 2599.549999999891,
+        "dmgAll": 7311.647999999999,
+        "heals": 104,
+        "candies": 6451,
+        "spawned": 955,
+        "diedNoAttack": 27,
+        "kills": 845,
+        "fSum": 3109.6666666666133,
+        "fN": 924,
+        "fRange": 951.433333333317,
+        "waveLoss": 15,
+        "bossLoss": 7,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 294.2999999999833,
+        "bossN": 8,
+        "bossDmg": 1922,
+        "bossReached": 15,
+        "diagnostics": {
+          "waveSeconds": 2078.383333333254,
+          "exposedSeconds": 131.8000000000012,
+          "entryCount": 15,
+          "entryBefore": 5.154461538461538,
+          "entryAfter": 12.472061538461537,
+          "entryBelow75": 5,
+          "phases": {
+            "1": 399.01666666666097
+          }
+        },
+        "dmgBy": {
+          "candy": 5383.144,
+          "throw": 1922,
+          "contact": 6.5040000000000004
+        }
+      },
+      "after": {
+        "wins": 12,
+        "n": 30,
+        "tWin": 1427.3666666666013,
+        "tAll": 2909.649999999873,
+        "dmgAll": 7126.684000000001,
+        "heals": 116,
+        "candies": 6950,
+        "spawned": 960,
+        "diedNoAttack": 27,
+        "kills": 888,
+        "fSum": 3177.133333333277,
+        "fN": 932,
+        "fRange": 972.8333333333153,
+        "waveLoss": 10,
+        "bossLoss": 8,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 435.7333333333086,
+        "bossN": 12,
+        "bossDmg": 2356,
+        "bossReached": 20,
+        "diagnostics": {
+          "waveSeconds": 2181.783333333248,
+          "exposedSeconds": 191.20000000000164,
+          "entryCount": 20,
+          "entryBefore": 9.661876923076921,
+          "entryAfter": 18.25827692307692,
+          "entryBelow75": 3,
+          "phases": {
+            "1": 574.9333333333257
+          }
+        },
+        "dmgBy": {
+          "candy": 4763.096,
+          "throw": 2356,
+          "contact": 7.588000000000001
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "power",
+      "level": 9,
+      "before": {
+        "wins": 18,
+        "n": 30,
+        "tWin": 2551.900000000089,
+        "tAll": 3772.100000000036,
+        "dmgAll": 9334.172,
+        "heals": 132,
+        "candies": 9223,
+        "spawned": 1077,
+        "diedNoAttack": 25,
+        "kills": 1040,
+        "fSum": 3554.2499999999272,
+        "fN": 1051,
+        "fRange": 1084.0333333333106,
+        "waveLoss": 5,
+        "bossLoss": 7,
+        "timeout": 0,
+        "maxCandies": 42,
+        "bossT": 781.6666666668334,
+        "bossN": 18,
+        "bossDmg": 3504,
+        "bossReached": 25,
+        "diagnostics": {
+          "waveSeconds": 2716.7333333332176,
+          "exposedSeconds": 119.21666666666636,
+          "entryCount": 25,
+          "entryBefore": 11.1754,
+          "entryAfter": 22.0035,
+          "entryBelow75": 4,
+          "phases": {
+            "1": 864.5499999999824
+          }
+        },
+        "dmgBy": {
+          "candy": 5815.376,
+          "throw": 3360,
+          "contact": 14.796000000000001,
+          "avalanche": 84,
+          "shock": 30,
+          "wall": 30
+        }
+      },
+      "after": {
+        "wins": 14,
+        "n": 30,
+        "tWin": 1980.7000000000658,
+        "tAll": 3543.9833333333513,
+        "dmgAll": 8986.900000000001,
+        "heals": 121,
+        "candies": 8268,
+        "spawned": 1068,
+        "diedNoAttack": 25,
+        "kills": 1005,
+        "fSum": 3522.316666666594,
+        "fN": 1043,
+        "fRange": 1076.0999999999772,
+        "waveLoss": 9,
+        "bossLoss": 7,
+        "timeout": 0,
+        "maxCandies": 52,
+        "bossT": 605.3333333334597,
+        "bossN": 14,
+        "bossDmg": 3000,
+        "bossReached": 21,
+        "diagnostics": {
+          "waveSeconds": 2627.916666666556,
+          "exposedSeconds": 106.18333333333307,
+          "entryCount": 21,
+          "entryBefore": 9.07565,
+          "entryAfter": 18.088449999999998,
+          "entryBelow75": 5,
+          "phases": {
+            "1": 752.7166666666501
+          }
+        },
+        "dmgBy": {
+          "candy": 5972.104000000001,
+          "throw": 2760,
+          "avalanche": 210,
+          "contact": 14.796000000000001,
+          "shock": 30
+        }
+      }
+    },
+    {
+      "bot": "casual",
+      "strategy": "power",
+      "level": 10,
+      "before": {
+        "wins": 12,
+        "n": 30,
+        "tWin": 2087.4166666670335,
+        "tAll": 4230.666666667112,
+        "dmgAll": 11927.998000000003,
+        "heals": 139,
+        "candies": 12042,
+        "spawned": 1196,
+        "diedNoAttack": 19,
+        "kills": 1124,
+        "fSum": 3893.316666666573,
+        "fN": 1173,
+        "fRange": 1210.8499999999729,
+        "waveLoss": 9,
+        "bossLoss": 9,
+        "timeout": 0,
+        "maxCandies": 51,
+        "bossT": 776.7166666670926,
+        "bossN": 12,
+        "bossDmg": 4290,
+        "bossReached": 21,
+        "diagnostics": {
+          "waveSeconds": 2969.0166666665364,
+          "exposedSeconds": 123.333333333333,
+          "entryCount": 21,
+          "entryBefore": 10.187589473684207,
+          "entryAfter": 18.86273684210526,
+          "entryBelow75": 3,
+          "phases": {
+            "1": 386.7500000000049,
+            "2": 423.11666666666736,
+            "3": 295.5333333333355
+          }
+        },
+        "dmgBy": {
+          "candy": 7615.2840000000015,
+          "throw": 4257,
+          "contact": 22.714000000000002,
+          "spiral": 33
+        }
+      },
+      "after": {
+        "wins": 8,
+        "n": 30,
+        "tWin": 1396.983333333582,
+        "tAll": 4086.8333333336886,
+        "dmgAll": 12031.282000000003,
+        "heals": 137,
+        "candies": 10766,
+        "spawned": 1194,
+        "diedNoAttack": 19,
+        "kills": 1112,
+        "fSum": 3884.133333333238,
+        "fN": 1172,
+        "fRange": 1203.8333333333044,
+        "waveLoss": 9,
+        "bossLoss": 13,
+        "timeout": 0,
+        "maxCandies": 52,
+        "bossT": 522.1666666669549,
+        "bossN": 8,
+        "bossDmg": 4257,
+        "bossReached": 21,
+        "diagnostics": {
+          "waveSeconds": 2939.466666666539,
+          "exposedSeconds": 96.3833333333331,
+          "entryCount": 21,
+          "entryBefore": 8.72516842105263,
+          "entryAfter": 17.89777894736842,
+          "entryBelow75": 5,
+          "phases": {
+            "1": 391.75000000000466,
+            "2": 409.01666666666824,
+            "3": 204.55000000000138
+          }
+        },
+        "dmgBy": {
+          "candy": 7765.972000000002,
+          "throw": 4191,
+          "contact": 8.31,
+          "shock": 33,
+          "spiral": 33
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "balanced",
+      "level": 8,
+      "before": {
+        "wins": 30,
+        "n": 30,
+        "tWin": 4065.7166666666662,
+        "tAll": 4065.7166666666662,
+        "dmgAll": 6093.438,
+        "heals": 88,
+        "candies": 10697,
+        "spawned": 960,
+        "diedNoAttack": 19,
+        "kills": 960,
+        "fSum": 2992.883333333284,
+        "fN": 941,
+        "fRange": 938.2666666666498,
+        "waveLoss": 0,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 40,
+        "bossT": 1291.283333333452,
+        "bossN": 30,
+        "bossDmg": 3741.7,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2632.9333333332224,
+          "exposedSeconds": 397.28333333334047,
+          "entryCount": 30,
+          "entryBefore": 22.235268571428577,
+          "entryAfter": 29.77595428571429,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 1182.7833333333047
+          }
+        },
+        "dmgBy": {
+          "contact": 558.8220000000001,
+          "candy": 1814.616,
+          "throw": 3720
+        }
+      },
+      "after": {
+        "wins": 29,
+        "n": 30,
+        "tWin": 3937.583333333339,
+        "tAll": 4062.933333333333,
+        "dmgAll": 6604.8279999999995,
+        "heals": 96,
+        "candies": 10114,
+        "spawned": 960,
+        "diedNoAttack": 19,
+        "kills": 960,
+        "fSum": 3046.1333333332846,
+        "fN": 941,
+        "fRange": 941.3666666666502,
+        "waveLoss": 0,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 1257.6000000001204,
+        "bossN": 29,
+        "bossDmg": 4133.85,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2630.966666666556,
+          "exposedSeconds": 389.2166666666734,
+          "entryCount": 30,
+          "entryBefore": 22.192377142857147,
+          "entryAfter": 29.87150857142857,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 1185.516666666638
+          }
+        },
+        "dmgBy": {
+          "contact": 531.7120000000001,
+          "candy": 1950.116,
+          "throw": 4123
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "balanced",
+      "level": 9,
+      "before": {
+        "wins": 29,
+        "n": 30,
+        "tWin": 4193.150000000209,
+        "tAll": 4331.216666666877,
+        "dmgAll": 6694.740000000002,
+        "heals": 100,
+        "candies": 10653,
+        "spawned": 1080,
+        "diedNoAttack": 24,
+        "kills": 1080,
+        "fSum": 3296.866666666605,
+        "fN": 1056,
+        "fRange": 1044.8833333333118,
+        "waveLoss": 0,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 53,
+        "bossT": 1348.2000000003331,
+        "bossN": 29,
+        "bossDmg": 3678,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2801.166666666546,
+          "exposedSeconds": 194.5333333333329,
+          "entryCount": 30,
+          "entryBefore": 21.101325714285714,
+          "entryAfter": 29.533234285714286,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 1283.5999999999656
+          }
+        },
+        "dmgBy": {
+          "contact": 1181.252,
+          "candy": 2003.4880000000003,
+          "throw": 3420,
+          "jump": 90
+        }
+      },
+      "after": {
+        "wins": 30,
+        "n": 30,
+        "tWin": 4331.833333333545,
+        "tAll": 4331.833333333545,
+        "dmgAll": 6429.187999999999,
+        "heals": 115,
+        "candies": 10002,
+        "spawned": 1080,
+        "diedNoAttack": 24,
+        "kills": 1080,
+        "fSum": 3258.3499999999367,
+        "fN": 1056,
+        "fRange": 1043.666666666645,
+        "waveLoss": 0,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 52,
+        "bossT": 1392.483333333673,
+        "bossN": 30,
+        "bossDmg": 3247.5,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2797.8499999998794,
+          "exposedSeconds": 192.61666666666616,
+          "entryCount": 30,
+          "entryBefore": 20.995017142857144,
+          "entryAfter": 29.735359999999996,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 1283.983333333299
+          }
+        },
+        "dmgBy": {
+          "contact": 1147.188,
+          "candy": 2192,
+          "throw": 3060,
+          "wall": 30
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "balanced",
+      "level": 10,
+      "before": {
+        "wins": 26,
+        "n": 30,
+        "tWin": 4471.450000000754,
+        "tAll": 5070.366666667465,
+        "dmgAll": 9061.474,
+        "heals": 123,
+        "candies": 14144,
+        "spawned": 1200,
+        "diedNoAttack": 21,
+        "kills": 1200,
+        "fSum": 3680.0333333332574,
+        "fN": 1179,
+        "fRange": 1186.0333333333074,
+        "waveLoss": 0,
+        "bossLoss": 4,
+        "timeout": 0,
+        "maxCandies": 50,
+        "bossT": 1633.8333333342152,
+        "bossN": 26,
+        "bossDmg": 4917,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 3134.849999999861,
+          "exposedSeconds": 171.19999999999956,
+          "entryCount": 30,
+          "entryBefore": 20.698778947368417,
+          "entryAfter": 29.35363157894737,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 555.6666666666736,
+            "2": 645.5000000000018,
+            "3": 498.55000000000587
+          }
+        },
+        "dmgBy": {
+          "candy": 3155.5840000000007,
+          "contact": 1266.09,
+          "throw": 4521,
+          "snowfall": 85.8,
+          "wall": 33
+        }
+      },
+      "after": {
+        "wins": 26,
+        "n": 30,
+        "tWin": 4457.250000000743,
+        "tAll": 5036.233333334105,
+        "dmgAll": 9126.282,
+        "heals": 112,
+        "candies": 13212,
+        "spawned": 1200,
+        "diedNoAttack": 21,
+        "kills": 1200,
+        "fSum": 3775.083333333254,
+        "fN": 1179,
+        "fRange": 1182.7166666666412,
+        "waveLoss": 0,
+        "bossLoss": 4,
+        "timeout": 0,
+        "maxCandies": 50,
+        "bossT": 1619.0666666675372,
+        "bossN": 26,
+        "bossDmg": 5451.6,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 3134.0166666665273,
+          "exposedSeconds": 158.43333333333294,
+          "entryCount": 30,
+          "entryBefore": 20.00267368421052,
+          "entryAfter": 29.00557894736842,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 553.1333333333404,
+            "2": 617.5000000000022,
+            "3": 495.7833333333389
+          }
+        },
+        "dmgBy": {
+          "candy": 2808.78,
+          "throw": 5049,
+          "snowfall": 42.9,
+          "contact": 1143.1019999999999,
+          "ring": 33,
+          "jump": 49.5
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "speed",
+      "level": 8,
+      "before": {
+        "wins": 26,
+        "n": 30,
+        "tWin": 4232.966666667231,
+        "tAll": 4813.566666667261,
+        "dmgAll": 10068.573999999999,
+        "heals": 109,
+        "candies": 12927,
+        "spawned": 960,
+        "diedNoAttack": 0,
+        "kills": 960,
+        "fSum": 3074.4999999999372,
+        "fN": 960,
+        "fRange": 945.9833333333133,
+        "waveLoss": 0,
+        "bossLoss": 4,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 1387.166666667359,
+        "bossN": 26,
+        "bossDmg": 5707.1,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 3140.633333333193,
+          "exposedSeconds": 491.8500000000087,
+          "entryCount": 30,
+          "entryBefore": 16.240126315789478,
+          "entryAfter": 28.223715789473687,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 1437.1333333332905
+          }
+        },
+        "dmgBy": {
+          "candy": 2974.496,
+          "contact": 1560.578,
+          "throw": 5487,
+          "jump": 46.5
+        }
+      },
+      "after": {
+        "wins": 22,
+        "n": 30,
+        "tWin": 3572.75000000047,
+        "tAll": 4726.600000000527,
+        "dmgAll": 9269.822,
+        "heals": 107,
+        "candies": 12041,
+        "spawned": 960,
+        "diedNoAttack": 0,
+        "kills": 960,
+        "fSum": 3127.816666666601,
+        "fN": 960,
+        "fRange": 953.633333333312,
+        "waveLoss": 0,
+        "bossLoss": 8,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 1169.4666666672451,
+        "bossN": 22,
+        "bossDmg": 5372.3,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 3135.716666666527,
+          "exposedSeconds": 459.1833333333416,
+          "entryCount": 30,
+          "entryBefore": 18.863600000000005,
+          "entryAfter": 28.064452631578952,
+          "entryBelow75": 3,
+          "phases": {
+            "1": 1369.2833333332942
+          }
+        },
+        "dmgBy": {
+          "candy": 2612.44,
+          "contact": 1371.882,
+          "throw": 5239,
+          "jump": 46.5
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "speed",
+      "level": 9,
+      "before": {
+        "wins": 30,
+        "n": 30,
+        "tWin": 5022.950000000762,
+        "tAll": 5022.950000000762,
+        "dmgAll": 8333.380000000001,
+        "heals": 116,
+        "candies": 12309,
+        "spawned": 1080,
+        "diedNoAttack": 21,
+        "kills": 1080,
+        "fSum": 3327.999999999935,
+        "fN": 1059,
+        "fRange": 1049.3666666666452,
+        "waveLoss": 0,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 53,
+        "bossT": 1534.5000000009209,
+        "bossN": 30,
+        "bossDmg": 3916.5,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 3346.949999999849,
+          "exposedSeconds": 217.6666666666663,
+          "entryCount": 30,
+          "entryBefore": 17.50703157894737,
+          "entryAfter": 28.285073684210527,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 1425.9999999999577
+          }
+        },
+        "dmgBy": {
+          "candy": 3166.3440000000005,
+          "contact": 1387.036,
+          "throw": 3780
+        }
+      },
+      "after": {
+        "wins": 29,
+        "n": 30,
+        "tWin": 4839.583333334056,
+        "tAll": 4991.266666667403,
+        "dmgAll": 8419.564,
+        "heals": 113,
+        "candies": 11517,
+        "spawned": 1080,
+        "diedNoAttack": 21,
+        "kills": 1080,
+        "fSum": 3305.7999999999356,
+        "fN": 1059,
+        "fRange": 1046.583333333311,
+        "waveLoss": 0,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 42,
+        "bossT": 1465.4166666675444,
+        "bossN": 29,
+        "bossDmg": 4354.5,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 3349.0499999998483,
+          "exposedSeconds": 209.06666666666626,
+          "entryCount": 30,
+          "entryBefore": 18.199642105263155,
+          "entryAfter": 28.778589473684207,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 1395.766666666626
+          }
+        },
+        "dmgBy": {
+          "contact": 1120.356,
+          "candy": 3039.208,
+          "throw": 4260
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "speed",
+      "level": 10,
+      "before": {
+        "wins": 28,
+        "n": 30,
+        "tWin": 4809.250000000808,
+        "tAll": 5114.833333334168,
+        "dmgAll": 9460.762,
+        "heals": 121,
+        "candies": 14233,
+        "spawned": 1200,
+        "diedNoAttack": 30,
+        "kills": 1200,
+        "fSum": 3595.0333333332555,
+        "fN": 1170,
+        "fRange": 1177.166666666639,
+        "waveLoss": 0,
+        "bossLoss": 2,
+        "timeout": 0,
+        "maxCandies": 50,
+        "bossT": 1750.1000000009449,
+        "bossN": 28,
+        "bossDmg": 5317.95,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 3136.3999999998605,
+          "exposedSeconds": 176.24999999999955,
+          "entryCount": 30,
+          "entryBefore": 19.470578947368416,
+          "entryAfter": 29.732705263157897,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 556.4833333333402,
+            "2": 649.3500000000017,
+            "3": 529.7000000000066
+          }
+        },
+        "dmgBy": {
+          "contact": 1463.8339999999998,
+          "candy": 3037.0280000000002,
+          "throw": 4917,
+          "snowfall": 42.9
+        }
+      },
+      "after": {
+        "wins": 27,
+        "n": 30,
+        "tWin": 4646.233333334119,
+        "tAll": 5083.60000000081,
+        "dmgAll": 8817.286,
+        "heals": 124,
+        "candies": 13499,
+        "spawned": 1200,
+        "diedNoAttack": 30,
+        "kills": 1200,
+        "fSum": 3645.7333333332563,
+        "fN": 1170,
+        "fRange": 1157.6666666666406,
+        "waveLoss": 0,
+        "bossLoss": 3,
+        "timeout": 0,
+        "maxCandies": 49,
+        "bossT": 1700.7666666675846,
+        "bossN": 27,
+        "bossDmg": 5128.2,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 3131.166666666527,
+          "exposedSeconds": 172.5833333333329,
+          "entryCount": 30,
+          "entryBefore": 22.056042105263156,
+          "entryAfter": 29.938000000000002,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 556.4666666666735,
+            "2": 641.3166666666688,
+            "3": 515.3000000000054
+          }
+        },
+        "dmgBy": {
+          "contact": 1261.658,
+          "candy": 2704.6280000000006,
+          "throw": 4851
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "health",
+      "level": 8,
+      "before": {
+        "wins": 30,
+        "n": 30,
+        "tWin": 3569.2666666665023,
+        "tAll": 3569.2666666665023,
+        "dmgAll": 3489.3920000000003,
+        "heals": 56,
+        "candies": 9176,
+        "spawned": 960,
+        "diedNoAttack": 26,
+        "kills": 960,
+        "fSum": 3066.266666666618,
+        "fN": 934,
+        "fRange": 926.3499999999847,
+        "waveLoss": 0,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 1093.2833333332715,
+        "bossN": 30,
+        "bossDmg": 2852,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2334.4833333332394,
+          "exposedSeconds": 324.7666666666702,
+          "entryCount": 30,
+          "entryBefore": 27.6152,
+          "entryAfter": 30,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 984.7833333333159
+          }
+        },
+        "dmgBy": {
+          "throw": 2821,
+          "candy": 611.376,
+          "wall": 31,
+          "contact": 26.016
+        }
+      },
+      "after": {
+        "wins": 30,
+        "n": 30,
+        "tWin": 3577.149999999835,
+        "tAll": 3577.149999999835,
+        "dmgAll": 3413.854,
+        "heals": 57,
+        "candies": 8710,
+        "spawned": 960,
+        "diedNoAttack": 26,
+        "kills": 960,
+        "fSum": 3109.7333333332845,
+        "fN": 934,
+        "fRange": 931.1166666666509,
+        "waveLoss": 0,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 1099.8499999999374,
+        "bossN": 30,
+        "bossDmg": 2635,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2335.799999999906,
+          "exposedSeconds": 323.53333333333677,
+          "entryCount": 30,
+          "entryBefore": 27.664326315789474,
+          "entryAfter": 30,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 991.3499999999823
+          }
+        },
+        "dmgBy": {
+          "candy": 720.8600000000001,
+          "contact": 57.99400000000001,
+          "throw": 2635
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "health",
+      "level": 9,
+      "before": {
+        "wins": 30,
+        "n": 30,
+        "tWin": 4211.616666666783,
+        "tAll": 4211.616666666783,
+        "dmgAll": 4896.776,
+        "heals": 76,
+        "candies": 10370,
+        "spawned": 1080,
+        "diedNoAttack": 28,
+        "kills": 1080,
+        "fSum": 3414.5833333332703,
+        "fN": 1052,
+        "fRange": 1051.599999999979,
+        "waveLoss": 0,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 52,
+        "bossT": 1271.4333333335776,
+        "bossN": 30,
+        "bossDmg": 3027,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2798.683333333213,
+          "exposedSeconds": 179.3499999999995,
+          "entryCount": 30,
+          "entryBefore": 23.93187368421053,
+          "entryAfter": 29.913642105263158,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 1162.9333333333057
+          }
+        },
+        "dmgBy": {
+          "candy": 1684.5520000000001,
+          "contact": 185.22400000000005,
+          "throw": 2910,
+          "avalanche": 42,
+          "jump": 45,
+          "wall": 30
+        }
+      },
+      "after": {
+        "wins": 30,
+        "n": 30,
+        "tWin": 4216.216666666785,
+        "tAll": 4216.216666666785,
+        "dmgAll": 4426.808,
+        "heals": 70,
+        "candies": 9710,
+        "spawned": 1080,
+        "diedNoAttack": 28,
+        "kills": 1080,
+        "fSum": 3411.6833333332693,
+        "fN": 1052,
+        "fRange": 1044.4999999999793,
+        "waveLoss": 0,
+        "bossLoss": 0,
+        "timeout": 0,
+        "maxCandies": 50,
+        "bossT": 1277.2666666669143,
+        "bossN": 30,
+        "bossDmg": 2922,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2797.4499999998798,
+          "exposedSeconds": 171.18333333333288,
+          "entryCount": 30,
+          "entryBefore": 26.252589473684207,
+          "entryAfter": 30,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 1168.766666666639
+          }
+        },
+        "dmgBy": {
+          "candy": 1298.76,
+          "contact": 206.048,
+          "throw": 2790,
+          "jump": 90,
+          "avalanche": 42
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "health",
+      "level": 10,
+      "before": {
+        "wins": 28,
+        "n": 30,
+        "tWin": 4797.700000000797,
+        "tAll": 5085.866666667479,
+        "dmgAll": 9181.650000000001,
+        "heals": 128,
+        "candies": 14212,
+        "spawned": 1200,
+        "diedNoAttack": 24,
+        "kills": 1200,
+        "fSum": 3721.533333333256,
+        "fN": 1176,
+        "fRange": 1167.2166666666412,
+        "waveLoss": 0,
+        "bossLoss": 2,
+        "timeout": 0,
+        "maxCandies": 49,
+        "bossT": 1743.6833333342688,
+        "bossN": 28,
+        "bossDmg": 5151.299999999999,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 3131.133333333194,
+          "exposedSeconds": 167.18333333333288,
+          "entryCount": 30,
+          "entryBefore": 20.54554736842105,
+          "entryAfter": 29.440336842105268,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 555.050000000007,
+            "2": 624.5500000000017,
+            "3": 532.2333333333398
+          }
+        },
+        "dmgBy": {
+          "candy": 2906.284,
+          "contact": 1424.3660000000002,
+          "throw": 4851
+        }
+      },
+      "after": {
+        "wins": 29,
+        "n": 30,
+        "tWin": 4986.083333334173,
+        "tAll": 5146.20000000086,
+        "dmgAll": 8527.130000000001,
+        "heals": 119,
+        "candies": 13567,
+        "spawned": 1200,
+        "diedNoAttack": 24,
+        "kills": 1200,
+        "fSum": 3672.9666666665926,
+        "fN": 1176,
+        "fRange": 1151.366666666641,
+        "waveLoss": 0,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 51,
+        "bossT": 1820.233333334316,
+        "bossN": 29,
+        "bossDmg": 4956.6,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 3133.799999999861,
+          "exposedSeconds": 178.04999999999953,
+          "entryCount": 30,
+          "entryBefore": 22.158094736842102,
+          "entryAfter": 29.830326315789474,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 550.8166666666739,
+            "2": 650.4333333333349,
+            "3": 564.7000000000058
+          }
+        },
+        "dmgBy": {
+          "candy": 2432.0600000000004,
+          "contact": 1508.0700000000002,
+          "throw": 4587
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "power",
+      "level": 8,
+      "before": {
+        "wins": 22,
+        "n": 30,
+        "tWin": 2627.9333333332124,
+        "tAll": 3457.599999999842,
+        "dmgAll": 6518.008000000001,
+        "heals": 107,
+        "candies": 8903,
+        "spawned": 960,
+        "diedNoAttack": 28,
+        "kills": 960,
+        "fSum": 3001.433333333288,
+        "fN": 932,
+        "fRange": 937.4833333333177,
+        "waveLoss": 0,
+        "bossLoss": 8,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 810.599999999954,
+        "bossN": 22,
+        "bossDmg": 3605.3,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2335.8166666665725,
+          "exposedSeconds": 298.200000000003,
+          "entryCount": 30,
+          "entryBefore": 18.153476923076923,
+          "entryAfter": 28.629353846153847,
+          "entryBelow75": 2,
+          "phases": {
+            "1": 900.1833333333198
+          }
+        },
+        "dmgBy": {
+          "candy": 1868.8160000000003,
+          "contact": 1130.692,
+          "throw": 3472,
+          "jump": 46.5
+        }
+      },
+      "after": {
+        "wins": 25,
+        "n": 30,
+        "tWin": 2975.9833333331967,
+        "tAll": 3498.133333333173,
+        "dmgAll": 6346.554,
+        "heals": 100,
+        "candies": 8505,
+        "spawned": 960,
+        "diedNoAttack": 28,
+        "kills": 960,
+        "fSum": 3001.266666666624,
+        "fN": 932,
+        "fRange": 925.1166666666512,
+        "waveLoss": 0,
+        "bossLoss": 5,
+        "timeout": 0,
+        "maxCandies": 41,
+        "bossT": 911.6833333332813,
+        "bossN": 25,
+        "bossDmg": 3575.8499999999995,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2336.916666666573,
+          "exposedSeconds": 300.9666666666694,
+          "entryCount": 30,
+          "entryBefore": 17.65035384615385,
+          "entryAfter": 28.298199999999998,
+          "entryBelow75": 4,
+          "phases": {
+            "1": 928.9666666666524
+          }
+        },
+        "dmgBy": {
+          "candy": 2016.2400000000002,
+          "contact": 873.8140000000002,
+          "throw": 3410,
+          "jump": 46.5
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "power",
+      "level": 9,
+      "before": {
+        "wins": 27,
+        "n": 30,
+        "tWin": 3792.433333333439,
+        "tAll": 4164.133333333425,
+        "dmgAll": 7062.48,
+        "heals": 101,
+        "candies": 10086,
+        "spawned": 1080,
+        "diedNoAttack": 26,
+        "kills": 1080,
+        "fSum": 3262.633333333273,
+        "fN": 1054,
+        "fRange": 1042.5333333333112,
+        "waveLoss": 0,
+        "bossLoss": 3,
+        "timeout": 0,
+        "maxCandies": 50,
+        "bossT": 1148.6166666668878,
+        "bossN": 27,
+        "bossDmg": 3495,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2796.9499999998798,
+          "exposedSeconds": 164.41666666666623,
+          "entryCount": 30,
+          "entryBefore": 16.6417,
+          "entryAfter": 28.266825,
+          "entryBelow75": 3,
+          "phases": {
+            "1": 1127.8333333333078
+          }
+        },
+        "dmgBy": {
+          "candy": 2665.472,
+          "contact": 1007.008,
+          "throw": 3390
+        }
+      },
+      "after": {
+        "wins": 29,
+        "n": 30,
+        "tWin": 4082.233333333454,
+        "tAll": 4214.350000000119,
+        "dmgAll": 6579.08,
+        "heals": 108,
+        "candies": 9650,
+        "spawned": 1080,
+        "diedNoAttack": 26,
+        "kills": 1080,
+        "fSum": 3276.9833333332726,
+        "fN": 1054,
+        "fRange": 1037.1999999999784,
+        "waveLoss": 0,
+        "bossLoss": 1,
+        "timeout": 0,
+        "maxCandies": 42,
+        "bossT": 1242.2000000002447,
+        "bossN": 29,
+        "bossDmg": 3655.5,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 2796.6833333332133,
+          "exposedSeconds": 174.18333333333285,
+          "entryCount": 30,
+          "entryBefore": 20.7929,
+          "entryAfter": 29.197225,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 1171.2166666666385
+          }
+        },
+        "dmgBy": {
+          "candy": 1994.7200000000003,
+          "throw": 3540,
+          "contact": 1044.3600000000001
+        }
+      }
+    },
+    {
+      "bot": "expert",
+      "strategy": "power",
+      "level": 10,
+      "before": {
+        "wins": 26,
+        "n": 30,
+        "tWin": 4483.866666667431,
+        "tAll": 5076.2833333341405,
+        "dmgAll": 9351.748000000001,
+        "heals": 126,
+        "candies": 14055,
+        "spawned": 1200,
+        "diedNoAttack": 21,
+        "kills": 1200,
+        "fSum": 3738.7499999999245,
+        "fN": 1179,
+        "fRange": 1192.599999999975,
+        "waveLoss": 0,
+        "bossLoss": 4,
+        "timeout": 0,
+        "maxCandies": 52,
+        "bossT": 1642.733333334225,
+        "bossN": 26,
+        "bossDmg": 4996.200000000001,
+        "bossReached": 30,
+        "diagnostics": {
+          "waveSeconds": 3136.233333333194,
+          "exposedSeconds": 175.04999999999956,
+          "entryCount": 30,
+          "entryBefore": 19.667547368421047,
+          "entryAfter": 29.217778947368423,
+          "entryBelow75": 1,
+          "phases": {
+            "1": 549.2500000000072,
+            "2": 632.316666666668,
+            "3": 522.6833333333386
+          }
+        },
+        "dmgBy": {
+          "candy": 3219.8480000000004,
+          "contact": 1412.9,
+          "throw": 4686,
+          "ring": 33
+        }
+      },
+      "after": {
+        "wins": 23,
+        "n": 30,
+        "tWin": 3960.4333333340046,
+        "tAll": 4914.933333334042,
+        "dmgAll": 9035.198,
+        "heals": 106,
+        "candies": 12904,
+        "spawned": 1200,
+        "diedNoAttack": 21,
+        "kills": 1195,
+        "fSum": 3721.099999999922,
+        "fN": 1179,
+        "fRange": 1173.8666666666413,
+        "waveLoss": 1,
+        "bossLoss": 6,
+        "timeout": 0,
+        "maxCandies": 51,
+        "bossT": 1448.8833333341172,
+        "bossN": 23,
+        "bossDmg": 5482.95,
+        "bossReached": 29,
+        "diagnostics": {
+          "waveSeconds": 3119.5999999998617,
+          "exposedSeconds": 153.6999999999996,
+          "entryCount": 29,
+          "entryBefore": 21.015221052631574,
+          "entryAfter": 28.844905263157894,
+          "entryBelow75": 0,
+          "phases": {
+            "1": 533.5833333333402,
+            "2": 592.4833333333352,
+            "3": 447.43333333333817
+          }
+        },
+        "dmgBy": {
+          "contact": 1306.6660000000002,
+          "candy": 2580.532,
+          "throw": 5148
+        }
+      }
+    }
+  ]
+}

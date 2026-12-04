@@ -207,16 +207,16 @@ const BOSSES = [
     script: [{ id: 'dash', double: true, prep: 0.9 }, { id: 'snowfall', count: 6, interval: 0.4 }, { id: 'spiral', arms: 2, interval: 0.2, speed: 185 }, { id: 'dash', double: true, prep: 0.9 }] },
   // 8. Золотой: ледяная броня, стены, прыжок
   { type: 'gold', deco: 1, name: 'Золотой Морозище', hp: 1650, candyDmg: 31, speed: 155,
-    throwWindup: 0.3, throwSpeed: 300, throwLead: 1.0, throws: [{ count: 3, fan: 3 }, { count: 3, fan: 2 }], fill: [0.8, 1.3], gifts: [0.66, 0.33],
+    throwWindup: 0.34, throwSpeed: 300, throwLead: 1.0, throws: [{ count: 3, fan: 3 }, { count: 3, fan: 2 }], fill: [0.8, 1.3], gifts: [0.66, 0.33],
     script: [{ id: 'wall', armor: true, speed: 125, gaps: 3, gapWidth: 140, prep: 1.3 }, { id: 'jump', radius: 120 }, { id: 'wall', speed: 130, gaps: 3, gapWidth: 140 }, { id: 'jump', armor: true, radius: 120 }] },
   // 9. Могучий Золотой: комбинации — последовательные стены, двойные рывки, усиленные обвалы
   { type: 'gold', deco: 2, name: 'Могучий Золотой Морозище', hp: 1800, candyDmg: 30, speed: 165,
-    throwWindup: 0.3, throwSpeed: 310, throwLead: 1.0, throws: [{ count: 3, fan: 3 }, { count: 4, fan: 2 }], fill: [0.7, 1.1], gifts: [0.66, 0.33],
+    throwWindup: 0.34, throwSpeed: 310, throwLead: 1.0, throws: [{ count: 3, fan: 3 }, { count: 4, fan: 2 }], fill: [0.7, 1.1], gifts: [0.66, 0.33],
     script: [{ id: 'wall', count: 2, speed: 130, gaps: 3, gapWidth: 135 }, { id: 'dash', double: true, prep: 0.9 }, { id: 'avalanche', variant: 'around', count: 7, radius: 68, delay: 1.45 },
       { id: 'jump', shock: true, radius: 120 }, { id: 'dash', double: true, armor: true, prep: 0.9 }] },
   // 10. Великий Дед Мороз: три фазы (100–65%, 65–30%, <30%)
   { type: 'grand', deco: 3, name: 'Великий Дед Мороз', hp: 2700, candyDmg: 33, speed: 170,
-    throwWindup: 0.32, throwSpeed: 325, throwLead: 1.0,
+    throwWindup: 0.36, throwSpeed: 325, throwLead: 1.0,
     phases: [
       { at: 1, speedMul: 1, throws: [{ count: 2, fan: 3 }, { count: 3, fan: 1 }], fill: [1.0, 1.4], glow: '#9fd8ff', snow: 1,
         script: [{ id: 'ring', slots: 20, gaps: 3, gapSlots: 3, speed: 190, prep: 0.95 }, { id: 'wall', speed: 120, gaps: 3, gapWidth: 150 },
@@ -272,7 +272,8 @@ const OPENING = [2, 3, 3, 3, 3, 3, 3, 3, 3, 3];
 const FIRE_MUL = [0.9, 1.05, 1.05, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.9];
 const LEAD = [0, 0, 0.1, 0.15, 0.2, 0.25, 0.25, 0.3, 0.3, 0.3];
 // минимальная пауза между началами бросков ВСЕХ обычных врагов (с): враги не бросают залпом, но и не простаивают
-const THROW_GAP = [0.4, 0.42, 0.4, 0.38, 0.36, 0.35, 0.35, 0.38, 0.4, 0.34];
+// GAME-01B: на L8–10 чуть больше времени между обычными бросками; L1–7 сохранены.
+const THROW_GAP = [0.4, 0.42, 0.4, 0.38, 0.36, 0.35, 0.35, 0.42, 0.44, 0.38];
 
 export const LEVELS = COMPOSITIONS.map((composition, i) => ({
   n: i + 1,
