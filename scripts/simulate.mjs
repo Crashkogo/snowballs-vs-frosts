@@ -58,6 +58,28 @@ async function runTask(task) {
   const { computePlayerStats, autoUpgradesForLevel, emptyUpgrades } = await load('game/upgrades.js');
   const { ARENA, PLAYER } = await load('game/config.js');
 
+
+  function observe(w) {
+    if (!task.telemetry) return;
+    const d = w.diagnostics ||= { waveSeconds:0, exposedSeconds:0, phases:{} };
+    if (w.phase === 'wave') d.waveSeconds += 1/60;
+    const b=w.boss;
+    if (w.phase === 'boss' && b) {
+      d.phases[b.phaseIdx+1] = (d.phases[b.phaseIdx+1] || 0) + 1/60;
+      if (b.exposed > 0 && !b.armor) d.exposedSeconds += 1/60;
+    }
+  }
+  function collect(R, diagnostics, stats) {
+    if (!task.telemetry) return;
+    const d = R.diagnostics ||= { waveSeconds:0, exposedSeconds:0, entryCount:0, entryBefore:0, entryAfter:0, entryBelow75:0, phases:{} };
+    if (diagnostics) {
+      d.waveSeconds += diagnostics.waveSeconds; d.exposedSeconds += diagnostics.exposedSeconds;
+      for (const [phase,seconds] of Object.entries(diagnostics.phases)) d.phases[phase]=(d.phases[phase]||0)+seconds;
+    }
+    const hp=stats.entryHealth;
+    if (hp) { d.entryCount++; d.entryBefore += hp.before/hp.max; d.entryAfter += hp.after/hp.max; if(hp.after/hp.max<0.75)d.entryBelow75++; }
+  }
+
   function upgradesFor(strategy, level) {
     if (strategy === 'balanced') return autoUpgradesForLevel(level);
     if (strategy === 'none') return emptyUpgrades();
@@ -197,8 +219,9 @@ async function runTask(task) {
     let bossT = null;
     let dmgAtBoss = 0;
     let maxCandies = 0;
-    const out = (won, where) => ({ won, where, t, bossT, dmg: w.stats.damageTaken, maxCandies, bossDmg: bossT === null ? null : w.stats.damageTaken - dmgAtBoss, s: w.stats, regKills: w.stats.kills - (bossT !== null && w.boss && w.boss.defeated ? 1 : 0) });
+    const out = (won, where) => ({ won, where, t, bossT, dmg: w.stats.damageTaken, maxCandies, bossDmg: bossT === null ? null : w.stats.damageTaken - dmgAtBoss, s: w.stats, diagnostics:w.diagnostics, regKills: w.stats.kills - (bossT !== null && w.boss && w.boss.defeated ? 1 : 0) });
     while (t < 480) {
+      observe(w);
       w.update(dt, bot(w));
       w.events.length = 0;
       t += dt;
@@ -224,6 +247,7 @@ async function runTask(task) {
     let t = 0;
     let stuck = 0;
     while (t < 360) {
+      observe(w);
       w.update(1 / 60, bot(w));
       w.events.length = 0;
       t += 1 / 60;
@@ -240,6 +264,7 @@ async function runTask(task) {
       resetRandom(r);
       const o = runBoss(task.level - 1);
       const s = o.w.stats;
+      collect(R,o.w.diagnostics,s);
       const dur = (s.bossEnd !== null ? s.bossEnd : o.w.time) - (s.bossStart !== null ? s.bossStart : o.w.time);
       if (o.won) { R.wins++; R.durWin += dur; }
       if (o.timeout) R.timeouts++;
@@ -259,6 +284,7 @@ async function runTask(task) {
   for (let r = 0; r < task.runs; r++) {
     resetRandom(r);
     const o = runLevel(task.level - 1);
+    collect(R,o.diagnostics,o.s);
     R.dmgBy ||= {};
     for (const [k,v] of Object.entries(o.s.dmgBy)) R.dmgBy[k] = (R.dmgBy[k] || 0) + v;
     if (o.won) { R.wins++; R.tWin += o.t; }
@@ -313,7 +339,7 @@ if (bossMode) {
   for (const bot of bots) for (const upg of upgs) for (const level of levels) tasks.push({ bot, upg, level, runs });
 }
 const results = [];
-for (const task of tasks) task.seed = seed;
+for (const task of tasks) { task.seed = seed; if(args.telemetry)task.telemetry=true; }
 let next = 0;
 let active = 0;
 await new Promise((resolve, reject) => {

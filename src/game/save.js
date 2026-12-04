@@ -59,9 +59,9 @@ export function sanitizeSave(raw) {
   return d;
 }
 
-export function loadSave() {
+export function loadSave(debug = false) {
   try {
-    const txt = window.localStorage.getItem(SAVE_KEY);
+    const txt = (debug ? window.sessionStorage : window.localStorage).getItem(SAVE_KEY + (debug ? '.debug' : ''));
     if (!txt) return defaultSave();
     const s = sanitizeSave(JSON.parse(txt));
     return s || defaultSave();
@@ -70,9 +70,9 @@ export function loadSave() {
   }
 }
 
-export function writeSave(save) {
+export function writeSave(save, debug = false) {
   try {
-    window.localStorage.setItem(SAVE_KEY, JSON.stringify(save));
+    (debug ? window.sessionStorage : window.localStorage).setItem(SAVE_KEY + (debug ? '.debug' : ''), JSON.stringify(save));
     return true;
   } catch (e) {
     return false; // приватный режим / переполнение — игра продолжает работать без сохранения

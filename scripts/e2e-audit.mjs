@@ -44,6 +44,21 @@ export async function auditBrowser(browser, url, artifacts, ok, errors) {
       ok(`${width}x${height}: canvas DPR and scale valid`,await page.evaluate(()=>{
         const g=window.__game;return g.ui.canvas.width===Math.round(innerWidth*Math.min(devicePixelRatio,3))&&g.renderer.scale>0;
       }));
+      if (mobile) {
+        const warning=await page.evaluate(width=>{
+          const g=window.__game;g.startPlaytest({level:10,seed:42,mode:'boss'});g.god=true;g.world.invincible=true;
+          for(let i=0;i<60*90;i++){
+            const b=g.world.boss;
+            if(width===844&&b&&b.phaseIdx<2&&b.mode!=='phase')b.hp=b.nextThr;
+            g.update(1/60);
+            if(b?.ab?.id==='wall'&&b.ab.stage==='prep'&&(width!==844||b.phaseIdx===2)){g.ui.clearBanner();g.draw();cancelAnimationFrame(g.raf);return true;}
+          }
+          return false;
+        },width);
+        ok(`${width}x${height}: final boss wall preview renders`,warning);
+        await page.waitForTimeout(350); // дать DOM-шкале закончить CSS-появление
+        await page.screenshot({path:path.join(artifacts,`game01-final-${width}x${height}.png`)});
+      }
     } finally { await ctx.close(); }
   }
   const ctx=await browser.newContext({viewport:{width:1280,height:720}});
@@ -82,7 +97,7 @@ export async function auditBrowser(browser, url, artifacts, ok, errors) {
       g.pause();g.onAction('restart-level');return once&&g.state==='UPGRADES'&&g.save.level===2;
     }));
     await page.evaluate(()=>{
-      localStorage.setItem('snezhki-vs-morozy.save',JSON.stringify({version:1,level:10,upgrades:{speed:0,health:0,power:0},completed:true}));
+      sessionStorage.setItem('snezhki-vs-morozy.save.debug',JSON.stringify({version:1,level:10,upgrades:{speed:0,health:0,power:0},completed:true}));
     });
     await page.reload();await page.waitForFunction(()=>window.__game);
     await page.click('[data-action=continue]');
@@ -99,5 +114,32 @@ export async function auditBrowser(browser, url, artifacts, ok, errors) {
       return !old.running&&old.raf===0&&old.ac.signal.aborted&&old.audio.ctx===null&&g.raf===raf&&root.querySelectorAll('canvas.sv-canvas').length===1;
     });
     ok('destroy/remount cleans resources; start is idempotent',lifecycle);
+    const sentinel=await page.evaluate(()=>{
+      const save=JSON.stringify({version:1,level:4,upgrades:{speed:2,health:2,power:2},started:true});
+      localStorage.setItem('snezhki-vs-morozy.save',save);return save;
+    });
+    await page.click('[data-dbg=toggle]');
+    await page.selectOption('#dbg-level','10');await page.selectOption('#dbg-mode','boss');
+    await page.selectOption('#dbg-strategy','health');await page.selectOption('#dbg-hp','0.25');
+    await page.fill('#dbg-seed','123');await page.click('[data-dbg=level]');
+    ok('debug UI launches boss with correct upgrades, HP, seed',await page.evaluate(()=>{
+      const g=window.__game;return g.world.levelNumber===10&&g.upgradeCount===18&&g.world.player.hp===48&&g.playtest.options.seed===123&&g.world.noEntryHeal===true;
+    }));
+    const reproducible=await page.evaluate(()=>{
+      const g=window.__game;cancelAnimationFrame(g.raf);
+      function sample(){for(let i=0;i<180;i++)g.update(1/60);return JSON.stringify({p:g.world.player,b:g.world.boss,c:g.world.candies,s:g.world.stats});}
+      g.debugAction('scenario-retry');const a=sample();g.debugAction('scenario-retry');return a===sample();
+    });
+    ok('browser seeded restart repeats world at same timestep/input',reproducible);
+    await page.click('[data-dbg=report]');
+    ok('report available as selectable JSON',await page.locator('#dbg-report').evaluate(el=>{
+      const report=JSON.parse(el.value);return !el.hidden&&report.scenario.seed===123&&report.scenario.mode==='boss'&&report.result==='running';
+    }));
+    await page.evaluate(()=>{window.__game.debugAction('wipe');});
+    ok('debug start/retry/wipe preserve real localStorage byte for byte',await page.evaluate(value=>localStorage.getItem('snezhki-vs-morozy.save')===value,sentinel));
+    const normal=await ctx.newPage();await normal.goto(url.replace('?debug=1',''));
+    await normal.waitForSelector('#btn-continue');
+    ok('ordinary session restores real level and hides debug',await normal.evaluate(()=>!window.__game&&document.querySelector('#btn-continue').textContent.includes('4')&&document.querySelector('.sv-debug').hidden));
+    await normal.close();
   } finally { await ctx.close(); }
 }

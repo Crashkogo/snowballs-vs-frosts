@@ -27,7 +27,7 @@ page.on('console', m => { if (m.type()==='error' || m.type()==='warning') errors
 page.on('pageerror', e => errors.push('pageerror: '+e.message));
 const ok = (name, cond, extra='') => { cond ? passed++ : failed++; log((cond?'PASS':'FAIL')+' — '+name+(extra?' '+extra:'')); };
 const shot = name => page.screenshot({path:path.join(artifacts,name+'.png')});
-await page.goto(url); await page.evaluate(()=>localStorage.clear()); await page.reload(); await page.waitForTimeout(400);
+await page.goto(url); await page.evaluate(()=>sessionStorage.clear()); await page.reload(); await page.waitForTimeout(400);
 ok('menu shown, no continue', await page.evaluate(()=>getComputedStyle(document.querySelector('#btn-continue')).display==='none'));
 await shot('menu');
 await page.click('[data-action=play]'); await page.waitForTimeout(300);
@@ -51,6 +51,7 @@ await page.evaluate(()=>{ const g=window.__game; for(let i=0;i<60*20 && g.tutSte
 ok('tutorial reaches final step by itself', (await page.evaluate(()=>window.__game.tutStep))===3);
 await page.evaluate(()=>{ const g=window.__game; for(let i=0;i<60*3 && g.state==='TUTORIAL';i++) g.update(1/60); });
 ok('tutorial -> level 1', await page.evaluate(()=>window.__game.state==='PLAYING' && window.__game.world.levelNumber===1 && window.__game.save.tutorialSeen===true));
+ok('natural debug campaign automatically records manual strategy and seed', await page.evaluate(()=>window.__game.playtest.options.strategy==='manual'&&Number.isInteger(window.__game.playtest.options.seed)));
 // defeat & retry: stand still until death
 await page.evaluate(()=>{ const g=window.__game; g.world.player.hp=1; for(let i=0;i<60*300 && g.state!=='DEFEAT';i++) g.update(1/60); });
 ok('defeat state reached', await page.evaluate(()=>window.__game.state)==='DEFEAT');
@@ -109,15 +110,15 @@ await page.waitForTimeout(300);
 ok('victory screen visible', await page.evaluate(()=>document.querySelector('#victory').classList.contains('show')));
 log('victory stats text:', await page.evaluate(()=>document.querySelector('#victory-stats').innerText.replace(/\n/g,' | ')));
 await shot('victory');
-const saved = await page.evaluate(()=>localStorage.getItem('snezhki-vs-morozy.save'));
+const saved = await page.evaluate(()=>sessionStorage.getItem('snezhki-vs-morozy.save.debug'));
 log('save:', saved);
 await page.reload(); await page.waitForTimeout(400);
 ok('after finishing: no continue button, badge shown', await page.evaluate(()=>getComputedStyle(document.querySelector('#btn-continue')).display==='none' && getComputedStyle(document.querySelector('#badge-done')).display!=='none'));
 // corrupted save
-await page.evaluate(()=>localStorage.setItem('snezhki-vs-morozy.save','{broken json'));
+await page.evaluate(()=>sessionStorage.setItem('snezhki-vs-morozy.save.debug','{broken json'));
 await page.reload(); await page.waitForTimeout(400);
 ok('corrupted save handled', await page.evaluate(()=>window.__game.state==='MENU' && window.__game.save.level===1));
-await page.evaluate(()=>localStorage.setItem('snezhki-vs-morozy.save', JSON.stringify({version:1, level:99, upgrades:{speed:50,health:-3,power:'x'}, points:77, screen:'upgrades', stats:{kills:'abc'}})));
+await page.evaluate(()=>sessionStorage.setItem('snezhki-vs-morozy.save.debug', JSON.stringify({version:1, level:99, upgrades:{speed:50,health:-3,power:'x'}, points:77, screen:'upgrades', stats:{kills:'abc'}})));
 await page.reload(); await page.waitForTimeout(400);
 log('sanitized save:', await page.evaluate(()=>JSON.stringify({l:window.__game.save.level,u:window.__game.save.upgrades,p:window.__game.save.points,s:window.__game.save.screen})));
 // new game confirm

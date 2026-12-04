@@ -1,0 +1,1377 @@
+[
+ {
+  "task": {
+   "boss": true,
+   "bot": "still",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 1,
+   "durWin": 26.199999999999534,
+   "durAll": 95.54999999999968,
+   "dmg": 494,
+   "dmgBy": {
+    "throw": 377,
+    "ring": 117
+   },
+   "uses": {
+    "ring": 29
+   },
+   "heals": 0,
+   "active": 79.50000000000115,
+   "passive": 15.783333333333301,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 95.28333333333413
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "still",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 195.24999999999406,
+   "dmg": 630,
+   "dmgBy": {
+    "wall": 182,
+    "throw": 378,
+    "ring": 70
+   },
+   "uses": {
+    "wall": 28,
+    "ring": 18
+   },
+   "heals": 0,
+   "active": 137.51666666666526,
+   "passive": 57.40000000000075,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 194.91666666666202
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "still",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 41.08333333333451,
+   "dmg": 600,
+   "dmgBy": {
+    "snowfall": 260,
+    "throw": 200,
+    "avalanche": 140
+   },
+   "uses": {
+    "snowfall": 5,
+    "avalanche": 5
+   },
+   "heals": 0,
+   "active": 38.16666666666656,
+   "passive": 2.583333333333333,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 40.74999999999992
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "still",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 40.91666666666784,
+   "dmg": 720,
+   "dmgBy": {
+    "throw": 360,
+    "dash": 360
+   },
+   "uses": {
+    "dash": 10
+   },
+   "heals": 0,
+   "active": 31.33333333333325,
+   "passive": 9.249999999999991,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 6.0000000000000036,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 40.58333333333334
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "still",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 65.45000000000132,
+   "dmg": 810,
+   "dmgBy": {
+    "throw": 648,
+    "spiral": 81,
+    "ring": 81
+   },
+   "uses": {
+    "spiral": 5,
+    "ring": 6,
+    "wall": 3
+   },
+   "heals": 0,
+   "active": 59.43333333333406,
+   "passive": 5.683333333333334,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 65.11666666666746
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "still",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 43.08333333333461,
+   "dmg": 787.05,
+   "dmgBy": {
+    "throw": 540,
+    "jump": 121.5,
+    "avalanche": 75.6,
+    "dash": 40.5,
+    "contact": 9.45
+   },
+   "uses": {
+    "jump": 5,
+    "avalanche": 5,
+    "dash": 1
+   },
+   "heals": 0,
+   "active": 39.033333333333324,
+   "passive": 3.716666666666668,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 6.500000000000002,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 42.75000000000011
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "still",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 44.80000000000136,
+   "dmg": 896.1000000000001,
+   "dmgBy": {
+    "throw": 348,
+    "dash": 435,
+    "snowfall": 113.10000000000001
+   },
+   "uses": {
+    "dash": 5,
+    "snowfall": 5
+   },
+   "heals": 0,
+   "active": 40.08333333333327,
+   "passive": 4.383333333333338,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 5.000000000000007,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 44.46666666666677
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "still",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 67.21666666666798,
+   "dmg": 992,
+   "dmgBy": {
+    "throw": 806,
+    "jump": 186
+   },
+   "uses": {
+    "wall": 10,
+    "jump": 6
+   },
+   "heals": 0,
+   "active": 55.88333333333401,
+   "passive": 10.999999999999986,
+   "armorT": 9.666666666666655,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 17.583333333333297,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 66.88333333333455
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "still",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 64.96666666666809,
+   "dmg": 1002,
+   "dmgBy": {
+    "throw": 360,
+    "wall": 150,
+    "dash": 450,
+    "avalanche": 42
+   },
+   "uses": {
+    "wall": 5,
+    "dash": 5,
+    "avalanche": 1
+   },
+   "heals": 0,
+   "active": 56.383333333334036,
+   "passive": 8.249999999999995,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 1.0000000000000013,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 64.63333333333439
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "still",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 76.0333333333341,
+   "dmg": 990,
+   "dmgBy": {
+    "throw": 693,
+    "ring": 132,
+    "wall": 165
+   },
+   "uses": {
+    "ring": 12,
+    "wall": 8
+   },
+   "heals": 0,
+   "active": 63.95000000000108,
+   "passive": 11.749999999999982,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 75.70000000000114
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "circle",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 3,
+   "durWin": 175.04999999999313,
+   "durAll": 264.2999999999901,
+   "dmg": 507,
+   "dmgBy": {
+    "ring": 377,
+    "throw": 130
+   },
+   "uses": {
+    "ring": 80
+   },
+   "heals": 4,
+   "active": 224.71666666666033,
+   "passive": 39.45000000000003,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 264.16666666665805
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "circle",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 209.24999999999326,
+   "dmg": 695.8,
+   "dmgBy": {
+    "throw": 294,
+    "contact": 9.799999999999999,
+    "wall": 266,
+    "ring": 126
+   },
+   "uses": {
+    "wall": 30,
+    "ring": 19
+   },
+   "heals": 4,
+   "active": 146.8833333333314,
+   "passive": 62.03333333333432,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 208.91666666666123
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "circle",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 89.4666666666667,
+   "dmg": 600,
+   "dmgBy": {
+    "throw": 540,
+    "ring": 60
+   },
+   "uses": {
+    "snowfall": 10,
+    "avalanche": 9,
+    "ring": 5
+   },
+   "heals": 0,
+   "active": 83.31666666666801,
+   "passive": 5.81666666666667,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 89.13333333333445
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "circle",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 141.79999999999708,
+   "dmg": 720,
+   "dmgBy": {
+    "throw": 648,
+    "ring": 72
+   },
+   "uses": {
+    "dash": 27,
+    "ring": 12
+   },
+   "heals": 0,
+   "active": 118.31666666666635,
+   "passive": 23.14999999999994,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 24.283333333333275,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 141.46666666666505
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "circle",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 102.11666666666598,
+   "dmg": 810,
+   "dmgBy": {
+    "throw": 567,
+    "ring": 135,
+    "spiral": 108
+   },
+   "uses": {
+    "spiral": 8,
+    "ring": 8,
+    "wall": 4
+   },
+   "heals": 0,
+   "active": 91.033333333334,
+   "passive": 10.749999999999986,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 101.78333333333357
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "circle",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 160.61666666666267,
+   "dmg": 820.8,
+   "dmgBy": {
+    "throw": 594,
+    "avalanche": 226.8
+   },
+   "uses": {
+    "jump": 19,
+    "avalanche": 14,
+    "dash": 10
+   },
+   "heals": 0,
+   "active": 144.03333333333157,
+   "passive": 16.249999999999968,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 33.40000000000006,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 160.28333333333063
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "circle",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 147.7666666666634,
+   "dmg": 899,
+   "dmgBy": {
+    "throw": 638,
+    "spiral": 174,
+    "dash": 87
+   },
+   "uses": {
+    "dash": 11,
+    "snowfall": 10,
+    "spiral": 7
+   },
+   "heals": 0,
+   "active": 132.6833333333322,
+   "passive": 14.749999999999973,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 9.99999999999999,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 147.43333333333138
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "circle",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 127.59999999999786,
+   "dmg": 930,
+   "dmgBy": {
+    "throw": 775,
+    "wall": 155
+   },
+   "uses": {
+    "wall": 20,
+    "jump": 13
+   },
+   "heals": 0,
+   "active": 106.91666666666686,
+   "passive": 20.34999999999995,
+   "armorT": 24.74999999999995,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 36.616666666666866,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 127.26666666666586
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "circle",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 106.69999999999905,
+   "dmg": 930,
+   "dmgBy": {
+    "throw": 780,
+    "dash": 90,
+    "wall": 60
+   },
+   "uses": {
+    "wall": 5,
+    "dash": 8,
+    "avalanche": 5,
+    "jump": 5
+   },
+   "heals": 0,
+   "active": 93.63333333333442,
+   "passive": 12.733333333333313,
+   "armorT": 1.1333333333333342,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 8.899999999999993,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 106.36666666666703
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "circle",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 0,
+   "durWin": 0,
+   "durAll": 96.54999999999963,
+   "dmg": 990,
+   "dmgBy": {
+    "throw": 594,
+    "ring": 231,
+    "wall": 165
+   },
+   "uses": {
+    "ring": 14,
+    "wall": 11
+   },
+   "heals": 0,
+   "active": 77.93333333333447,
+   "passive": 18.283333333333292,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 96.21666666666744
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "casual",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 1,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 5,
+   "durWin": 111.13333333333213,
+   "durAll": 111.13333333333213,
+   "dmg": 52,
+   "dmgBy": {
+    "throw": 52
+   },
+   "uses": {
+    "ring": 32
+   },
+   "heals": 1,
+   "active": 92.26666666666783,
+   "passive": 18.866666666666625,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 111.13333333333343
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "casual",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 2,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 5,
+   "durWin": 121.88333333333152,
+   "durAll": 121.88333333333152,
+   "dmg": 28,
+   "dmgBy": {
+    "throw": 28
+   },
+   "uses": {
+    "wall": 19,
+    "ring": 10
+   },
+   "heals": 1,
+   "active": 87.01666666666813,
+   "passive": 34.86666666666658,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 121.88333333333281
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "casual",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 3,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 5,
+   "durWin": 138.31666666666393,
+   "durAll": 138.31666666666393,
+   "dmg": 280,
+   "dmgBy": {
+    "throw": 280
+   },
+   "uses": {
+    "snowfall": 17,
+    "avalanche": 9,
+    "ring": 9
+   },
+   "heals": 4,
+   "active": 128.94999999999908,
+   "passive": 9.366666666666656,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 138.3166666666652
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "casual",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 4,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 5,
+   "durWin": 139.91666666666384,
+   "durAll": 139.91666666666384,
+   "dmg": 432,
+   "dmgBy": {
+    "throw": 432
+   },
+   "uses": {
+    "dash": 26,
+    "ring": 10
+   },
+   "heals": 5,
+   "active": 111.66666666666673,
+   "passive": 28.24999999999993,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 22.999999999999943,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 139.91666666666512
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "casual",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 5,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 5,
+   "durWin": 145.9666666666635,
+   "durAll": 145.9666666666635,
+   "dmg": 405,
+   "dmgBy": {
+    "throw": 405
+   },
+   "uses": {
+    "spiral": 10,
+    "ring": 10,
+    "wall": 10
+   },
+   "heals": 5,
+   "active": 130.33333333333235,
+   "passive": 15.633333333333303,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 0,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 145.9666666666648
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "casual",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 6,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 3,
+   "durWin": 104.88333333333046,
+   "durAll": 168.3333333333289,
+   "dmg": 756,
+   "dmgBy": {
+    "throw": 756
+   },
+   "uses": {
+    "jump": 20,
+    "avalanche": 11,
+    "dash": 12
+   },
+   "heals": 9,
+   "active": 147.83333333333135,
+   "passive": 20.36666666666662,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 37.76666666666657,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 168.19999999999686
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "casual",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 7,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 5,
+   "durWin": 194.84999999999405,
+   "durAll": 194.84999999999405,
+   "dmg": 580,
+   "dmgBy": {
+    "throw": 580
+   },
+   "uses": {
+    "dash": 15,
+    "snowfall": 10,
+    "spiral": 10
+   },
+   "heals": 10,
+   "active": 175.13333333332983,
+   "passive": 19.716666666666622,
+   "armorT": 0,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 13.766666666666643,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 194.84999999999533
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "casual",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 8,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 3,
+   "durWin": 118.06666666666305,
+   "durAll": 182.9666666666614,
+   "dmg": 1116,
+   "dmgBy": {
+    "throw": 1116
+   },
+   "uses": {
+    "wall": 24,
+    "jump": 22
+   },
+   "heals": 9,
+   "active": 153.43333333333103,
+   "passive": 29.39999999999992,
+   "armorT": 37.56666666666659,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 59.95000000000088,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 182.83333333332936
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "casual",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 9,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 3,
+   "durWin": 126.71666666666255,
+   "durAll": 193.54999999999416,
+   "dmg": 900,
+   "dmgBy": {
+    "throw": 900
+   },
+   "uses": {
+    "wall": 8,
+    "dash": 12,
+    "avalanche": 9,
+    "jump": 7
+   },
+   "heals": 9,
+   "active": 169.46666666666346,
+   "passive": 23.94999999999994,
+   "armorT": 18.033333333333296,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 26.199999999999935,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 193.4166666666621
+    }
+   }
+  }
+ },
+ {
+  "task": {
+   "boss": true,
+   "bot": "casual",
+   "upg": "balanced",
+   "hp": 1,
+   "start": "center",
+   "level": 10,
+   "runs": 5,
+   "seed": 20261204,
+   "telemetry": true
+  },
+  "R": {
+   "n": 5,
+   "wins": 1,
+   "durWin": 62.39999999999749,
+   "durAll": 234.3166666666585,
+   "dmg": 1221,
+   "dmgBy": {
+    "throw": 1155,
+    "ring": 33,
+    "spiral": 33
+   },
+   "uses": {
+    "ring": 15,
+    "wall": 12,
+    "dash": 11,
+    "snowfall": 5,
+    "spiral": 5,
+    "jump": 3
+   },
+   "heals": 8,
+   "active": 192.2999999999955,
+   "passive": 41.75000000000017,
+   "armorT": 14.833333333333302,
+   "timeouts": 0,
+   "hpLeft": 0,
+   "diagnostics": {
+    "waveSeconds": 0.08333333333333333,
+    "exposedSeconds": 24.866666666666603,
+    "entryCount": 5,
+    "entryBefore": 5,
+    "entryAfter": 5,
+    "entryBelow75": 0,
+    "phases": {
+     "1": 93.41666666666777,
+     "2": 95.55000000000048,
+     "3": 45.08333333333374
+    }
+   }
+  }
+ }
+]

@@ -184,6 +184,7 @@ export class World {
         if (this.director.queue.length === 0 && this.director.alive() === 0) {
           // все обычные побеждены → предупреждение о боссе, вражеские конфеты исчезают
           clearCandies(this, true);
+          this.stats.entryHealth = { before: this.player.hp, after: this.player.hp, max: this.player.maxHp };
           this.setPhase('bossWarn');
           emit(this, 'bossWarning');
           if (!this.noEntryHeal) {
@@ -197,6 +198,7 @@ export class World {
               emit(this, 'heal');
             }
           }
+          this.stats.entryHealth.after = this.player.hp;
         }
         break;
       case 'bossWarn':

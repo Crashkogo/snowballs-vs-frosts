@@ -10,6 +10,7 @@ import { UI } from './ui.js';
 import { loadSave, writeSave, freshGame, defaultSave } from './save.js';
 import { computePlayerStats, emptyUpgrades, autoUpgradesForLevel, totalUpgrades } from './upgrades.js';
 import { platform } from './platform.js';
+import { Playtest, scenarioOptions, scenarioUpgrades, withRandom } from './playtest.js';
 
 export const STATE = {
   MENU: 'MENU',
@@ -27,7 +28,10 @@ const GAMEPLAY_STATES = [STATE.PLAYING, STATE.BOSS_INTRO, STATE.BOSS_FIGHT, STAT
 
 export class Game {
   constructor(root) {
-    this.save = loadSave();
+    this.debug = /[?&]debug\b/.test(window.location.search);
+    this.save = loadSave(this.debug);
+    this.playtest = null;
+    this.lastPlaytestReport = null;
     this.state = STATE.MENU;
     this.prevState = STATE.MENU;
     this.world = null;
@@ -43,7 +47,6 @@ export class Game {
     this.touch = typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches;
     this.tutStep = 0;
     this.tutTimer = 0;
-    this.debug = /[?&]debug\b/.test(window.location.search);
 
     this.ui = new UI(root, (a, d) => this.onAction(a, d));
     this.renderer = new Renderer(this.ui.canvas);
@@ -72,7 +75,7 @@ export class Game {
     this.running = true;
     platform.init();
     if (this.debug) {
-      this.ui.buildDebug((a, n) => this.debugAction(a, n));
+      this.ui.buildDebug((a, n, options) => this.debugAction(a, n, options));
       window.__game = this;
     }
     this.goMenu();
@@ -149,7 +152,8 @@ export class Game {
     let rem = dt;
     while (rem > 1e-6) {
       const h = Math.min(rem, 1 / 30);
-      w.update(h, mv);
+      if (this.playtest) this.playtest.update(w, h, mv);
+      else w.update(h, mv);
       rem -= h;
     }
     if (w.phase !== 'lost' && !w.hold && w.mode !== 'tutorial') this.levelTime += dt;
@@ -240,6 +244,11 @@ export class Game {
   }
 
   draw() {
+    if (this.debug && this.playtest && this.world && this.clock >= (this.nextDebugUpdate || 0)) {
+      this.nextDebugUpdate = this.clock + 0.25;
+      const b = this.world.boss;
+      this.ui.debugStatus(`Тест · seed ${this.playtest.options.seed} · ${this.playtest.result}\nСпособность: ${b?.ab?.id || '—'} · фаза ${(b?.phaseIdx ?? 0) + 1}\nУрон ${Math.round(this.world.stats.damageTaken)} · аптечки ${this.world.stats.heals} · ${this.world.time.toFixed(1)} с`);
+    }
     const showWorld = this.state !== STATE.MENU && this.state !== STATE.UPGRADES;
     this.renderer.render(showWorld ? this.world : null, { time: this.clock, joystick: this.input.joy });
     if (this.state === STATE.MENU && this.ui.isShown('menu')) this.renderer.drawHero(this.ui.hero, this.clock);
@@ -247,7 +256,7 @@ export class Game {
 
   // ================================== сохранение ==================================
   persist() {
-    writeSave(this.save);
+    writeSave(this.save, this.debug);
   }
   unfinished() {
     return this.save.started && !this.save.completed;
@@ -255,6 +264,7 @@ export class Game {
 
   // ===================================== меню =====================================
   goMenu() {
+    this.playtest = null;
     this.audio.resume();
     this.state = STATE.MENU;
     this.world = null;
@@ -300,6 +310,7 @@ export class Game {
 
   // ================================== обучение ==================================
   startTutorial() {
+    this.playtest = null;
     this.audio.resume();
     this.world = new World({ levelIndex: 0, stats: computePlayerStats(emptyUpgrades()), mode: 'tutorial' });
     this.renderer.setTheme(0);
@@ -363,7 +374,9 @@ export class Game {
   }
 
   // ================================== уровни ==================================
-  startLevel(n) {
+  startLevel(n, playtest = null) {
+    if (this.debug && !playtest) playtest = new Playtest({level:n, strategy:'manual', seed:crypto.getRandomValues(new Uint32Array(1))[0]});
+    this.playtest = playtest;
     this.audio.resume();
     n = Math.max(1, Math.min(TOTAL_LEVELS, n));
     this.currentLevel = n;
@@ -372,7 +385,7 @@ export class Game {
     this.save.started = true;
     this.persist();
     const stats = computePlayerStats(this.save.upgrades);
-    this.world = new World({ levelIndex: n - 1, stats });
+    this.world = withRandom(playtest?.random, () => new World({ levelIndex: n - 1, stats }));
     this.world.invincible = this.god;
     this.renderer.setTheme(n - 1);
     this.renderer.party = false;
@@ -408,6 +421,7 @@ export class Game {
   onBossDown(w) {
     if (w.progressCommitted) return;
     w.progressCommitted = true;
+    if (this.playtest) this.lastPlaytestReport = this.playtest.finish(w, this.save.upgrades, 'cleared');
     const L = w.levelNumber;
     this.commitStats(w, true);
     this.levelTime = 0;
@@ -444,6 +458,7 @@ export class Game {
 
   onDefeat() {
     const w = this.world;
+    if (this.playtest) this.lastPlaytestReport = this.playtest.finish(w, this.save.upgrades, 'defeat');
     this.state = STATE.DEFEAT;
     this.commitStats(w, false);
     this.levelTime = 0;
@@ -456,6 +471,7 @@ export class Game {
   }
 
   retryLevel(countAsRetry) {
+    if (this.playtest && this.playtest.options.strategy !== 'manual') { this.startPlaytest(this.playtest.options); return; }
     if (countAsRetry) {
       this.save.stats.retries++;
       this.persist();
@@ -659,6 +675,7 @@ export class Game {
           if (this.prevState === STATE.TUTORIAL) this.startTutorial();
           else if (this.save.screen === 'upgrades') this.openUpgrades();
           else if (this.save.completed) this.startVictory();
+          else if (this.playtest && this.playtest.options.strategy !== 'manual') this.startPlaytest(this.playtest.options);
           else this.startLevel(this.currentLevel);
         }
         break;
@@ -702,7 +719,47 @@ export class Game {
   }
 
   // ================================ отладка ================================
-  debugAction(action, n) {
+  startPlaytest(raw) {
+    if (!this.debug) return;
+    const options = scenarioOptions(raw);
+    this.god = false;
+    if (options.strategy === 'manual') {
+      if (this.save.screen === 'upgrades' || this.save.completed) { this.ui.debugStatus('Награда уже выдана: выберите независимый сценарий через Запуск.'); return; }
+      this.lastPlaytestReport = null;
+      this.startLevel(options.level, new Playtest(options));
+      return;
+    }
+    const playtest = new Playtest(options);
+    this.lastPlaytestReport = null;
+    this.save = freshGame(this.save);
+    this.save.tutorialSeen = this.save.bossTipSeen = true;
+    this.save.upgrades = scenarioUpgrades(options.strategy, options.level);
+    this.startLevel(options.level, playtest);
+    if (options.mode === 'boss') {
+      this.world.director.queue.length = 0;
+      this.world.noEntryHeal = true;
+    }
+    this.world.player.hp = Math.max(1, Math.round(this.world.player.maxHp * options.hp));
+  }
+
+  playtestReport() {
+    return this.lastPlaytestReport || (this.playtest && this.world ? this.playtest.snapshot(this.world, this.save.upgrades) : null);
+  }
+
+  debugAction(action, n, options) {
+    if (!this.debug) return;
+    if (action === 'level' && options) {
+      try { this.startPlaytest({...options, level:n}); } catch (e) { this.ui.debugStatus(e.message); }
+      return;
+    }
+    if (action === 'scenario-retry') {
+      if (this.playtest) this.startPlaytest(this.playtest.options);
+      return;
+    }
+    if (action === 'report') {
+      this.ui.showDebugReport(this.playtestReport());
+      return;
+    }
     const w = this.world;
     switch (action) {
       case 'level':

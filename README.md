@@ -27,7 +27,7 @@ npm run dev
 |---|---|
 | npm run test:syntax | Синтаксис JS/MJS в src и scripts |
 | npm run typecheck | TypeScript; игровое JS-ядро типами не проверяется |
-| npm test | Исходные инварианты механик + 26 регрессионных тестов Node |
+| npm test | Исходные инварианты механик + 31 регрессионный тест Node |
 | npm run test:e2e | Сборка + Chromium через временный HTTP-сервер на loopback |
 | npm run check | Синтаксис → типы → логика → сборка и E2E; ошибка прерывает цепочку |
 | npm run simulate -- --seed=42 --runs=5 --jobs=4 | Длительные симуляции отдельно от check |
@@ -72,3 +72,13 @@ JSON-отчёта. Результат воспроизводим в одной �
 [геймдизайн](docs/game-design.md), [баланс](docs/balance-baseline.md),
 [этапы](docs/roadmap.md). Режим `?debug=1` сохранён: панель DBG и window.__game.
 Перед публикацией потребуется отдельное ограничение debug в production.
+
+## Живое тестирование GAME-01A
+
+[Анализ баланса](docs/game-balance-review.md) и [инструкция запуска/отчётов](docs/playtest-guide.md).
+Весь режим `?debug=1` использует отдельный sessionStorage, настоящее сохранение не затрагивается.
+Естественная debug-кампания автоматически собирает отчёты (strategy=manual); DBG также
+позволяет выбрать уровень, стратегию, режим только босса, стартовое HP и seed, повторить
+сценарий и скопировать JSON. Обычная игра без debug работает как прежде.
+Дополнительный параметр CLI `--telemetry` записывает здоровье входа, окна уязвимости и время фаз.
+Приватный репозиторий: https://github.com/Crashkogo/snowballs-vs-frosts.

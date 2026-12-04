@@ -7,6 +7,10 @@ import { spawnSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { Playtest, scenarioOptions, scenarioUpgrades, withRandom } from '../src/game/playtest.js';
+import { World } from '../src/game/sim/world.js';
+import { computePlayerStats } from '../src/game/upgrades.js';
+import { hurtPlayer } from '../src/game/sim/combat.js';
 
 for (let level = 1; level <= 10; level++) {
   test(`valid v1 level ${level} is preserved`, () => {
@@ -70,3 +74,57 @@ test('seed reproduces reports independently of jobs; invalid CLI fails', () => {
     assert.notEqual(invalid.status,0);
   } finally { rmSync(dir,{recursive:true,force:true}); }
 });
+
+test('debug save never reads or writes real progress', () => {
+  const previous = globalThis.window;
+  const real = new Map(), debug = new Map();
+  const storage = map => ({getItem:key=>map.get(key),setItem:(key,value)=>map.set(key,value)});
+  try {
+    globalThis.window={localStorage:storage(real),sessionStorage:storage(debug)};
+    const save={...defaultSave(),level:4,upgrades:autoUpgradesForLevel(4),started:true};
+    writeSave(save); const before=JSON.stringify([...real]);
+    assert.deepEqual(loadSave(true),defaultSave());
+    writeSave({...defaultSave(),started:true},true);
+    assert.equal(loadSave(true).level,1);assert.equal(loadSave().level,4);
+    assert.equal(JSON.stringify([...real]),before);
+  } finally {globalThis.window=previous;}
+});
+
+test('all playtest strategies have exactly earned upgrades', () => {
+  for(let level=1;level<=10;level++)for(const strategy of ['balanced','speed','health','power']){
+    const up=scenarioUpgrades(strategy,level);
+    assert.equal(totalUpgrades(up),(level-1)*2);
+    assert.ok(Object.values(up).every(n=>n>=0&&n<=6));
+  }
+  for(const raw of [{seed:-1},{seed:2**32},{level:0},{strategy:'invalid'},{hp:0},{mode:'invalid'}])assert.throws(()=>scenarioOptions(raw));
+});
+
+test('scoped RNG always restores Math.random, including errors', () => {
+  const original=Math.random;
+  assert.throws(()=>withRandom(()=>0.25,()=>{assert.equal(Math.random(),0.25);throw Error('test');}));
+  assert.equal(Math.random,original);
+});
+
+test('seeded scenario reproduces same world for same timestep/input', () => {
+  function run(){
+    const p=new Playtest({level:8,seed:42});
+    const w=withRandom(p.random,()=>new World({levelIndex:7,stats:computePlayerStats(scenarioUpgrades('balanced',8))}));
+    for(let i=0;i<600;i++){p.update(w,1/60,{x:0,y:0});w.events.length=0;}
+    return JSON.stringify({player:w.player,enemies:w.enemies,candies:w.candies,stats:w.stats});
+  }
+  assert.equal(run(),run());
+});
+
+test('report records entry healing, defeat cause and immutable result', () => {
+  const p=new Playtest({level:1,seed:42});
+  const w=new World({levelIndex:0,stats:computePlayerStats(emptyUpgradesForTest())});
+  w.player.hp=20;w.director.queue.length=0;w.setPhase('wave');p.update(w,1/60,{x:0,y:0});
+  assert.deepEqual(w.stats.entryHealth,{before:20,after:70,max:100});
+  hurtPlayer(w,100,'test-candy');
+  const report=p.finish(w,scenarioUpgrades('balanced',1),'defeat');
+  assert.equal(report.defeatCause,'test-candy');assert.equal(report.result,'defeat');
+  w.stats.dmgBy['test-candy']=0;assert.equal(report.damageBy['test-candy'],100);
+  assert.equal(p.finish(w,{},'cleared'),report);
+});
+
+function emptyUpgradesForTest(){return {speed:0,health:0,power:0};}

@@ -461,10 +461,17 @@ export class UI {
     d.hidden = false;
     d.innerHTML = `<button class="dbg-toggle" data-dbg="toggle">DBG</button><div class="dbg-body" hidden>
       <label>Уровень <select id="dbg-level">${LEVELS.map((l) => `<option value="${l.n}">${l.n}</option>`).join('')}</select></label>
+      <label>Прокачка <select id="dbg-strategy"><option>balanced</option><option>speed</option><option>health</option><option>power</option></select></label>
+      <label>Сценарий <select id="dbg-mode"><option value="level">Весь уровень</option><option value="boss">Только босс</option></select></label>
+      <label>Здоровье <select id="dbg-hp"><option value="1">100%</option><option value="0.75">75%</option><option value="0.5">50%</option><option value="0.25">25%</option></select></label>
+      <label>Seed <input id="dbg-seed" type="number" min="0" max="4294967295" value="42"></label>
       <button data-dbg="level">Запуск</button><button data-dbg="boss">К боссу</button>
+      <button data-dbg="scenario-retry">Повтор сценария</button><button data-dbg="report">Отчёт / копировать</button>
+      <pre id="dbg-status">Тестовые сохранения изолированы в этой вкладке.</pre>
+      <textarea id="dbg-report" aria-label="Диагностический отчёт" readonly hidden></textarea>
       <button data-dbg="upgrades">Улучшения</button><button data-dbg="max">Макс. прокачка</button>
       <button data-dbg="victory">Финал</button><button data-dbg="clear">Убрать врагов</button>
-      <button data-dbg="god">Бессмертие</button><button data-dbg="hurt">-30 HP</button><button data-dbg="wipe">Сброс сохранения</button></div>`;
+      <button data-dbg="god">Бессмертие</button><button data-dbg="hurt">-30 HP</button><button data-dbg="wipe">Сброс тестового сохранения</button></div>`;
     d.addEventListener(
       'click',
       (e) => {
@@ -477,10 +484,30 @@ export class UI {
           return;
         }
         const sel = d.querySelector('#dbg-level');
-        actions(b.dataset.dbg, Number(sel.value));
+        actions(b.dataset.dbg, Number(sel.value), {
+          strategy:d.querySelector('#dbg-strategy').value,
+          mode:d.querySelector('#dbg-mode').value,
+          hp:Number(d.querySelector('#dbg-hp').value), seed:Number(d.querySelector('#dbg-seed').value),
+        });
       },
       { signal: this.ac.signal },
     );
+  }
+
+  debugStatus(text) {
+    const el = this.el.debug.querySelector('#dbg-status');
+    if (el) el.textContent = text;
+  }
+
+  showDebugReport(report) {
+    const field = this.el.debug.querySelector('#dbg-report');
+    if (!field) return;
+    field.value = report ? JSON.stringify(report,null,2) : 'Сначала запустите сценарий через DBG → Запуск.';
+    field.hidden = false;
+    field.focus(); field.select();
+    if (report && navigator.clipboard?.writeText) navigator.clipboard.writeText(field.value).catch(() => {
+      this.debugStatus('Автокопирование недоступно: выделите отчёт и скопируйте вручную.');
+    });
   }
 
   // ----------------------------- жизненный цикл -----------------------------

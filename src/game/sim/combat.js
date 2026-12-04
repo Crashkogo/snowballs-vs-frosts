@@ -23,12 +23,14 @@ export function hurtPlayer(w, dmg, tag) {
   p.hurtFlash = 1;
   w.stats.damageTaken += dmg;
   const srcTag = tag || 'candy';
+  w.stats.lastDamageSource = srcTag;
   w.stats.dmgBy[srcTag] = (w.stats.dmgBy[srcTag] || 0) + dmg;
   w.fx.floater(p.x, p.y - 62, '-' + Math.round(dmg), '#ff3b55', 22, 1.1);
   w.fx.puff(p.x, p.y - 22, 8, { size: 5, spread: 70, color: '#eaf6ff' });
   w.shake = Math.max(w.shake, 5);
   emit(w, 'playerHurt', { dmg, tag });
   if (p.hp <= 0) {
+    w.stats.playerDownAt = w.time;
     p.down = true;
     p.downT = 0;
     w.lostT = 0;

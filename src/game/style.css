@@ -397,3 +397,9 @@ body {
 .sv-boss.armor .sv-boss-bar #hud-bossfill { background: linear-gradient(#e8f7ff, #78c8f5); }
 .sv-boss.exposed .sv-boss-bar { border-color: #ffd23f; box-shadow: 0 0 14px #ffd23f, 0 3px 0 rgba(160, 110, 0, 0.7); }
 .sv-boss.exposed .sv-boss-bar #hud-bossfill { background: linear-gradient(#fff0a0, #ffb800); }
+
+/* Только существующая панель DBG: доступна и на маленьком экране. */
+.dbg-body { max-height: 65vh; overflow-y: auto; max-width: calc(100vw - 24px); }
+#dbg-seed { width: 130px; }
+#dbg-status { white-space: pre-wrap; font-size: 11px; }
+#dbg-report { width: 100%; min-height: 120px; color: #111; background: #fff; }
