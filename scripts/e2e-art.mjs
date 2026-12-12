@@ -16,7 +16,10 @@ export async function auditCharacterArt(browser, url, artifacts, ok, errors) {
     await page.waitForFunction(() => window.__game?.renderer.art.status === 'ready');
     ok('art: complete production pack decoded exactly once', await page.evaluate(() => {
       const a = window.__game.renderer.art;
-      return window.__artDecode === 3 && a.frames.size === 3 && a.get('player').image.naturalWidth === 384 && a.get('grand').image.naturalHeight === 512 && !a.get('blue');
+      return window.__artDecode === 8 && a.frames.size === 8 && a.get('player').image.naturalWidth === 512 && a.get('grand').image.naturalHeight === 512 && ['player','red','blue','green','purple','gold','grand'].every(id => {
+        const f = a.get(id);
+        return f.left.near[0] !== f.right.near[0] && f.left.far[1] !== f.left.near[1];
+      }) && !!a.get('winter');
     }));
     ok('art: inline images cause no extra HTTP requests', requests.length === 1, JSON.stringify(requests));
     await page.click('[data-dbg=toggle]');
@@ -51,7 +54,7 @@ export async function auditCharacterArt(browser, url, artifacts, ok, errors) {
       } finally { await sample.close(); }
     }
     ok('art: seeded combat identical across graphics modes with rendering interleaved', samples[0] === samples[1]);
-    ok('art: no extra decoding during frames/mode changes', await page.evaluate(() => window.__artDecode === 3));
+    ok('art: no extra decoding during frames/mode changes', await page.evaluate(() => window.__artDecode === 8));
     await page.screenshot({path:path.join(artifacts, 'art-pilot-production.png'),scale:'css'});
     const cleanup = await page.evaluate(() => {
       const g = window.__game, art = g.renderer.art, frames = [...art.frames.values()];
@@ -87,7 +90,7 @@ export async function auditCharacterArt(browser, url, artifacts, ok, errors) {
     page.on('pageerror', e => errors.push(e.message));
     page.on('request', req => { if (/^https?:/.test(req.url())) external.push(req.url()); });
     await page.goto(new URL(`file:///${path.resolve('dist/index.html').replaceAll('\\', '/')}`).href);
-    await page.waitForFunction(() => window.__artDecoded === 3);
+    await page.waitForFunction(() => window.__artDecoded === 8);
     ok('art: standalone file HTML decodes all sprites without HTTP', external.length === 0 && await page.locator('[data-action=play]').isVisible());
     ok('art: graphics selector absent outside debug', await page.locator('#dbg-art').count() === 0 && await page.evaluate(() => !window.__game));
   } finally { await offline.close(); }

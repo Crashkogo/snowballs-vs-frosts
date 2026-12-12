@@ -18,29 +18,35 @@ const ell = (c, x, y, rx, ry) => {
   c.ellipse(x, y, rx, ry, 0, 0, TAU);
 };
 
-function drawSnowman(c, x, y, s) {
+function drawSnowman(c, x, y, s, winter) {
   c.save();
   c.translate(x, y);
   c.scale(s, s);
   c.fillStyle = 'rgba(40,80,120,0.2)';
   ell(c, 0, 2, 30, 8);
   c.fill();
-  c.fillStyle = '#dbe9f6';
-  ell(c, 2, -14, 27, 24);
-  c.fill();
-  ell(c, 0, -46, 20, 18);
-  c.fill();
-  c.fillStyle = '#ffffff';
-  ell(c, -2, -16, 25, 22);
-  c.fill();
-  ell(c, -1, -48, 18.5, 16.5);
-  c.fill();
-  ell(c, 0, -72, 14, 13);
-  c.fillStyle = '#dbe9f6';
-  c.fill();
-  c.fillStyle = '#ffffff';
-  ell(c, -1, -73, 13, 12);
-  c.fill();
+  if (!winter) {
+    c.fillStyle = '#dbe9f6';
+    ell(c, 2, -14, 27, 24);
+    c.fill();
+    ell(c, 0, -46, 20, 18);
+    c.fill();
+    c.fillStyle = '#ffffff';
+    ell(c, -2, -16, 25, 22);
+    c.fill();
+    ell(c, -1, -48, 18.5, 16.5);
+    c.fill();
+    ell(c, 0, -72, 14, 13);
+    c.fillStyle = '#dbe9f6';
+    c.fill();
+    c.fillStyle = '#ffffff';
+    ell(c, -1, -73, 13, 12);
+    c.fill();
+  } else {
+    for (const [y, r] of [[-14, 27], [-46, 20], [-72, 14]]) {
+      c.drawImage(winter.image, 36, 290, 184, 184, -r, y-r, 2*r, 2*r);
+    }
+  }
   c.strokeStyle = '#6b4a2f';
   c.lineWidth = 3;
   c.lineCap = 'round';
@@ -88,7 +94,7 @@ function drawSnowman(c, x, y, s) {
  * @param {HTMLCanvasElement} canvas  кэш-канвас (размер уже выставлен в устройстве пикселей)
  * @param {{W:number,H:number,dpr:number,scale:number,ox:number,oy:number}} view
  */
-export function buildBackdrop(canvas, view, theme, levelIdx) {
+export function buildBackdrop(canvas, view, theme, levelIdx, winter) {
   const c = canvas.getContext('2d');
   const { W, H, dpr, scale, ox, oy } = view;
   const rng = mulberry32(1000 + levelIdx * 7);
@@ -134,13 +140,13 @@ export function buildBackdrop(canvas, view, theme, levelIdx) {
   trees.sort((a, b) => a.y - b.y);
   for (const t of trees) {
     const orn = t.d < 340 && t.r < 0.35 + theme.orn * 0.55 ? theme.orn * 0.9 + 0.1 : 0;
-    drawFirTree(c, t.x, t.y, t.s, { orn });
+    drawFirTree(c, t.x, t.y, t.s, { orn, winter });
   }
   // снеговики
-  drawSnowman(c, -66, S * 0.42, 0.9);
-  drawSnowman(c, S + 68, S * 0.62, 0.85);
-  drawSnowman(c, -64, S * 0.82, 0.8);
-  drawSnowman(c, S + 66, S * 0.2, 0.82);
+  drawSnowman(c, -66, S * 0.42, 0.9, winter);
+  drawSnowman(c, S + 68, S * 0.62, 0.85, winter);
+  drawSnowman(c, -64, S * 0.82, 0.8, winter);
+  drawSnowman(c, S + 66, S * 0.2, 0.82, winter);
 
   // площадка арены
   c.save();
@@ -311,11 +317,18 @@ export function buildBackdrop(canvas, view, theme, levelIdx) {
     [S + 38, S * 0.5 - 40, 26, 20, '#3ddc97', '#ffffff'],
   ];
   for (const g of gifts) drawGiftBox(c, g[0], g[1], g[2], g[3], g[4], g[5]);
+  if (winter) {
+    for (const x of [-84, S + 10]) {
+      for (const y of [.19, .45, .72, .94]) {
+        c.drawImage(winter.image, 256, 64, 248, 152, x, S*y, 74, 45);
+      }
+    }
+  }
   // нарядные ёлочки по углам
-  drawFirTree(c, -62, -4, 1.1, { orn: theme.orn });
-  drawFirTree(c, S + 62, -6, 1.1, { orn: theme.orn });
-  drawFirTree(c, -64, S + 70, 1.15, { orn: theme.orn });
-  drawFirTree(c, S + 64, S + 72, 1.15, { orn: theme.orn });
+  drawFirTree(c, -62, -4, 1.1, { orn: theme.orn, winter });
+  drawFirTree(c, S + 62, -6, 1.1, { orn: theme.orn, winter });
+  drawFirTree(c, -64, S + 70, 1.15, { orn: theme.orn, winter });
+  drawFirTree(c, S + 64, S + 72, 1.15, { orn: theme.orn, winter });
 
   // оттенок времени суток (только на фон — враги и снаряды остаются яркими)
   if (theme.tint) {

@@ -3,6 +3,7 @@ import { ARENA, ENEMY_TYPES, LEVELS, PLAYER, SPAWNABLE, VIEW } from '../config.j
 import { TAU, clamp, easeOutBack, easeOutCubic, lerp, mulberry32 } from '../util.js';
 import { PK } from '../particles.js';
 import { buildBackdrop } from './backdrop.js';
+import { findTarget } from '../sim/combat.js';
 import { attackPose } from '../sim/attack.js';
 import { applyBossPose, drawBossOverlays, drawBossTelegraphs, drawHazards } from './bossfx.js';
 import { drawCandySprite, drawHeartGift, drawHeartSmall, drawPlayer, drawSanta, drawSnowball, drawSparkle } from './sprites.js';
@@ -15,7 +16,8 @@ const PLAYER_S = 1.25;
 export class Renderer {
   constructor(canvas) {
     this.art = new CharacterAssets(PILOT_ASSETS);
-    this.art.load();
+    this.turns = new WeakMap();
+    this.art.load().then(() => { this.dirty = true; });
     this.canvas = canvas;
     this.ctx = canvas.getContext('2d');
     this.bg = document.createElement('canvas');
@@ -81,7 +83,7 @@ export class Renderer {
   }
 
   rebuild() {
-    this.decor = buildBackdrop(this.bg, { W: this.W, H: this.H, dpr: this.dpr, scale: this.scale, ox: this.ox, oy: this.oy }, this.theme, this.levelIdx);
+    this.decor = buildBackdrop(this.bg, { W: this.W, H: this.H, dpr: this.dpr, scale: this.scale, ox: this.ox, oy: this.oy }, this.theme, this.levelIdx, this.art.get('winter'));
     this.dirty = false;
   }
 
@@ -216,13 +218,20 @@ export class Renderer {
       c.fill();
     }
     const cb = 1 + (this.boost - 1) * 0.6;
-    for (const k of w.candies) drawCandySprite(c, k.kind, k.x, k.y - 30, k.rot, k.scale * cb);
+    for (const k of w.candies) {
+      c.strokeStyle = 'rgba(217,26,52,.84)';
+      c.lineWidth = 2;
+      c.beginPath();
+      c.arc(k.x, k.y - 30, k.r * cb + 1, 0, TAU);
+      c.stroke();
+      drawCandySprite(c, k.kind, k.x, k.y - 30, k.rot, k.scale * cb);
+    }
     for (const s of w.shots) {
       c.fillStyle = 'rgba(40,80,120,0.18)';
       c.beginPath();
       c.ellipse(s.x, s.y + 2, 6, 2.5, 0, 0, TAU);
       c.fill();
-      drawSnowball(c, s.x, s.y - 24, s.r * (1 + (this.boost - 1) * 0.5));
+      drawSnowball(c, s.x, s.y - 24, s.r * (1 + (this.boost - 1) * 0.5), this.art.get('winter'));
     }
     // падающие снежные комья
     for (const h of w.hazards) {
@@ -231,7 +240,7 @@ export class Renderer {
         const u = 1 - rem / h.fallTime;
         const yy = h.y - 18 - (1 - u) * (1 - u) * 480;
         c.globalAlpha = 0.92;
-        drawSnowball(c, h.x, yy, h.r * 0.62);
+        drawSnowball(c, h.x, yy, h.r * 0.62, this.art.get('winter'));
         c.globalAlpha = 1;
       }
     }
@@ -282,6 +291,15 @@ export class Renderer {
     drawHeartGift(c, k.x, k.y - lift, t + k.phase, alpha, 1.05);
   }
 
+  // Visual interpolation only. Repainting the same simulation tick is idempotent.
+  turn(entity, time, face = entity.face || 1) {
+    const prev = this.turns.get(entity);
+    const delta = prev ? Math.max(0, time - prev.time) * 20 : 2;
+    const value = prev ? prev.value + clamp(face - prev.value, -delta, delta) : face;
+    this.turns.set(entity, { time, value });
+    return value;
+  }
+
   drawPlayerEntity(c, w, t) {
     const p = w.player;
     let alpha = 1;
@@ -314,6 +332,12 @@ export class Renderer {
     o.rot = rot;
     o.sink = sink;
     o.shadow = shadow;
+    const target = !p.down && p.atkTimer > 0 && p.atkTimer < .24 && findTarget(w);
+    if (target) {
+      o.wind = 1 - p.atkTimer / .24;
+      if (p.atkTimer < .1 && Math.abs(target.x - p.x) > 10) o.face = Math.sign(target.x - p.x);
+    }
+    o.turn = this.turn(p, w.time, o.face);
     drawPlayer(c, { ...o, art: this.art });
     if (p.down) {
       const u = Math.min(1, p.downT / 0.9);
@@ -343,7 +367,7 @@ export class Renderer {
       x: e.x, y: e.y, s: baseS, face: e.face, t, type: e.type, walk: e.walk,
       moving: Math.hypot(e.vx, e.vy) > 8, flash: e.flash, deco: e.deco || 0, seed: e.id,
       candy: type.candy, sx: 1 + e.squash * 0.14, sy: 1 - e.squash * 0.17, mood: 'angry', phase2: e.phase === 2,
-      rot: e.tilt || 0, atk: attackPose(e),
+      rot: e.tilt || 0, atk: attackPose(e), turn: this.turn(e, w.time),
     };
     if (e.defeated) return this.drawDefeated(c, e, o, t, baseS);
 
@@ -353,6 +377,14 @@ export class Renderer {
       o.s *= Math.max(0.05, easeOutBack(e.popT)); // появление «выскакиванием»
     }
     drawSanta(c, { ...o, art: this.art });
+    const winter = this.art.get('winter');
+    if (winter && e.flash > 0) {
+      const radius = (14 + 19*(1-e.flash))*bs;
+      c.save();
+      c.globalAlpha = Math.sqrt(e.flash);
+      c.drawImage(winter.image, 256, 256, 256, 256, e.x-radius, e.y-24-radius, 2*radius, 2*radius);
+      c.restore();
+    }
     if (e.isBoss) drawBossOverlays(c, e, baseS, t);
 
     // линия броска (направление уже зафиксировано) и «!» — враг сейчас бросит конфету

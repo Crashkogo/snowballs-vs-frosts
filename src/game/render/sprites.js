@@ -1,6 +1,7 @@
 // Процедурная многослойная мультяшная графика персонажей и предметов (Canvas 2D).
 import { ENEMY_TYPES } from '../config.js';
 import { TAU, easeOutCubic } from '../util.js';
+import { paintLayeredCharacter } from './layered-pilot.js';
 
 const ell = (c, x, y, rx, ry, rot = 0) => {
   c.beginPath();
@@ -86,9 +87,15 @@ function drawRasterCharacter(c, o, frame, player) {
   c.translate(o.x, o.y);
   if (o.shadow !== 0) {
     c.globalAlpha = alpha * (player ? (o.shadow ?? 1) : (o.shadowA ?? 1));
-    c.fillStyle = player ? 'rgba(35,70,115,0.24)' : 'rgba(35,70,115,0.26)';
-    ell(c, 0, player ? 1 : 2 * s, (player ? 18 : 28) * s, (player ? 6.5 : 9.5) * s);
-    c.fill();
+    c.save();
+    c.scale((player ? 23 : 35)*s, (player ? 8 : 12)*s);
+    const shade = c.createRadialGradient(0, 0, 0, 0, 0, 1);
+    shade.addColorStop(0, 'rgba(30,52,105,.43)');
+    shade.addColorStop(.58, 'rgba(47,77,132,.24)');
+    shade.addColorStop(1, 'rgba(65,90,155,0)');
+    c.fillStyle = shade;
+    c.fillRect(-1, -1, 2, 2);
+    c.restore();
   }
   c.globalAlpha = alpha;
   c.translate(0, -(o.lift || 0) + (o.sink || 0));
@@ -100,9 +107,9 @@ function drawRasterCharacter(c, o, frame, player) {
   const idle = Math.sin(t * (player ? 3.2 : 2.6) + (player ? 0 : o.seed || 0)) * (player ? 0.018 : 0.02);
   c.scale((o.face || 1) * s * (o.sx || 1) * (1 + bob * (player ? 0.03 : 0.04)), s * (o.sy || 1) * (1 - bob * (player ? 0.03 : 0.05) + idle));
   const wind = o.atk?.ph === 'wind' && !o.raise ? o.atk.u : 0;
-  const lean = player ? -(o.throwU || 0) * 0.06 : wind ? -0.12 * wind : o.atk?.ph === 'rec' ? 0.2 * (1 - o.atk.u) : 0;
+  const lean = player ? (o.throwU || 0) * .1 - (o.wind || 0) * .08 : wind ? -0.12 * wind : o.atk?.ph === 'rec' ? 0.2 * (1 - o.atk.u) : 0;
   c.rotate(lean + (!player && o.moving ? 0.07 + Math.sin(o.walk || 0) * 0.05 : 0));
-  c.translate(0, -bob * (player ? 2.4 : 4.2));
+
   if (o.glow > 0) {
     c.globalAlpha = alpha * (0.18 + 0.32 * o.glow + Math.sin(t * 24) * 0.05 * o.glow);
     c.fillStyle = o.glowColor || '#ffd23f';
@@ -114,12 +121,10 @@ function drawRasterCharacter(c, o, frame, player) {
     ell(c, 0, -42, 58, 62); c.fill();
   }
   c.globalAlpha = alpha;
-  const u = frame.unit;
-  const x = -frame.ax * u, y = -frame.ay * u, size = frame.size * u;
-  c.drawImage(frame.image, x, y, size, size);
+  const hand = paintLayeredCharacter(c, o, frame);
   if (o.flash > 0 || o.hurt) {
     c.globalAlpha = alpha * (o.hurt ? 0.45 : Math.min(1, o.flash) * 0.62);
-    c.drawImage(frame.flash, x, y, size, size);
+    paintLayeredCharacter(c, o, frame, true);
     c.globalAlpha = alpha;
   }
   // Rank accents for red bosses. The grand sprite already owns its crown and mantle.
@@ -142,9 +147,8 @@ function drawRasterCharacter(c, o, frame, player) {
       circ(c, -6.2, -71, 5.3); c.stroke(); circ(c, 6.2, -71, 5.3); c.stroke();
     }
   }
-  // Props stay at the neutral mittens until dedicated wind/release poses are approved.
-  if (player && o.throwU > 0.55) drawSnowball(c, 21, -24, 5.4);
-  if (!player && wind > 0 && o.candy) drawCandySprite(c, o.candy, 27, -34, t * 9, 1.15);
+  if (player && o.wind) drawSnowball(c, hand.x, hand.y, 5.4, o.art.get('winter'));
+  if (!player && wind > 0 && o.candy) drawCandySprite(c, o.candy, hand.x, hand.y, t * 9, .88);
   if (o.tired) {
     for (let i = 0; i < 3; i++) {
       const a = t * 4 + i * 2.1;
@@ -914,10 +918,10 @@ function paintCandy(c, kind) {
     c.lineWidth = 2;
     c.stroke();
     c.fillStyle = '#e63950';
-    rrect(c, -23, -4, 46, 8, 3);
     c.save();
     circ(c, 0, 0, 22.5);
     c.clip();
+    rrect(c, -23, -4, 46, 8, 3);
     c.fill();
     c.restore();
     c.fillStyle = 'rgba(255,255,255,0.8)';
@@ -934,7 +938,17 @@ export function getCandyCanvas(kind) {
     cv.height = CS;
     const c = cv.getContext('2d');
     c.translate(CS / 2, CS / 2);
+    c.shadowColor = '#bd183a';
+    c.shadowBlur = 4;
     paintCandy(c, kind);
+    c.shadowBlur = 0;
+    c.globalCompositeOperation = 'source-atop';
+    const gloss = c.createRadialGradient(-12, -14, 1, 0, 0, CS*.48);
+    gloss.addColorStop(0, 'rgba(255,255,255,.55)');
+    gloss.addColorStop(.46, 'rgba(255,255,255,0)');
+    gloss.addColorStop(1, 'rgba(88,5,50,.46)');
+    c.fillStyle = gloss;
+    c.fillRect(-CS/2, -CS/2, CS, CS);
     candyCache[kind] = cv;
   }
   return cv;
@@ -952,7 +966,11 @@ export function drawCandySprite(c, kind, x, y, rot, scale = 1) {
 }
 
 // ============================ ПРОЧЕЕ ====================================
-export function drawSnowball(c, x, y, r) {
+export function drawSnowball(c, x, y, r, atlas) {
+  if (atlas) {
+    c.drawImage(atlas.image, 36, 290, 184, 184, x-r, y-r, 2*r, 2*r);
+    return;
+  }
   c.fillStyle = '#a9c8e6';
   circ(c, x, y, r);
   c.fill();
@@ -1020,6 +1038,14 @@ export function drawFirTree(c, x, y, s, o = {}) {
   c.fillStyle = 'rgba(40,80,120,0.2)';
   ell(c, 0, 2, 30, 8);
   c.fill();
+  if (o.winter) {
+    c.drawImage(o.winter.image, 0, 0, 252, 252, -46, -88, 92, 92);
+  } else drawTreeTiers(c);
+  if (o.orn) drawOrnaments(c, o.orn);
+  c.restore();
+}
+
+function drawTreeTiers(c) {
   c.fillStyle = '#7a4b2d';
   rrect(c, -5, -14, 10, 16, 2);
   c.fill();
@@ -1054,23 +1080,23 @@ export function drawFirTree(c, x, y, s, o = {}) {
     ell(c, t.w * 0.45, t.y - 1, t.w * 0.28, 3.5);
     c.fill();
   }
-  if (o.orn) {
-    const cols = ['#ff4d6d', '#ffd23f', '#4cc9f0', '#b388ff', '#ff9f43'];
-    const pts = [[-14, -22], [12, -26], [-4, -42], [10, -46], [-9, -58], [3, -68], [-18, -14], [17, -14]];
-    for (let i = 0; i < pts.length; i++) {
-      if (i / pts.length > o.orn + 0.1) break;
-      c.fillStyle = cols[i % cols.length];
-      circ(c, pts[i][0], pts[i][1], 3.1);
-      c.fill();
-      c.fillStyle = 'rgba(255,255,255,0.8)';
-      circ(c, pts[i][0] - 0.9, pts[i][1] - 1, 0.9);
-      c.fill();
-    }
-    c.fillStyle = '#ffd23f';
-    drawStar(c, 0, -88, 6.5, 2.8);
+}
+
+function drawOrnaments(c, amount) {
+  const cols = ['#ff4d6d', '#ffd23f', '#4cc9f0', '#b388ff', '#ff9f43'];
+  const pts = [[-14, -22], [12, -26], [-4, -42], [10, -46], [-9, -58], [3, -68], [-18, -14], [17, -14]];
+  for (let i = 0; i < pts.length; i++) {
+    if (i / pts.length > amount + 0.1) break;
+    c.fillStyle = cols[i % cols.length];
+    circ(c, pts[i][0], pts[i][1], 3.1);
+    c.fill();
+    c.fillStyle = 'rgba(255,255,255,0.8)';
+    circ(c, pts[i][0] - 0.9, pts[i][1] - 1, 0.9);
     c.fill();
   }
-  c.restore();
+  c.fillStyle = '#ffd23f';
+  drawStar(c, 0, -88, 6.5, 2.8);
+  c.fill();
 }
 
 export function drawGiftBox(c, x, y, w, h, main, ribbon, bow = true) {
@@ -1079,7 +1105,12 @@ export function drawGiftBox(c, x, y, w, h, main, ribbon, bow = true) {
   c.fillStyle = 'rgba(40,80,120,0.22)';
   ell(c, 0, 2, w * 0.62, 6);
   c.fill();
-  c.fillStyle = main;
+  const wrap = c.createLinearGradient(-w/2, -h, w/2, 0);
+  wrap.addColorStop(0, '#fff5e0');
+  wrap.addColorStop(.24, main);
+  wrap.addColorStop(.68, main);
+  wrap.addColorStop(1, '#7f455e');
+  c.fillStyle = wrap;
   rrect(c, -w / 2, -h, w, h, 4);
   c.fill();
   c.fillStyle = 'rgba(0,0,0,0.12)';
